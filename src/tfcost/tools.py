@@ -70,13 +70,16 @@ class Tools:
     def query_prices(self, region: str, sql: str) -> dict:
         if not REGION_RE.match(region):
             raise ToolError(f"not an AWS region code: {region!r}")
+        fetched = []
         if region not in self.regions:
-            self.regions.append(region)
+            # Build the new connection first and change state only once it exists: if the download
+            # fails, the next call retries it instead of finding a region marked loaded with no
+            # connection behind it.
+            con, fetched = prices.connect(self.regions + [region])
             if self.con:
                 self.con.close()
-            self.con, fetched = prices.connect(self.regions)
-        else:
-            fetched = []
+            self.con = con
+            self.regions.append(region)
         statements = duckdb.extract_statements(sql)
         if len(statements) != 1 or statements[0].type != duckdb.StatementType.SELECT:
             raise ToolError("one SELECT statement only")

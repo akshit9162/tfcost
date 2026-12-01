@@ -76,3 +76,27 @@ def test_version_constraints():
     assert _pick_version(av, ">= 4.0, < 5.0") == "4.9.9"
     assert _pick_version(av, "5.0.0") == "5.0.0"
     assert _pick_version(av, None) == "5.2.0"
+
+
+def test_failed_price_download_does_not_poison_later_queries(tools, monkeypatch):
+    """v1 bug, seen in runs v1-learn-count, v1-learn-variables, v1-learn-eks: one connection reset
+    while downloading a region's prices made every later query for that region fail with
+    AttributeError, because the region was recorded before the download succeeded."""
+    import urllib.error
+
+    from tfcost import tools as tools_mod
+
+    real_connect = tools_mod.prices.connect
+    calls = {"n": 0}
+
+    def flaky_connect(regions):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise urllib.error.URLError("[Errno 54] Connection reset by peer")
+        return real_connect(regions)
+
+    monkeypatch.setattr(tools_mod.prices, "connect", flaky_connect)
+    with pytest.raises(urllib.error.URLError):
+        tools.query_prices("us-east-1", "SELECT count(*) FROM prices")
+    out = tools.query_prices("us-east-1", "SELECT count(*) FROM prices")
+    assert out["rows"][0][0] > 0
