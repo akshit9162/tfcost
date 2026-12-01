@@ -49,6 +49,8 @@ def main() -> None:
     p.add_argument("--label", required=True)
     p.add_argument("--workers", type=int, default=3)
     p.add_argument("--only", default="")
+    p.add_argument("--merge", action="store_true",
+                   help="replace only the re-run cases' rows in an existing results/<label>.csv")
     args = p.parse_args()
 
     cases = [json.loads(line) for line in (ROOT / "cases" / "cases.jsonl").read_text().splitlines()]
@@ -70,6 +72,13 @@ def main() -> None:
 
     out_dir = ROOT / "results"
     out_dir.mkdir(exist_ok=True)
+    if args.merge and (out_dir / f"{args.label}.csv").exists():
+        fresh = {r["case"]: r for r in rows}
+        with open(out_dir / f"{args.label}.csv") as f:
+            old = list(csv.DictReader(f))
+        for r in old:  # csv gives strings; restore the types grade() produced
+            r["passed"] = r["passed"] == "True"
+        rows = [fresh.pop(r["case"], r) for r in old] + list(fresh.values())
     with open(out_dir / f"{args.label}.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
