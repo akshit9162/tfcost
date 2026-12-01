@@ -1,0 +1,1555 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_pj5ehfmj",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group",
+    "type": "terraform_dir",
+    "policySha": "d256c5be84b36114b51d61fa3018db2c98714c0a",
+    "pastPolicySha": "d256c5be84b36114b51d61fa3018db2c98714c0a",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "resourceType": "aws_elasticache_replication_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_replication_group.this",
+         "endLine": 130,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 76
+        }
+       ],
+       "checksum": "07241828d03b845db4d48b9614a7acf461b8a835c208635db3df66113ef0a165",
+       "endLine": 130,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 76
+      },
+      "hourlyCost": "0.0272",
+      "monthlyCost": "19.856",
+      "costComponents": [
+       {
+        "name": "ElastiCache (on-demand, cache.t4g.small)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.0272",
+        "hourlyCost": "0.0272",
+        "monthlyCost": "19.856",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.elasticache.aws_cloudwatch_log_group.this[\"slow-log\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 231,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 221
+        }
+       ],
+       "checksum": "3a9e17278a09ff1ad3c97f5d682492fa51388f6779d0ca5c612a8e4981b23727",
+       "endLine": 231,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 221
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.elasticache.aws_elasticache_parameter_group.this[0]",
+      "resourceType": "aws_elasticache_parameter_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_parameter_group.this",
+         "endLine": 272,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 251
+        }
+       ],
+       "checksum": "2d9788bca2c73404683486e2b9f3de209cbe212323975ee3b16084afc22974ef",
+       "endLine": 272,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 251
+      }
+     },
+     {
+      "name": "module.elasticache.aws_elasticache_subnet_group.this[0]",
+      "resourceType": "aws_elasticache_subnet_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_subnet_group.this",
+         "endLine": 295,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 283
+        }
+       ],
+       "checksum": "c8c534b7746879fd36d40b7b76bcd0c60cb15f9f8cc9316ffba5099b7bf3b5ee",
+       "endLine": 295,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 283
+      }
+     },
+     {
+      "name": "module.elasticache.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 319,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 306
+        }
+       ],
+       "checksum": "e1d7c5f171a2dcac8edfc398aae4fe6fa6d97e9e78fd8a79615818aa5929913a",
+       "endLine": 319,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 306
+      }
+     },
+     {
+      "name": "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress_vpc\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 338,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 321
+        }
+       ],
+       "checksum": "bc346caf0016df5f4f8748b29962be8d8f41b2845988396e65e313c928ca2c11",
+       "endLine": 338,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 321
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1358,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1311
+        }
+       ],
+       "checksum": "b04ad8d654cfb8165160add36fe63539e1ccadb7e9239a85d69a31672f09d77f",
+       "endLine": 1358,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1311
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1399,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1364
+        }
+       ],
+       "checksum": "4cbfb0ad92eb1098df7e45cfcacd0f5740420c2e2003016f2d879afd2df88f31",
+       "endLine": 1399,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1364
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1305,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1265
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 1305,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1265
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1061,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1051
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 1061,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1051
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 179,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 164
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 179,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 164
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "61b8fbf4236262454fddc82c5a089c60e8dc9a9231361043f4369bb2b715e1a1",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "6c1ca00b1be2c28c86256db52c5a2e194a03650816086adb3488b7a38ea3fc90",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "4b3547bf2d6ca21aecb31e415391a25176b788fe64776b634264e45b3aca60c6",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "d349f8326d6d86d27593dc106157cd13e2ff5d71699f4e0fb4252a794875672d",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "f316bc93157061978624e6b3a7b03c5891e8f0c3edb70480e01aa3de3b321b56",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "d9129f851a39ff25cf27d4dafc339b95308628c0111b30944435a530f60d656b",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 51,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "1dab53dd33bf20257e25f22af515bc32c24a12cb36e46a8a4b580b0435db4323",
+       "endLine": 51,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.0272",
+    "totalMonthlyCost": "19.856",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "resourceType": "aws_elasticache_replication_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_replication_group.this",
+         "endLine": 130,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 76
+        }
+       ],
+       "checksum": "07241828d03b845db4d48b9614a7acf461b8a835c208635db3df66113ef0a165",
+       "endLine": 130,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 76
+      },
+      "hourlyCost": "0.0272",
+      "monthlyCost": "19.856",
+      "costComponents": [
+       {
+        "name": "ElastiCache (on-demand, cache.t4g.small)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.0272",
+        "hourlyCost": "0.0272",
+        "monthlyCost": "19.856",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.elasticache.aws_cloudwatch_log_group.this[\"slow-log\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 231,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 221
+        }
+       ],
+       "checksum": "3a9e17278a09ff1ad3c97f5d682492fa51388f6779d0ca5c612a8e4981b23727",
+       "endLine": 231,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 221
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.elasticache.aws_elasticache_parameter_group.this[0]",
+      "resourceType": "aws_elasticache_parameter_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_parameter_group.this",
+         "endLine": 272,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 251
+        }
+       ],
+       "checksum": "2d9788bca2c73404683486e2b9f3de209cbe212323975ee3b16084afc22974ef",
+       "endLine": 272,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 251
+      }
+     },
+     {
+      "name": "module.elasticache.aws_elasticache_subnet_group.this[0]",
+      "resourceType": "aws_elasticache_subnet_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_subnet_group.this",
+         "endLine": 295,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 283
+        }
+       ],
+       "checksum": "c8c534b7746879fd36d40b7b76bcd0c60cb15f9f8cc9316ffba5099b7bf3b5ee",
+       "endLine": 295,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 283
+      }
+     },
+     {
+      "name": "module.elasticache.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 319,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 306
+        }
+       ],
+       "checksum": "e1d7c5f171a2dcac8edfc398aae4fe6fa6d97e9e78fd8a79615818aa5929913a",
+       "endLine": 319,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 306
+      }
+     },
+     {
+      "name": "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress_vpc\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 68,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 338,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+         "startLine": 321
+        }
+       ],
+       "checksum": "bc346caf0016df5f4f8748b29962be8d8f41b2845988396e65e313c928ca2c11",
+       "endLine": 338,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/main.tf",
+       "startLine": 321
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1358,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1311
+        }
+       ],
+       "checksum": "b04ad8d654cfb8165160add36fe63539e1ccadb7e9239a85d69a31672f09d77f",
+       "endLine": 1358,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1311
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1399,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1364
+        }
+       ],
+       "checksum": "4cbfb0ad92eb1098df7e45cfcacd0f5740420c2e2003016f2d879afd2df88f31",
+       "endLine": 1399,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1364
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1305,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1265
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 1305,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1265
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1061,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1051
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 1061,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1051
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 179,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 164
+        }
+       ],
+       "checksum": "2bfd8ffa319217b68c0199284f8d15c4032ce1d06c1face822ea97bf60b50d9b",
+       "endLine": 179,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 164
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "61b8fbf4236262454fddc82c5a089c60e8dc9a9231361043f4369bb2b715e1a1",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "6c1ca00b1be2c28c86256db52c5a2e194a03650816086adb3488b7a38ea3fc90",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "4b3547bf2d6ca21aecb31e415391a25176b788fe64776b634264e45b3aca60c6",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "d349f8326d6d86d27593dc106157cd13e2ff5d71699f4e0fb4252a794875672d",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "f316bc93157061978624e6b3a7b03c5891e8f0c3edb70480e01aa3de3b321b56",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "d9129f851a39ff25cf27d4dafc339b95308628c0111b30944435a530f60d656b",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-valkey-replication-group",
+       "Name": "ex-valkey-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 86,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/main.tf",
+         "startLine": 74
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 51,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "1dab53dd33bf20257e25f22af515bc32c24a12cb36e46a8a4b580b0435db4323",
+       "endLine": 51,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp9eaxu5s5/repo/examples/valkey-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.0272",
+    "totalMonthlyCost": "19.856",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 28,
+    "totalSupportedResources": 2,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 2,
+    "totalNoPriceResources": 26,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_elasticache_parameter_group": 1,
+     "aws_elasticache_subnet_group": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 6,
+     "aws_security_group": 1,
+     "aws_subnet": 6,
+     "aws_vpc": 1,
+     "aws_vpc_security_group_ingress_rule": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.0272",
+ "totalMonthlyCost": "19.856",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.0272",
+ "pastTotalMonthlyCost": "19.856",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:41:59.091107Z",
+ "summary": {
+  "totalDetectedResources": 28,
+  "totalSupportedResources": 2,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 2,
+  "totalNoPriceResources": 26,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_elasticache_parameter_group": 1,
+   "aws_elasticache_subnet_group": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 6,
+   "aws_security_group": 1,
+   "aws_subnet": 6,
+   "aws_vpc": 1,
+   "aws_vpc_security_group_ingress_rule": 1
+  }
+ }
+}

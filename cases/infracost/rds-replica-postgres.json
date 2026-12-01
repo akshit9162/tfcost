@@ -1,0 +1,1807 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_rbkqrsfn",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres",
+    "type": "terraform_dir",
+    "policySha": "0da857fd9dc34539e14371bd79f87fe5a54a31ff",
+    "pastPolicySha": "0da857fd9dc34539e14371bd79f87fe5a54a31ff",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.master.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.master",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 34
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "24cb2991aae2e8343ae5cb359b68d74f79be65f1cd258b4c106f3a6de329e148",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.2839315068493150678",
+      "monthlyCost": "207.27",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Multi-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.277",
+        "hourlyCost": "0.277",
+        "monthlyCost": "202.21",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.253",
+        "hourlyCost": "0.0069315068493150678",
+        "monthlyCost": "5.06",
+        "priceNotFound": false
+       },
+       {
+        "name": "Additional backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.095",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.replica.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.replica",
+         "endLine": 110,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 78
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "a2ecfc6bee321ef3e9f0b151b92dcaa0c0113a425415b9293bbb31637cdb8753",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.0034794520547945202",
+      "monthlyCost": "2.54",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0",
+        "hourlyCost": "0",
+        "monthlyCost": "0",
+        "priceNotFound": true
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.127",
+        "hourlyCost": "0.0034794520547945202",
+        "monthlyCost": "2.54",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.master.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql-master",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.master",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 34
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "e438f6c040e1d951ae4bbe863eac4ba2755ef52d82145adf8d27f70a2d66c62d",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.replica.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql-replica",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.replica",
+         "endLine": 110,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 78
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "178efc92628625d7d0de1dc81d1c2ff0adbf40e42e67dd73fc2633ee5beb5db5",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 153,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 133
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "60aee77b627068b9b51dc747bf935919ebc87ba39ab5e5ef591583bb8217a4b2",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "659c793d990ae7b7171499aef30306ae5f3c280761c13b44eb481ec366219a5f",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "5ce142b1a8723c20bc3d515eec7fe674deb5379da3f29de22a21ac8c0771b33f",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "570708d68d07b783141149766376e7d887760d8e75c05c2382a3281cfdab03d4",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "7ef3bc2ebc042e27edcd41d0649c91e6b1cbc1572ac176aecefb72a65521b475",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "80986680574b66c305dd7f269f601a50dca925ec477e4285d10f813b37732fad",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "d1041d38e685671d45b39cf354dc48234f12630f98bafca26f649f3dce48005c",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "0e418ba8e40c155011f3e25a05fc66b039a09fa99d66230f71b077ba33bd9880",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "05ef907d830dde80afa6c9844d236d067c6480d940581f7dc4648bfda7aa4cb7",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "736c85439b431b0c113090bad4a5b454311cb9d65ab3b8ee6c3b12d489fec781",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "d28c9201b6195924c12f6f3f307116f66b3497568d219c8ea7c6210cd34986c7",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "1ef35ff1ec3886d4a1ceca402da69541f8a49bab122b825816e1dd78aecb7444",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "6a07856ea27af446addf097ef66e6dadae2132745fe2ca9b849f2546fef71102",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "8a2505faedf138a656419108f039cbcf4e766b0c702a92da0c09b8f8c8b5459b",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.287410958904109588",
+    "totalMonthlyCost": "209.81",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.master.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.master",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 34
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "24cb2991aae2e8343ae5cb359b68d74f79be65f1cd258b4c106f3a6de329e148",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.2839315068493150678",
+      "monthlyCost": "207.27",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Multi-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.277",
+        "hourlyCost": "0.277",
+        "monthlyCost": "202.21",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.253",
+        "hourlyCost": "0.0069315068493150678",
+        "monthlyCost": "5.06",
+        "priceNotFound": false
+       },
+       {
+        "name": "Additional backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.095",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.replica.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.replica",
+         "endLine": 110,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 78
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "a2ecfc6bee321ef3e9f0b151b92dcaa0c0113a425415b9293bbb31637cdb8753",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.0034794520547945202",
+      "monthlyCost": "2.54",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0",
+        "hourlyCost": "0",
+        "monthlyCost": "0",
+        "priceNotFound": true
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.127",
+        "hourlyCost": "0.0034794520547945202",
+        "monthlyCost": "2.54",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.master.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql-master",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.master",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 34
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "e438f6c040e1d951ae4bbe863eac4ba2755ef52d82145adf8d27f70a2d66c62d",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.replica.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql-replica",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.replica",
+         "endLine": 110,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 78
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "178efc92628625d7d0de1dc81d1c2ff0adbf40e42e67dd73fc2633ee5beb5db5",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 153,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 133
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "60aee77b627068b9b51dc747bf935919ebc87ba39ab5e5ef591583bb8217a4b2",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "659c793d990ae7b7171499aef30306ae5f3c280761c13b44eb481ec366219a5f",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "5ce142b1a8723c20bc3d515eec7fe674deb5379da3f29de22a21ac8c0771b33f",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "570708d68d07b783141149766376e7d887760d8e75c05c2382a3281cfdab03d4",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "7b265f0aed796aa088b50f33976c2362201b1f3ada03b051c2bad35de52ac86d",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "7ef3bc2ebc042e27edcd41d0649c91e6b1cbc1572ac176aecefb72a65521b475",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "80986680574b66c305dd7f269f601a50dca925ec477e4285d10f813b37732fad",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "d1041d38e685671d45b39cf354dc48234f12630f98bafca26f649f3dce48005c",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "0e418ba8e40c155011f3e25a05fc66b039a09fa99d66230f71b077ba33bd9880",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "05ef907d830dde80afa6c9844d236d067c6480d940581f7dc4648bfda7aa4cb7",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "736c85439b431b0c113090bad4a5b454311cb9d65ab3b8ee6c3b12d489fec781",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "d28c9201b6195924c12f6f3f307116f66b3497568d219c8ea7c6210cd34986c7",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "1ef35ff1ec3886d4a1ceca402da69541f8a49bab122b825816e1dd78aecb7444",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "6a07856ea27af446addf097ef66e6dadae2132745fe2ca9b849f2546fef71102",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "replica-postgresql",
+       "Name": "replica-postgresql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/main.tf",
+         "startLine": 116
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "8a2505faedf138a656419108f039cbcf4e766b0c702a92da0c09b8f8c8b5459b",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvjm37d1a/repo/examples/replica-postgres/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.287410958904109588",
+    "totalMonthlyCost": "209.81",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 35,
+    "totalSupportedResources": 2,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 2,
+    "totalNoPriceResources": 33,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_db_parameter_group": 2,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 9,
+     "aws_security_group": 1,
+     "aws_security_group_rule": 1,
+     "aws_subnet": 9,
+     "aws_vpc": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.287410958904109588",
+ "totalMonthlyCost": "209.81",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.287410958904109588",
+ "pastTotalMonthlyCost": "209.81",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:37:23.430949Z",
+ "summary": {
+  "totalDetectedResources": 35,
+  "totalSupportedResources": 2,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 2,
+  "totalNoPriceResources": 33,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_db_parameter_group": 2,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 9,
+   "aws_security_group": 1,
+   "aws_security_group_rule": 1,
+   "aws_subnet": 9,
+   "aws_vpc": 1
+  }
+ }
+}

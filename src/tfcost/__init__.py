@@ -1,2 +1,1 @@
-def hello() -> str:
-    return "Hello from tfcost!"
+"""tfcost: price the AWS infrastructure a Terraform repository deploys."""

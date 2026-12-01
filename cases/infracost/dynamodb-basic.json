@@ -1,0 +1,293 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_um6mgku4",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/examples/basic",
+    "type": "terraform_dir",
+    "policySha": "b81f1571e5baa26a69c9a140acd3c78f3454224c",
+    "pastPolicySha": "b81f1571e5baa26a69c9a140acd3c78f3454224c",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/examples/basic/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.dynamodb_table.aws_dynamodb_table.this[0]",
+      "resourceType": "aws_dynamodb_table",
+      "tags": {
+       "Environment": "staging",
+       "Name": "my-table-hcl-c16895c9878f9d8e2d2ecfafb4aa32652c52d175ba232d2e4cdfb497c91197c4",
+       "Terraform": "true"
+      },
+      "tagPropagation": {
+       "to": "replica",
+       "from": "",
+       "attribute": "replica.0.propagate_tags"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/examples/basic/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/examples/basic/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_dynamodb_table.this",
+         "endLine": 185,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/main.tf",
+         "startLine": 5
+        }
+       ],
+       "checksum": "f7938194ba0e810dbac67c823185dcf79d260c61b034e2c2f2a44e6d8ae99123",
+       "endLine": 185,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/main.tf",
+       "startLine": 5
+      },
+      "costComponents": [
+       {
+        "name": "Write request unit (WRU)",
+        "unit": "WRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.000000705",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Read request unit (RRU)",
+        "unit": "RRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0000001415",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Data storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.283",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "On-demand backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.11",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Table data restored",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.17",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Streams read request unit (sRRU)",
+        "unit": "sRRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.000000226",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.dynamodb_table.aws_dynamodb_table.this[0]",
+      "resourceType": "aws_dynamodb_table",
+      "tags": {
+       "Environment": "staging",
+       "Name": "my-table-hcl-c16895c9878f9d8e2d2ecfafb4aa32652c52d175ba232d2e4cdfb497c91197c4",
+       "Terraform": "true"
+      },
+      "tagPropagation": {
+       "to": "replica",
+       "from": "",
+       "attribute": "replica.0.propagate_tags"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/examples/basic/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/examples/basic/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_dynamodb_table.this",
+         "endLine": 185,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/main.tf",
+         "startLine": 5
+        }
+       ],
+       "checksum": "f7938194ba0e810dbac67c823185dcf79d260c61b034e2c2f2a44e6d8ae99123",
+       "endLine": 185,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpdz784kif/repo/main.tf",
+       "startLine": 5
+      },
+      "costComponents": [
+       {
+        "name": "Write request unit (WRU)",
+        "unit": "WRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.000000705",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Read request unit (RRU)",
+        "unit": "RRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0000001415",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Data storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.283",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "On-demand backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.11",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Table data restored",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.17",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Streams read request unit (sRRU)",
+        "unit": "sRRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.000000226",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 2,
+    "totalSupportedResources": 1,
+    "totalUnsupportedResources": 1,
+    "totalUsageBasedResources": 1,
+    "totalNoPriceResources": 0,
+    "unsupportedResourceCounts": {
+     "aws_dynamodb_resource_policy": 1
+    },
+    "noPriceResourceCounts": {}
+   }
+  }
+ ],
+ "totalHourlyCost": "0",
+ "totalMonthlyCost": "0",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0",
+ "pastTotalMonthlyCost": "0",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:39:23.008638Z",
+ "summary": {
+  "totalDetectedResources": 2,
+  "totalSupportedResources": 1,
+  "totalUnsupportedResources": 1,
+  "totalUsageBasedResources": 1,
+  "totalNoPriceResources": 0,
+  "unsupportedResourceCounts": {
+   "aws_dynamodb_resource_policy": 1
+  },
+  "noPriceResourceCounts": {}
+ }
+}

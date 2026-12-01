@@ -1,0 +1,1973 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_nk4kohqz",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling",
+    "type": "terraform_dir",
+    "policySha": "0000fb7e42f464fa0d41bcb75e5ab5fdf0c11246",
+    "pastPolicySha": "0000fb7e42f464fa0d41bcb75e5ab5fdf0c11246",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "109b5cee671b7c2e0d772bed7cb12dbb22ba35732bc50c646314f11f462723b6",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "0.304",
+      "monthlyCost": "221.92",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.304",
+        "hourlyCost": "0.304",
+        "monthlyCost": "221.92",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_appautoscaling_target.this[0]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_appautoscaling_target.this",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 323
+        }
+       ],
+       "checksum": "0d77543cf45b083f122481f5d83f72b4f7957b0985473b66e0585a7ba3efd617",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 323
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster.this[0]",
+      "resourceType": "aws_rds_cluster",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster.this",
+         "endLine": 180,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 43
+        }
+       ],
+       "checksum": "4b72c1a8408ca160f4096232b327eefc8ec52db72d688261b47513c80ae66419",
+       "endLine": 180,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 43
+      },
+      "costComponents": [
+       {
+        "name": "Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.11",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "I/O requests",
+        "unit": "1M requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.22",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Snapshot export",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.011",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.aurora.aws_iam_role.rds_enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_iam_role.rds_enhanced_monitoring",
+         "endLine": 310,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "030fe63c88c9e4304ad9da043324036e9f39abf576d3a7fa5c1c02852722473f",
+       "endLine": 310,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.aurora.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 397,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 378
+        }
+       ],
+       "checksum": "f8277f760d3edfe1f21451537f1168a0174a37cabd0665325c6f120939d208c7",
+       "endLine": 397,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 378
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az1\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-az1"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "47d2c8890cf0fe06ba476dbd2c0e272445e6eb0f3462ed5ed597913fc1bc2533",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az2\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-az2"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "2641c5639c0804c44ea13c27b1c6efc0bb52440dc1e71511b9aa7fb6124821b4",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az3\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-az3"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "5906f1e2a2c64667c63c33ebdf99b01fc8c8c41600c1c974871fdf3990f301de",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "ed6f019f703477a25f7b2f25e689fc001a38fd10bcae32ed7b769ab0eca5e883",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "51a9bbc421f58f9c76951f24a9cce2d0e3e3f7cffb1ac1471d8a73132dff621f",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "7ba661d723dbdc5d6611fa73ee2ba0cf8aaeb09bdf39faac22105fdfa572aa54",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "8a7498793938a098eee9eb065fe2b1ecef10a426f7c0e262535c6ea02eb2e89f",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "ca2401413e31a5a36824fc0a27eb9bd26d14ecc73f0c75249532eed361e5cd7f",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "f42a996fbf4f1d273c44fc458e15a0b83c233ad52f4ddd206bc538c9fe2fe42c",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "e3f6facbd85eee8bb3df68948d23a1fcd4462164ef009afea55ad2dc7ef6205d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "c8e8f59c279ff29d76958c5105ba2bf79627730d2263c1783ed377b3a1d28860",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "18687b9c970abb5b7604a6a3dcadf2cbb0cb192d4ab29d5f8e69aed8563f8707",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-db-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "c69c5c3de07ba4d2569897770fab095d66cef1067bb6a4d89a43734c8cff8a59",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-db-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "c20b239af0e29429e46fa977ff4ec6f80edd67d940086378fb80c8467a1ad8ab",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-db-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "b7cce1a5e09ce0c6f3f9ce06bdd9a551fdd67d4ddaa24c0f41ecd5506e26d120",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "d59b3a35ce3f7f2b737beacda31e71279fc6be8d07d3397ea62d5be1fc0e15ac",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "f5be36eec4da989de261fc71ea624260f8b04f4d887dcf3136715a2c25d1f095",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "0f9a96cdf09f5c784721b6294d2d2fec5a48f1108834137bd047dd0f2b31e279",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "375b138474248a497cef61b01bb37c82f2b8a141fafd4b8abe82aeafe7b76e29",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "71e6329b74dd4ee33b6e4cbd053b4c6af785a455bde08646cb73dc61f9d9d59c",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "63ed2b678944a1774f744fa5c8b43fbbf77933f01a6d42b2a5c03aa8bcf536bc",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "61d6fc7a3d355b7204adb490822c382f654d37b1a40a221f2667ad113f03d698",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.304",
+    "totalMonthlyCost": "221.92",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "109b5cee671b7c2e0d772bed7cb12dbb22ba35732bc50c646314f11f462723b6",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "0.304",
+      "monthlyCost": "221.92",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.304",
+        "hourlyCost": "0.304",
+        "monthlyCost": "221.92",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_appautoscaling_target.this[0]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_appautoscaling_target.this",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 323
+        }
+       ],
+       "checksum": "0d77543cf45b083f122481f5d83f72b4f7957b0985473b66e0585a7ba3efd617",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 323
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster.this[0]",
+      "resourceType": "aws_rds_cluster",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster.this",
+         "endLine": 180,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 43
+        }
+       ],
+       "checksum": "4b72c1a8408ca160f4096232b327eefc8ec52db72d688261b47513c80ae66419",
+       "endLine": 180,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 43
+      },
+      "costComponents": [
+       {
+        "name": "Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.11",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "I/O requests",
+        "unit": "1M requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.22",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Snapshot export",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.011",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.aurora.aws_iam_role.rds_enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_iam_role.rds_enhanced_monitoring",
+         "endLine": 310,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "030fe63c88c9e4304ad9da043324036e9f39abf576d3a7fa5c1c02852722473f",
+       "endLine": 310,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.aurora.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 397,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 378
+        }
+       ],
+       "checksum": "f8277f760d3edfe1f21451537f1168a0174a37cabd0665325c6f120939d208c7",
+       "endLine": 397,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 378
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az1\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-az1"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "47d2c8890cf0fe06ba476dbd2c0e272445e6eb0f3462ed5ed597913fc1bc2533",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az2\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-az2"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "2641c5639c0804c44ea13c27b1c6efc0bb52440dc1e71511b9aa7fb6124821b4",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az3\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-az3"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 72,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "5906f1e2a2c64667c63c33ebdf99b01fc8c8c41600c1c974871fdf3990f301de",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "ed6f019f703477a25f7b2f25e689fc001a38fd10bcae32ed7b769ab0eca5e883",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "51a9bbc421f58f9c76951f24a9cce2d0e3e3f7cffb1ac1471d8a73132dff621f",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "7ba661d723dbdc5d6611fa73ee2ba0cf8aaeb09bdf39faac22105fdfa572aa54",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "8a7498793938a098eee9eb065fe2b1ecef10a426f7c0e262535c6ea02eb2e89f",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "ca2401413e31a5a36824fc0a27eb9bd26d14ecc73f0c75249532eed361e5cd7f",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "f42a996fbf4f1d273c44fc458e15a0b83c233ad52f4ddd206bc538c9fe2fe42c",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "e3f6facbd85eee8bb3df68948d23a1fcd4462164ef009afea55ad2dc7ef6205d",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "c8e8f59c279ff29d76958c5105ba2bf79627730d2263c1783ed377b3a1d28860",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "18687b9c970abb5b7604a6a3dcadf2cbb0cb192d4ab29d5f8e69aed8563f8707",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-db-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "c69c5c3de07ba4d2569897770fab095d66cef1067bb6a4d89a43734c8cff8a59",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-db-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "c20b239af0e29429e46fa977ff4ec6f80edd67d940086378fb80c8467a1ad8ab",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-db-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "b7cce1a5e09ce0c6f3f9ce06bdd9a551fdd67d4ddaa24c0f41ecd5506e26d120",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "d59b3a35ce3f7f2b737beacda31e71279fc6be8d07d3397ea62d5be1fc0e15ac",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "f5be36eec4da989de261fc71ea624260f8b04f4d887dcf3136715a2c25d1f095",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "0f9a96cdf09f5c784721b6294d2d2fec5a48f1108834137bd047dd0f2b31e279",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "375b138474248a497cef61b01bb37c82f2b8a141fafd4b8abe82aeafe7b76e29",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "71e6329b74dd4ee33b6e4cbd053b4c6af785a455bde08646cb73dc61f9d9d59c",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling-public-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "63ed2b678944a1774f744fa5c8b43fbbf77933f01a6d42b2a5c03aa8bcf536bc",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-autoscaling",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-autoscaling"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 97,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/main.tf",
+         "startLine": 84
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "61d6fc7a3d355b7204adb490822c382f654d37b1a40a221f2667ad113f03d698",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpgedf2ld0/repo/examples/autoscaling/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.304",
+    "totalMonthlyCost": "221.92",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 39,
+    "totalSupportedResources": 3,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 2,
+    "totalNoPriceResources": 36,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_appautoscaling_policy": 1,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_iam_role": 1,
+     "aws_iam_role_policy_attachment": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 9,
+     "aws_security_group": 1,
+     "aws_subnet": 9,
+     "aws_vpc": 1,
+     "aws_vpc_security_group_ingress_rule": 3
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.304",
+ "totalMonthlyCost": "221.92",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.304",
+ "pastTotalMonthlyCost": "221.92",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:42:17.37393Z",
+ "summary": {
+  "totalDetectedResources": 39,
+  "totalSupportedResources": 3,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 2,
+  "totalNoPriceResources": 36,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_appautoscaling_policy": 1,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_iam_role": 1,
+   "aws_iam_role_policy_attachment": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 9,
+   "aws_security_group": 1,
+   "aws_subnet": 9,
+   "aws_vpc": 1,
+   "aws_vpc_security_group_ingress_rule": 3
+  }
+ }
+}

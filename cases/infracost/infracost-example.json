@@ -1,0 +1,313 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_uxxl2ohn",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws",
+    "type": "terraform_dir",
+    "policySha": "10a0d4f7961453e1fc2d4c035dc905c7a8c7a8df",
+    "pastPolicySha": "10a0d4f7961453e1fc2d4c035dc905c7a8c7a8df",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+      "startLine": 1,
+      "endLine": 7
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "aws_instance.my_web_app",
+      "resourceType": "aws_instance",
+      "tags": {
+       "Environment": "production",
+       "Name": "dash",
+       "Service": "web-app"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_instance.my_web_app",
+         "endLine": 23,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+         "startLine": 9
+        }
+       ],
+       "checksum": "7ac76cd0c0d6ed50019ea091f82e8ce7cfdcdda9afc9a9f4934391dc646ea3d6",
+       "endLine": 23,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+       "startLine": 9
+      },
+      "hourlyCost": "0.40298630136986301",
+      "monthlyCost": "294.18",
+      "costComponents": [
+       {
+        "name": "Instance usage (Linux/UNIX, on-demand, m3.xlarge)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.266",
+        "hourlyCost": "0.266",
+        "monthlyCost": "194.18",
+        "priceNotFound": false
+       }
+      ],
+      "subresources": [
+       {
+        "name": "root_block_device",
+        "metadata": {},
+        "hourlyCost": "0.13698630136986301",
+        "monthlyCost": "100",
+        "costComponents": [
+         {
+          "name": "Storage (general purpose SSD, gp2)",
+          "unit": "GB",
+          "hourlyQuantity": "1.3698630136986301",
+          "monthlyQuantity": "1000",
+          "price": "0.1",
+          "hourlyCost": "0.13698630136986301",
+          "monthlyCost": "100",
+          "priceNotFound": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "aws_lambda_function.my_hello_world",
+      "resourceType": "aws_lambda_function",
+      "tags": {
+       "Environment": "Prod"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_lambda_function.my_hello_world",
+         "endLine": 36,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+         "startLine": 25
+        }
+       ],
+       "checksum": "becd831d4a5d3e0bd249128a302fd8c123707c19a2aa1fbaec9a024ab4cb48ba",
+       "endLine": 36,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+       "startLine": 25
+      },
+      "costComponents": [
+       {
+        "name": "Requests",
+        "unit": "1M requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.2",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Ephemeral storage",
+        "unit": "GB-seconds",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0000000309",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       },
+       {
+        "name": "Duration (first 6B)",
+        "unit": "GB-seconds",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0000166667",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "totalHourlyCost": "0.40298630136986301",
+    "totalMonthlyCost": "294.18",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "aws_instance.my_web_app",
+      "resourceType": "aws_instance",
+      "tags": {
+       "Environment": "production",
+       "Name": "dash",
+       "Service": "web-app"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_instance.my_web_app",
+         "endLine": 23,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+         "startLine": 9
+        }
+       ],
+       "checksum": "7ac76cd0c0d6ed50019ea091f82e8ce7cfdcdda9afc9a9f4934391dc646ea3d6",
+       "endLine": 23,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+       "startLine": 9
+      },
+      "hourlyCost": "0.40298630136986301",
+      "monthlyCost": "294.18",
+      "costComponents": [
+       {
+        "name": "Instance usage (Linux/UNIX, on-demand, m3.xlarge)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.266",
+        "hourlyCost": "0.266",
+        "monthlyCost": "194.18",
+        "priceNotFound": false
+       }
+      ],
+      "subresources": [
+       {
+        "name": "root_block_device",
+        "metadata": {},
+        "hourlyCost": "0.13698630136986301",
+        "monthlyCost": "100",
+        "costComponents": [
+         {
+          "name": "Storage (general purpose SSD, gp2)",
+          "unit": "GB",
+          "hourlyQuantity": "1.3698630136986301",
+          "monthlyQuantity": "1000",
+          "price": "0.1",
+          "hourlyCost": "0.13698630136986301",
+          "monthlyCost": "100",
+          "priceNotFound": false
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "aws_lambda_function.my_hello_world",
+      "resourceType": "aws_lambda_function",
+      "tags": {
+       "Environment": "Prod"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_lambda_function.my_hello_world",
+         "endLine": 36,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+         "startLine": 25
+        }
+       ],
+       "checksum": "becd831d4a5d3e0bd249128a302fd8c123707c19a2aa1fbaec9a024ab4cb48ba",
+       "endLine": 36,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpvr0107rw/repo/aws/main.tf",
+       "startLine": 25
+      },
+      "costComponents": [
+       {
+        "name": "Requests",
+        "unit": "1M requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.2",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Ephemeral storage",
+        "unit": "GB-seconds",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0000000309",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       },
+       {
+        "name": "Duration (first 6B)",
+        "unit": "GB-seconds",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0000166667",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "totalHourlyCost": "0.40298630136986301",
+    "totalMonthlyCost": "294.18",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 2,
+    "totalSupportedResources": 2,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 2,
+    "totalNoPriceResources": 0,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {}
+   }
+  }
+ ],
+ "totalHourlyCost": "0.40298630136986301",
+ "totalMonthlyCost": "294.18",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.40298630136986301",
+ "pastTotalMonthlyCost": "294.18",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:36:37.975136Z",
+ "summary": {
+  "totalDetectedResources": 2,
+  "totalSupportedResources": 2,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 2,
+  "totalNoPriceResources": 0,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {}
+ }
+}

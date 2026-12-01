@@ -1,0 +1,1555 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_e55qlfsw",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group",
+    "type": "terraform_dir",
+    "policySha": "379b2ea25f5d555461c19fa6d93b8db8c80d6bcc",
+    "pastPolicySha": "379b2ea25f5d555461c19fa6d93b8db8c80d6bcc",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "resourceType": "aws_elasticache_replication_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_replication_group.this",
+         "endLine": 130,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 76
+        }
+       ],
+       "checksum": "6e6e24ee9c6a64df90f6e5762db70946a004fb274231eb6702576b707803d6af",
+       "endLine": 130,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 76
+      },
+      "hourlyCost": "0.034",
+      "monthlyCost": "24.82",
+      "costComponents": [
+       {
+        "name": "ElastiCache (on-demand, cache.t4g.small)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.034",
+        "hourlyCost": "0.034",
+        "monthlyCost": "24.82",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.elasticache.aws_cloudwatch_log_group.this[\"slow-log\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 231,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 221
+        }
+       ],
+       "checksum": "e3be94599fe73acb1487aa65fb61169c0b08db02749dee7bc7ab8166fbf9b898",
+       "endLine": 231,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 221
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.elasticache.aws_elasticache_parameter_group.this[0]",
+      "resourceType": "aws_elasticache_parameter_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_parameter_group.this",
+         "endLine": 272,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 251
+        }
+       ],
+       "checksum": "4800fc769bb87e689a1353443aaaa860785ba7283c733f1d104798c15cc961e2",
+       "endLine": 272,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 251
+      }
+     },
+     {
+      "name": "module.elasticache.aws_elasticache_subnet_group.this[0]",
+      "resourceType": "aws_elasticache_subnet_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_subnet_group.this",
+         "endLine": 295,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 283
+        }
+       ],
+       "checksum": "12f95097f951f28d06521d16c38dff7c3c584cbb78e769e87e8d0257dfa56d63",
+       "endLine": 295,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 283
+      }
+     },
+     {
+      "name": "module.elasticache.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 319,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 306
+        }
+       ],
+       "checksum": "cde539fa80c6ed9ae6c6efcc5c46ba45fa69f21bdcc34d42a8d6ec4032c026a2",
+       "endLine": 319,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 306
+      }
+     },
+     {
+      "name": "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress_vpc\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 338,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 321
+        }
+       ],
+       "checksum": "8e3a96566e437fd8d4cd05152fa58ff2bcd0a7cea06b3093d9a61052fa6bcb6c",
+       "endLine": 338,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 321
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1358,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1311
+        }
+       ],
+       "checksum": "64256b1bb23fa8452266ad2685c27d68d01748eb5b3c7fbad9556dfc6f3b0548",
+       "endLine": 1358,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1311
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1399,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1364
+        }
+       ],
+       "checksum": "1d538756507a0e65f9253fffbc25b058a9cf79aa4f158738c81796ae4103cfb5",
+       "endLine": 1399,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1364
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1305,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1265
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 1305,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1265
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1061,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1051
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 1061,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1051
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 179,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 164
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 179,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 164
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "d8540e6911fcda830169163c5bc7e3ca277faad5a961610b8cff87c268b6256f",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "61362991962e9a3ae2a8a01f8da5dfa4ca59bd75cce3063840d487003e2095de",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "6b1069cd12010366cec0b53d03a977bd0a12db4d2e57447594c6b47607ae2fe4",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "2e5ac415511a7ee12a96ffd9d1c9b5648bd0a62e047f2f0617375a95e29aafca",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "318f61adcd3394a8c030d1dd0480fa3ac56cfd4294951d030c81fae07a32be36",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "6c06d5ee7d97971729d097c368a02c1fa250bffac3235381f84d3457691878a2",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 51,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "dfbf93af8fd967d55069d6c5df434410808b039fe2f17b3e170d1ee054654e2a",
+       "endLine": 51,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.034",
+    "totalMonthlyCost": "24.82",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "resourceType": "aws_elasticache_replication_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_replication_group.this",
+         "endLine": 130,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 76
+        }
+       ],
+       "checksum": "6e6e24ee9c6a64df90f6e5762db70946a004fb274231eb6702576b707803d6af",
+       "endLine": 130,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 76
+      },
+      "hourlyCost": "0.034",
+      "monthlyCost": "24.82",
+      "costComponents": [
+       {
+        "name": "ElastiCache (on-demand, cache.t4g.small)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.034",
+        "hourlyCost": "0.034",
+        "monthlyCost": "24.82",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.elasticache.aws_cloudwatch_log_group.this[\"slow-log\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 231,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 221
+        }
+       ],
+       "checksum": "e3be94599fe73acb1487aa65fb61169c0b08db02749dee7bc7ab8166fbf9b898",
+       "endLine": 231,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 221
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.elasticache.aws_elasticache_parameter_group.this[0]",
+      "resourceType": "aws_elasticache_parameter_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_parameter_group.this",
+         "endLine": 272,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 251
+        }
+       ],
+       "checksum": "4800fc769bb87e689a1353443aaaa860785ba7283c733f1d104798c15cc961e2",
+       "endLine": 272,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 251
+      }
+     },
+     {
+      "name": "module.elasticache.aws_elasticache_subnet_group.this[0]",
+      "resourceType": "aws_elasticache_subnet_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_subnet_group.this",
+         "endLine": 295,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 283
+        }
+       ],
+       "checksum": "12f95097f951f28d06521d16c38dff7c3c584cbb78e769e87e8d0257dfa56d63",
+       "endLine": 295,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 283
+      }
+     },
+     {
+      "name": "module.elasticache.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 319,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 306
+        }
+       ],
+       "checksum": "cde539fa80c6ed9ae6c6efcc5c46ba45fa69f21bdcc34d42a8d6ec4032c026a2",
+       "endLine": 319,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 306
+      }
+     },
+     {
+      "name": "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress_vpc\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 67,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 338,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+         "startLine": 321
+        }
+       ],
+       "checksum": "8e3a96566e437fd8d4cd05152fa58ff2bcd0a7cea06b3093d9a61052fa6bcb6c",
+       "endLine": 338,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/main.tf",
+       "startLine": 321
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1358,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1311
+        }
+       ],
+       "checksum": "64256b1bb23fa8452266ad2685c27d68d01748eb5b3c7fbad9556dfc6f3b0548",
+       "endLine": 1358,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1311
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1399,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1364
+        }
+       ],
+       "checksum": "1d538756507a0e65f9253fffbc25b058a9cf79aa4f158738c81796ae4103cfb5",
+       "endLine": 1399,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1364
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1305,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1265
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 1305,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1265
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1061,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1051
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 1061,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1051
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 179,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 164
+        }
+       ],
+       "checksum": "ff8704df575b51eade04507c203a7845b729618f7b4c9670b559b21bdd2e60fa",
+       "endLine": 179,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 164
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "d8540e6911fcda830169163c5bc7e3ca277faad5a961610b8cff87c268b6256f",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "61362991962e9a3ae2a8a01f8da5dfa4ca59bd75cce3063840d487003e2095de",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "6b1069cd12010366cec0b53d03a977bd0a12db4d2e57447594c6b47607ae2fe4",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "2e5ac415511a7ee12a96ffd9d1c9b5648bd0a62e047f2f0617375a95e29aafca",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "318f61adcd3394a8c030d1dd0480fa3ac56cfd4294951d030c81fae07a32be36",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "6c06d5ee7d97971729d097c368a02c1fa250bffac3235381f84d3457691878a2",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-redis-replication-group",
+       "Name": "ex-redis-replication-group",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 85,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/main.tf",
+         "startLine": 73
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 51,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "dfbf93af8fd967d55069d6c5df434410808b039fe2f17b3e170d1ee054654e2a",
+       "endLine": 51,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpu4vbvyvj/repo/examples/redis-replication-group/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.034",
+    "totalMonthlyCost": "24.82",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 28,
+    "totalSupportedResources": 2,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 2,
+    "totalNoPriceResources": 26,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_elasticache_parameter_group": 1,
+     "aws_elasticache_subnet_group": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 6,
+     "aws_security_group": 1,
+     "aws_subnet": 6,
+     "aws_vpc": 1,
+     "aws_vpc_security_group_ingress_rule": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.034",
+ "totalMonthlyCost": "24.82",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.034",
+ "pastTotalMonthlyCost": "24.82",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:39:08.32461Z",
+ "summary": {
+  "totalDetectedResources": 28,
+  "totalSupportedResources": 2,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 2,
+  "totalNoPriceResources": 26,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_elasticache_parameter_group": 1,
+   "aws_elasticache_subnet_group": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 6,
+   "aws_security_group": 1,
+   "aws_subnet": 6,
+   "aws_vpc": 1,
+   "aws_vpc_security_group_ingress_rule": 1
+  }
+ }
+}

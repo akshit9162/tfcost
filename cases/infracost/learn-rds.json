@@ -1,0 +1,910 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_i26y4zyj",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo",
+    "type": "terraform_dir",
+    "policySha": "56326c67c0efbdf7915074bbcb10b8d122632823",
+    "pastPolicySha": "56326c67c0efbdf7915074bbcb10b8d122632823",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+      "startLine": 4,
+      "endLine": 6
+     }
+    ],
+    "remoteModuleCalls": [
+     "https://github.com/terraform-aws-modules/terraform-aws-vpc"
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "aws_db_instance.education",
+      "resourceType": "aws_db_instance",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_db_instance.education",
+         "endLine": 77,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 64
+        }
+       ],
+       "checksum": "ab5c6b61848144dfd91a448d114e2bed91ccc37e9085eb57d8cedabd7ba49ddc",
+       "endLine": 77,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 64
+      },
+      "hourlyCost": "0.018787671232876718",
+      "monthlyCost": "13.715",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t3.micro)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.018",
+        "hourlyCost": "0.018",
+        "monthlyCost": "13.14",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0068493150684932",
+        "monthlyQuantity": "5",
+        "price": "0.115",
+        "hourlyCost": "0.000787671232876718",
+        "monthlyCost": "0.575",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "aws_db_parameter_group.education",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_db_parameter_group.education",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 54
+        }
+       ],
+       "checksum": "939c5d7e3ce48b31ed86725bb81a46bbfab51bd0e0f44fb37b70402e311aedf7",
+       "endLine": 62,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 54
+      }
+     },
+     {
+      "name": "aws_db_subnet_group.education",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Name": "Education"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "attributesWithUnknownKeys": [
+        {
+         "attribute": "subnet_ids",
+         "missingVariables": [
+          "module.vpc.public_subnets"
+         ]
+        }
+       ],
+       "calls": [
+        {
+         "blockName": "aws_db_subnet_group.education",
+         "endLine": 29,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 22
+        }
+       ],
+       "checksum": "18f3d8ecfe0c8735731279ca6c238130231fc822c76cda989d3f8830822c57a0",
+       "endLine": 29,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 22
+      }
+     },
+     {
+      "name": "aws_security_group.rds",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Name": "education_rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "attributesWithUnknownKeys": [
+        {
+         "attribute": "vpc_id",
+         "missingVariables": [
+          "module.vpc.vpc_id"
+         ]
+        }
+       ],
+       "calls": [
+        {
+         "blockName": "aws_security_group.rds",
+         "endLine": 52,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 31
+        }
+       ],
+       "checksum": "816b259d304c949cca6435149e217909460f405fa70b9a9d3cb22fadd28302f9",
+       "endLine": 52,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 31
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Name": "education-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1500,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1451
+        }
+       ],
+       "checksum": "9f5e2a2459b454345d03165491df23c980e8fe30f1c66bcc91e2a977f1e79b4c",
+       "endLine": 1500,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1451
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Name": "education-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1543,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1506
+        }
+       ],
+       "checksum": "7859da22ab8863078892b615a9972b5bc62b603d6f9a9e905e670b11cb05eeac",
+       "endLine": 1543,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1506
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Name": "education-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1445,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1403
+        }
+       ],
+       "checksum": "cfd49aa5fefa848ead75f3e37ac1dd3c5de163fe8ccc7a789bff813b57ba015c",
+       "endLine": 1445,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1403
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Name": "education"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "87446169c95fece8dcb11cf9d432e94f7992f5e0aec1d3a0eb278bb5df01314e",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Name": "education-public"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "9fefe5fdb9c3c1e6be951a2ad813dcb75613a31f16883754bb8556740b55c2f3",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Name": "education-public-us-east-2a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "79b2df7558a295866111a4d30e049f1f8dcfc4edf0e25a2a8b0ef877b58f8bca",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Name": "education-public-us-east-2b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "a5e55d53dba91bc9935c216da09c34329b3432b22c8722dca00cd9260f43c3a5",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Name": "education-public-us-east-2c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "29279be5a50936cce61a62b7e1ff9e1337f0c3b09317e22bf65bbd17099a73d9",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Name": "education"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "35929492dab28f1769a0b66779fa46d21876c2584b8aba01840883365d7b5782",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.018787671232876718",
+    "totalMonthlyCost": "13.715",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "aws_db_instance.education",
+      "resourceType": "aws_db_instance",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_db_instance.education",
+         "endLine": 77,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 64
+        }
+       ],
+       "checksum": "ab5c6b61848144dfd91a448d114e2bed91ccc37e9085eb57d8cedabd7ba49ddc",
+       "endLine": 77,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 64
+      },
+      "hourlyCost": "0.018787671232876718",
+      "monthlyCost": "13.715",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t3.micro)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.018",
+        "hourlyCost": "0.018",
+        "monthlyCost": "13.14",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0068493150684932",
+        "monthlyQuantity": "5",
+        "price": "0.115",
+        "hourlyCost": "0.000787671232876718",
+        "monthlyCost": "0.575",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "aws_db_parameter_group.education",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_db_parameter_group.education",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 54
+        }
+       ],
+       "checksum": "939c5d7e3ce48b31ed86725bb81a46bbfab51bd0e0f44fb37b70402e311aedf7",
+       "endLine": 62,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 54
+      }
+     },
+     {
+      "name": "aws_db_subnet_group.education",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Name": "Education"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "attributesWithUnknownKeys": [
+        {
+         "attribute": "subnet_ids",
+         "missingVariables": [
+          "module.vpc.public_subnets"
+         ]
+        }
+       ],
+       "calls": [
+        {
+         "blockName": "aws_db_subnet_group.education",
+         "endLine": 29,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 22
+        }
+       ],
+       "checksum": "18f3d8ecfe0c8735731279ca6c238130231fc822c76cda989d3f8830822c57a0",
+       "endLine": 29,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 22
+      }
+     },
+     {
+      "name": "aws_security_group.rds",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Name": "education_rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "attributesWithUnknownKeys": [
+        {
+         "attribute": "vpc_id",
+         "missingVariables": [
+          "module.vpc.vpc_id"
+         ]
+        }
+       ],
+       "calls": [
+        {
+         "blockName": "aws_security_group.rds",
+         "endLine": 52,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 31
+        }
+       ],
+       "checksum": "816b259d304c949cca6435149e217909460f405fa70b9a9d3cb22fadd28302f9",
+       "endLine": 52,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+       "startLine": 31
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Name": "education-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1500,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1451
+        }
+       ],
+       "checksum": "9f5e2a2459b454345d03165491df23c980e8fe30f1c66bcc91e2a977f1e79b4c",
+       "endLine": 1500,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1451
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Name": "education-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1543,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1506
+        }
+       ],
+       "checksum": "7859da22ab8863078892b615a9972b5bc62b603d6f9a9e905e670b11cb05eeac",
+       "endLine": 1543,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1506
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Name": "education-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1445,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1403
+        }
+       ],
+       "checksum": "cfd49aa5fefa848ead75f3e37ac1dd3c5de163fe8ccc7a789bff813b57ba015c",
+       "endLine": 1445,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1403
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Name": "education"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "87446169c95fece8dcb11cf9d432e94f7992f5e0aec1d3a0eb278bb5df01314e",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Name": "education-public"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "9fefe5fdb9c3c1e6be951a2ad813dcb75613a31f16883754bb8556740b55c2f3",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Name": "education-public-us-east-2a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "79b2df7558a295866111a4d30e049f1f8dcfc4edf0e25a2a8b0ef877b58f8bca",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Name": "education-public-us-east-2b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "a5e55d53dba91bc9935c216da09c34329b3432b22c8722dca00cd9260f43c3a5",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Name": "education-public-us-east-2c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "29279be5a50936cce61a62b7e1ff9e1337f0c3b09317e22bf65bbd17099a73d9",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Name": "education"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf:4",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 20,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/main.tf",
+         "startLine": 10
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "35929492dab28f1769a0b66779fa46d21876c2584b8aba01840883365d7b5782",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpt0g5ry33/repo/.infracost/terraform_modules/cdf3b0ecd68aeccc594464507cc42515/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.018787671232876718",
+    "totalMonthlyCost": "13.715",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 17,
+    "totalSupportedResources": 1,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 1,
+    "totalNoPriceResources": 16,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_db_parameter_group": 1,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 1,
+     "aws_route_table_association": 3,
+     "aws_security_group": 1,
+     "aws_subnet": 3,
+     "aws_vpc": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.018787671232876718",
+ "totalMonthlyCost": "13.715",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.018787671232876718",
+ "pastTotalMonthlyCost": "13.715",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:40:40.00388Z",
+ "summary": {
+  "totalDetectedResources": 17,
+  "totalSupportedResources": 1,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 1,
+  "totalNoPriceResources": 16,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_db_parameter_group": 1,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 1,
+   "aws_route_table_association": 3,
+   "aws_security_group": 1,
+   "aws_subnet": 3,
+   "aws_vpc": 1
+  }
+ }
+}

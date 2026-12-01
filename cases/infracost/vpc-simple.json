@@ -1,0 +1,739 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_2vgukalf",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple",
+    "type": "terraform_dir",
+    "policySha": "4b246c47b51c5839b8c4a93d27512a6aabd37a36",
+    "pastPolicySha": "4b246c47b51c5839b8c4a93d27512a6aabd37a36",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [],
+    "freeResources": [
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "2d15c301b9be3d953dbdf3393b7a07623bf35f62b05855a46fed4f96720390e6",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "2f7b794556b182eefdae9c8df0778396808cae7afbc3c2f00ba3f9fa38e3e9ee",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "efb436948a68b10ed6eb433a66934c8e2604916077d8e3223a88a10c54f4d4ca",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5e8b93bb419ddcb62bb5eccd3e448046ce95da6c10ba2b30b7bdaee401587560",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "0eeac59d13dac4f45de1f7377c9a6cae930f41e5ec3b255510e7dfbff89c3497",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "06663d6f4f813fa4ee9d7d64dc8d5d75abe0433176d26f3cfb6cd9fea64e7a00",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "3f8dd44fda50bd853023ec6547ea73986d337708c31e3c3eac4e78df2a038d83",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "11d6f49f4c155d2edc796817615c0d91dffdb08dc032c1154b3994a01236e289",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "6bf6e88dda5a2a171590b7dcef750b5b5663d72e038be8b5f031d6caa57efe99",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "1ad8f7a30f82cfc89c057418865933d1b4810a4529fb2c4986a74f9fa0c74c58",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [],
+    "freeResources": [
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "2d15c301b9be3d953dbdf3393b7a07623bf35f62b05855a46fed4f96720390e6",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "2f7b794556b182eefdae9c8df0778396808cae7afbc3c2f00ba3f9fa38e3e9ee",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "efb436948a68b10ed6eb433a66934c8e2604916077d8e3223a88a10c54f4d4ca",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5e8b93bb419ddcb62bb5eccd3e448046ce95da6c10ba2b30b7bdaee401587560",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "0eeac59d13dac4f45de1f7377c9a6cae930f41e5ec3b255510e7dfbff89c3497",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "06663d6f4f813fa4ee9d7d64dc8d5d75abe0433176d26f3cfb6cd9fea64e7a00",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "3f8dd44fda50bd853023ec6547ea73986d337708c31e3c3eac4e78df2a038d83",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "11d6f49f4c155d2edc796817615c0d91dffdb08dc032c1154b3994a01236e289",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "6bf6e88dda5a2a171590b7dcef750b5b5663d72e038be8b5f031d6caa57efe99",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-simple",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-vpc",
+       "Name": "ex-simple"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 35,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/examples/simple/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "1ad8f7a30f82cfc89c057418865933d1b4810a4529fb2c4986a74f9fa0c74c58",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp3yq4s5ur/repo/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 13,
+    "totalSupportedResources": 0,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 0,
+    "totalNoPriceResources": 13,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_route_table": 3,
+     "aws_route_table_association": 3,
+     "aws_subnet": 3,
+     "aws_vpc": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0",
+ "totalMonthlyCost": "0",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0",
+ "pastTotalMonthlyCost": "0",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:37:36.48797Z",
+ "summary": {
+  "totalDetectedResources": 13,
+  "totalSupportedResources": 0,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 0,
+  "totalNoPriceResources": 13,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_route_table": 3,
+   "aws_route_table_association": 3,
+   "aws_subnet": 3,
+   "aws_vpc": 1
+  }
+ }
+}

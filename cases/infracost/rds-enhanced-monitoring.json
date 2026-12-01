@@ -1,0 +1,1827 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_jggkhlqj",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring",
+    "type": "terraform_dir",
+    "policySha": "a3f31fb58592e59cdf15bd3290010b8daa9c7e38",
+    "pastPolicySha": "a3f31fb58592e59cdf15bd3290010b8daa9c7e38",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "4820277e34568d732f927ea74c3ceb6f2ddac58670db38d81ac96ce4e2d1ebcb",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.5079315068493150678",
+      "monthlyCost": "370.79",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Multi-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.277",
+        "hourlyCost": "0.277",
+        "monthlyCost": "202.21",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.253",
+        "hourlyCost": "0.0069315068493150678",
+        "monthlyCost": "5.06",
+        "priceNotFound": false
+       },
+       {
+        "name": "Performance Insights API",
+        "unit": "1000 requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.01",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Extended support (year 1)",
+        "unit": "vCPU-hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.112",
+        "hourlyCost": "0.224",
+        "monthlyCost": "163.52",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "aws_iam_role.rds_enhanced_monitoring",
+      "resourceType": "aws_iam_role",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_iam_role.rds_enhanced_monitoring",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 71
+        }
+       ],
+       "checksum": "6cdcfa58bad61ba5431cdd23ebf3c4230af51f1451e3d87b5736fd27edefcda6",
+       "endLine": 74,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+       "startLine": 71
+      }
+     },
+     {
+      "name": "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_iam_role.enhanced_monitoring",
+         "endLine": 212,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+         "startLine": 197
+        }
+       ],
+       "checksum": "19cc1354c5a94475867fd1c61a6e072f3f6e3d8de7838e195a7e7e97c7436f08",
+       "endLine": 212,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+       "startLine": 197
+      }
+     },
+     {
+      "name": "module.db.module.db_option_group.aws_db_option_group.this[0]",
+      "resourceType": "aws_db_option_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_option_group",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 44
+        },
+        {
+         "blockName": "aws_db_option_group.this",
+         "endLine": 57,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_option_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "6f8fd04e5788255564415b18ef4135bd13f0b68b817dd81dacfd35cf22bb4ccb",
+       "endLine": 57,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_option_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.db.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "7c74118fbe0f2b6793d2d33cc365addbad7e7b62346e77024f9f217798fade7f",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 137,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 117
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "fb6fb7d2e123d2dfba3e08b0f0d97ff40808104c0b15c645e7c1b306142834f5",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "deb06eec9d08c840123ce37cc7cb6ec3eca7807dd93d9436bf07e45633899e27",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "8ee58f9effb5948b710924242665ddab4e63b58308e924c24d51525015521e74",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "c8cc6ec553bacab2065de307a9a4d48d7e0e683cfd50f12065fdbebbc0a688b5",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "c3e18da4b5a0312d0de392301a8e10d18d8148decccca4b72fc0a6c51487efc0",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "ca8024aae528377532b2cdb820c2f8672c06c63a2ec2a90820a3edaba6eb09e2",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "fc2d50e0520197c78153fbb25a6d4e05242811808daef0611b299df53cee26bb",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "8c9eabaa9adccdce92d15f85bced23f058e8675de878426097d82ac6f7611e4e",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "6952e9bc072d00b0fc842cea41dd6697a5ec95ad2a0f0ef157b8661d67a2bc56",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "0b9f16f96da448f41e3609ef8a2755233fe3654e830dcf3c156a199e5461ee8b",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "44f12be34252f5b540c48a492167873b17c3b794e1660d624dc57ae3a0875420",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "011f8fac1fae16f22eab58ead8b2d8cbc69d76a723c55661618036593381e15e",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "20ece516df003a28f395134184af5035b16e95eac938123c8ee26a8ac51c651b",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "e67e876eb7a0827d90244abb10b571c536282f79436952e1f34997763b4d0b9a",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.5079315068493150678",
+    "totalMonthlyCost": "370.79",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "4820277e34568d732f927ea74c3ceb6f2ddac58670db38d81ac96ce4e2d1ebcb",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.5079315068493150678",
+      "monthlyCost": "370.79",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Multi-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.277",
+        "hourlyCost": "0.277",
+        "monthlyCost": "202.21",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.253",
+        "hourlyCost": "0.0069315068493150678",
+        "monthlyCost": "5.06",
+        "priceNotFound": false
+       },
+       {
+        "name": "Performance Insights API",
+        "unit": "1000 requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.01",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Extended support (year 1)",
+        "unit": "vCPU-hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.112",
+        "hourlyCost": "0.224",
+        "monthlyCost": "163.52",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "aws_iam_role.rds_enhanced_monitoring",
+      "resourceType": "aws_iam_role",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_iam_role.rds_enhanced_monitoring",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 71
+        }
+       ],
+       "checksum": "6cdcfa58bad61ba5431cdd23ebf3c4230af51f1451e3d87b5736fd27edefcda6",
+       "endLine": 74,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+       "startLine": 71
+      }
+     },
+     {
+      "name": "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_iam_role.enhanced_monitoring",
+         "endLine": 212,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+         "startLine": 197
+        }
+       ],
+       "checksum": "19cc1354c5a94475867fd1c61a6e072f3f6e3d8de7838e195a7e7e97c7436f08",
+       "endLine": 212,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_instance/main.tf",
+       "startLine": 197
+      }
+     },
+     {
+      "name": "module.db.module.db_option_group.aws_db_option_group.this[0]",
+      "resourceType": "aws_db_option_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_option_group",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 44
+        },
+        {
+         "blockName": "aws_db_option_group.this",
+         "endLine": 57,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_option_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "6f8fd04e5788255564415b18ef4135bd13f0b68b817dd81dacfd35cf22bb4ccb",
+       "endLine": 57,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_option_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.db.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 65,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "7c74118fbe0f2b6793d2d33cc365addbad7e7b62346e77024f9f217798fade7f",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 137,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 117
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "fb6fb7d2e123d2dfba3e08b0f0d97ff40808104c0b15c645e7c1b306142834f5",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "deb06eec9d08c840123ce37cc7cb6ec3eca7807dd93d9436bf07e45633899e27",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "8ee58f9effb5948b710924242665ddab4e63b58308e924c24d51525015521e74",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "c8cc6ec553bacab2065de307a9a4d48d7e0e683cfd50f12065fdbebbc0a688b5",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "23f0bf82634ef7e0455ed0d12bb320ba5735d3a2cbb696532caaffdae4ed39dd",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "c3e18da4b5a0312d0de392301a8e10d18d8148decccca4b72fc0a6c51487efc0",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "ca8024aae528377532b2cdb820c2f8672c06c63a2ec2a90820a3edaba6eb09e2",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "fc2d50e0520197c78153fbb25a6d4e05242811808daef0611b299df53cee26bb",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "8c9eabaa9adccdce92d15f85bced23f058e8675de878426097d82ac6f7611e4e",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "6952e9bc072d00b0fc842cea41dd6697a5ec95ad2a0f0ef157b8661d67a2bc56",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "0b9f16f96da448f41e3609ef8a2755233fe3654e830dcf3c156a199e5461ee8b",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "44f12be34252f5b540c48a492167873b17c3b794e1660d624dc57ae3a0875420",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "011f8fac1fae16f22eab58ead8b2d8cbc69d76a723c55661618036593381e15e",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "20ece516df003a28f395134184af5035b16e95eac938123c8ee26a8ac51c651b",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "enhanced-monitoring",
+       "Name": "enhanced-monitoring",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 115,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/main.tf",
+         "startLine": 100
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "e67e876eb7a0827d90244abb10b571c536282f79436952e1f34997763b4d0b9a",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpj0ylj3t7/repo/examples/enhanced-monitoring/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.5079315068493150678",
+    "totalMonthlyCost": "370.79",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 38,
+    "totalSupportedResources": 1,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 1,
+    "totalNoPriceResources": 37,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_db_option_group": 1,
+     "aws_db_parameter_group": 1,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_iam_role": 2,
+     "aws_iam_role_policy_attachment": 2,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 9,
+     "aws_security_group": 1,
+     "aws_security_group_rule": 1,
+     "aws_subnet": 9,
+     "aws_vpc": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.5079315068493150678",
+ "totalMonthlyCost": "370.79",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.5079315068493150678",
+ "pastTotalMonthlyCost": "370.79",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:41:46.108734Z",
+ "summary": {
+  "totalDetectedResources": 38,
+  "totalSupportedResources": 1,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 1,
+  "totalNoPriceResources": 37,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_db_option_group": 1,
+   "aws_db_parameter_group": 1,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_iam_role": 2,
+   "aws_iam_role_policy_attachment": 2,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 9,
+   "aws_security_group": 1,
+   "aws_security_group_rule": 1,
+   "aws_subnet": 9,
+   "aws_vpc": 1
+  }
+ }
+}

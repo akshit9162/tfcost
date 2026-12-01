@@ -1,0 +1,2079 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_ai6lca7d",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql",
+    "type": "terraform_dir",
+    "policySha": "3ff9c03f476074beba18dde718f8990d4093b36e",
+    "pastPolicySha": "3ff9c03f476074beba18dde718f8990d4093b36e",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "high"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "cc7094d6422e11aed2e702f1d5df1a5eacd0c66b4666b4a3ade22b13957d289d",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.5079315068493150678",
+      "monthlyCost": "370.79",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Multi-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.277",
+        "hourlyCost": "0.277",
+        "monthlyCost": "202.21",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.253",
+        "hourlyCost": "0.0069315068493150678",
+        "monthlyCost": "5.06",
+        "priceNotFound": false
+       },
+       {
+        "name": "Performance Insights API",
+        "unit": "1000 requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.01",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Extended support (year 1)",
+        "unit": "vCPU-hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.112",
+        "hourlyCost": "0.224",
+        "monthlyCost": "163.52",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db_default",
+         "endLine": 120,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 90
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "84cd2c39ef98fdb0cc8d1e83730b58e93fdec24f4030a0faca0e75ea4a47ba18",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.396794520547945202",
+      "monthlyCost": "289.66",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.138",
+        "hourlyCost": "0.138",
+        "monthlyCost": "100.74",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.273972602739726",
+        "monthlyQuantity": "200",
+        "price": "0.127",
+        "hourlyCost": "0.034794520547945202",
+        "monthlyCost": "25.4",
+        "priceNotFound": false
+       },
+       {
+        "name": "Extended support (year 1)",
+        "unit": "vCPU-hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.112",
+        "hourlyCost": "0.224",
+        "monthlyCost": "163.52",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"general\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "high"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 178,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 167
+        }
+       ],
+       "checksum": "1e075b631ef65b2fc431f7dc8990cff004d1b0934c0f627b4e60fced011cbcc9",
+       "endLine": 178,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 167
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_iam_role.enhanced_monitoring",
+         "endLine": 212,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 197
+        }
+       ],
+       "checksum": "a1d79ab0232d5d029dc2dc29da75aafba5c8dabf27e863c3af33bffceea6ee44",
+       "endLine": 212,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 197
+      }
+     },
+     {
+      "name": "module.db.module.db_option_group.aws_db_option_group.this[0]",
+      "resourceType": "aws_db_option_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "low"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_option_group",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 44
+        },
+        {
+         "blockName": "aws_db_option_group.this",
+         "endLine": 57,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_option_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "fa144703ff91ee0ba097d462415d94d42d1443aea2ec6b5f1202f1710010605d",
+       "endLine": 57,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_option_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.db.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "low"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "6fb0cee45412483bfb403651677200b4b52c15631270fdd88fe8f313ff7c08f6",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 173,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 153
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "c155412c35386dd7b472b9b0c42f04229c398d866b99f7f2b1b2ce962f61b149",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "e3718da69b5a8facbae309f55ee7f9d6de681ea32ff71ad5f202ab5937dec73d",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "6c5b07eb376fa39794d93511a2ae7e554e82899ed820c3b97eb262af9d3e3c27",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "d7b2a3a4e10b8295a8acf9e6ae66020dbf1bc16df3600182d63e4a9e8bf24d92",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "a74b6aaf232980436a8b31477a7c0efba2f5c16821a5c30852dea704c79c2d49",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "5d211772b93a29b75cc3309541a4b9390938705fa3502b0fd80dbbe559a0c3be",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "de6400667f74d6af7d90cf0230ed096ebe4dab332b5a7a3cb8e6fd3c7af726fc",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "2fd2b1a9082ddb85a98954272c12e86bc986f0c9ef37f7481697cbcb64dfdbb6",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "d9e402c470fcb09133b927d456293a2f57319b2e5b9e226cc24cb131a8bf2afe",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "343c3ff931e95053a60d4389d58125f3e5d5939fbe54bf0dd553186875d093b2",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "ae89136190cba295bb07b4eda3b9066f768cdba21dd1ecd644dee393b4c4f25d",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "c69327ad2bec64727272f203b78ef78c153a9abd2c1c0c02ca1e71bd1f9f0873",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "24ae5e917768b8970909d61763c6e182671137c5c8a632f172e08b4181814108",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "f09febfb8e66bda6f8c28b0d5fa67b320c6775bd9069e9eca898f7a786479ff2",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.9047260273972602698",
+    "totalMonthlyCost": "660.45",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "high"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "cc7094d6422e11aed2e702f1d5df1a5eacd0c66b4666b4a3ade22b13957d289d",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.5079315068493150678",
+      "monthlyCost": "370.79",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Multi-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.277",
+        "hourlyCost": "0.277",
+        "monthlyCost": "202.21",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.253",
+        "hourlyCost": "0.0069315068493150678",
+        "monthlyCost": "5.06",
+        "priceNotFound": false
+       },
+       {
+        "name": "Performance Insights API",
+        "unit": "1000 requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.01",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Extended support (year 1)",
+        "unit": "vCPU-hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.112",
+        "hourlyCost": "0.224",
+        "monthlyCost": "163.52",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db_default",
+         "endLine": 120,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 90
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "84cd2c39ef98fdb0cc8d1e83730b58e93fdec24f4030a0faca0e75ea4a47ba18",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.396794520547945202",
+      "monthlyCost": "289.66",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t4g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.138",
+        "hourlyCost": "0.138",
+        "monthlyCost": "100.74",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.273972602739726",
+        "monthlyQuantity": "200",
+        "price": "0.127",
+        "hourlyCost": "0.034794520547945202",
+        "monthlyCost": "25.4",
+        "priceNotFound": false
+       },
+       {
+        "name": "Extended support (year 1)",
+        "unit": "vCPU-hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.112",
+        "hourlyCost": "0.224",
+        "monthlyCost": "163.52",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"general\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "high"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 178,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 167
+        }
+       ],
+       "checksum": "1e075b631ef65b2fc431f7dc8990cff004d1b0934c0f627b4e60fced011cbcc9",
+       "endLine": 178,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 167
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_iam_role.enhanced_monitoring",
+         "endLine": 212,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+         "startLine": 197
+        }
+       ],
+       "checksum": "a1d79ab0232d5d029dc2dc29da75aafba5c8dabf27e863c3af33bffceea6ee44",
+       "endLine": 212,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_instance/main.tf",
+       "startLine": 197
+      }
+     },
+     {
+      "name": "module.db.module.db_option_group.aws_db_option_group.this[0]",
+      "resourceType": "aws_db_option_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "low"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_option_group",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 44
+        },
+        {
+         "blockName": "aws_db_option_group.this",
+         "endLine": 57,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_option_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "fa144703ff91ee0ba097d462415d94d42d1443aea2ec6b5f1202f1710010605d",
+       "endLine": 57,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_option_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.db.module.db_parameter_group.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds",
+       "Sensitive": "low"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 88,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "module.db_parameter_group",
+         "endLine": 42,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/main.tf",
+         "startLine": 27
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 38,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_parameter_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "6fb0cee45412483bfb403651677200b4b52c15631270fdd88fe8f313ff7c08f6",
+       "endLine": 38,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/modules/db_parameter_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 173,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 153
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "c155412c35386dd7b472b9b0c42f04229c398d866b99f7f2b1b2ce962f61b149",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "e3718da69b5a8facbae309f55ee7f9d6de681ea32ff71ad5f202ab5937dec73d",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "6c5b07eb376fa39794d93511a2ae7e554e82899ed820c3b97eb262af9d3e3c27",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "d7b2a3a4e10b8295a8acf9e6ae66020dbf1bc16df3600182d63e4a9e8bf24d92",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "551265ebd05c5280550d4f957a2369a4bfa3b625b608419af79cf4b96c0e6832",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "a74b6aaf232980436a8b31477a7c0efba2f5c16821a5c30852dea704c79c2d49",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "5d211772b93a29b75cc3309541a4b9390938705fa3502b0fd80dbbe559a0c3be",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "de6400667f74d6af7d90cf0230ed096ebe4dab332b5a7a3cb8e6fd3c7af726fc",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "2fd2b1a9082ddb85a98954272c12e86bc986f0c9ef37f7481697cbcb64dfdbb6",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "d9e402c470fcb09133b927d456293a2f57319b2e5b9e226cc24cb131a8bf2afe",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "343c3ff931e95053a60d4389d58125f3e5d5939fbe54bf0dd553186875d093b2",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "ae89136190cba295bb07b4eda3b9066f768cdba21dd1ecd644dee393b4c4f25d",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "c69327ad2bec64727272f203b78ef78c153a9abd2c1c0c02ca1e71bd1f9f0873",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "24ae5e917768b8970909d61763c6e182671137c5c8a632f172e08b4181814108",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "complete-mysql",
+       "Name": "complete-mysql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/main.tf",
+         "startLine": 136
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "f09febfb8e66bda6f8c28b0d5fa67b320c6775bd9069e9eca898f7a786479ff2",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpow25yelk/repo/examples/complete-mysql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.9047260273972602698",
+    "totalMonthlyCost": "660.45",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 38,
+    "totalSupportedResources": 3,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 3,
+    "totalNoPriceResources": 35,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_db_option_group": 1,
+     "aws_db_parameter_group": 1,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_iam_role": 1,
+     "aws_iam_role_policy_attachment": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 9,
+     "aws_security_group": 1,
+     "aws_security_group_rule": 1,
+     "aws_subnet": 9,
+     "aws_vpc": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.9047260273972602698",
+ "totalMonthlyCost": "660.45",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.9047260273972602698",
+ "pastTotalMonthlyCost": "660.45",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:37:05.502619Z",
+ "summary": {
+  "totalDetectedResources": 38,
+  "totalSupportedResources": 3,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 3,
+  "totalNoPriceResources": 35,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_db_option_group": 1,
+   "aws_db_parameter_group": 1,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_iam_role": 1,
+   "aws_iam_role_policy_attachment": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 9,
+   "aws_security_group": 1,
+   "aws_security_group_rule": 1,
+   "aws_subnet": 9,
+   "aws_vpc": 1
+  }
+ }
+}

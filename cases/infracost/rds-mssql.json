@@ -1,0 +1,1993 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_efux72iu",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql",
+    "type": "terraform_dir",
+    "policySha": "d9f7590d62e2fce299ee530aedeb98f813a6f340",
+    "pastPolicySha": "d9f7590d62e2fce299ee530aedeb98f813a6f340",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     },
+     {
+      "name": "aws.region2",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+      "startLine": 90,
+      "endLine": 93
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "39d82538f11d9579fb4e157c3a096a9edb83f6b2e99be94ede19ab1e907dd15b",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.1764794520547945202",
+      "monthlyCost": "128.83",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t3.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.173",
+        "hourlyCost": "0.173",
+        "monthlyCost": "126.29",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.127",
+        "hourlyCost": "0.0034794520547945202",
+        "monthlyCost": "2.54",
+        "priceNotFound": false
+       },
+       {
+        "name": "Additional backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.095",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Performance Insights API",
+        "unit": "1000 requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.01",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "aws_directory_service_directory.demo",
+      "resourceType": "aws_directory_service_directory",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_directory_service_directory.demo",
+         "endLine": 155,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 142
+        }
+       ],
+       "checksum": "5f227e02276c4ccf2c1e1b475df75c430f159bcd8f201a19e45b8200142a2461",
+       "endLine": 155,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+       "startLine": 142
+      },
+      "hourlyCost": "0.126",
+      "monthlyCost": "91.98",
+      "costComponents": [
+       {
+        "name": "Directory service (Microsoft AD, Standard)",
+        "unit": "controllers",
+        "hourlyQuantity": "0.0027397260273973",
+        "monthlyQuantity": "2",
+        "price": "45.99",
+        "hourlyCost": "0.126",
+        "monthlyCost": "91.98",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"error\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 178,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+         "startLine": 167
+        }
+       ],
+       "checksum": "f69575ceccd8d4f3f73c5a2aff1b973dffd33c5ead186b630c35545a69e2aadc",
+       "endLine": 178,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+       "startLine": 167
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "aws_iam_role.rds_ad_auth",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_iam_role.rds_ad_auth",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 124
+        }
+       ],
+       "checksum": "7ecb402103ae1da386908c91d362f7deef8f555d0646f135448b833ce9f5b6de",
+       "endLine": 131,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+       "startLine": 124
+      }
+     },
+     {
+      "name": "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_iam_role.enhanced_monitoring",
+         "endLine": 212,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+         "startLine": 197
+        }
+       ],
+       "checksum": "419086b6c4e02f74ebb718c5492bc385e95bbe780a7392ec0edbf5b611263780",
+       "endLine": 212,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+       "startLine": 197
+      }
+     },
+     {
+      "name": "module.db.module.db_option_group.aws_db_option_group.this[0]",
+      "resourceType": "aws_db_option_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_option_group",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 44
+        },
+        {
+         "blockName": "aws_db_option_group.this",
+         "endLine": 57,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_option_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "12bf61f8d015110fa7d4abeb2177dc40889249949f4df5fc15758da5331b8ea6",
+       "endLine": 57,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_option_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 209,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 178
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "812797dd1791cf4794efe4b9022e8bbbd7a374e8accab1435a2186fce9b529e1",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "d28ec1295c00acfa643e19e60bfdfd36d34069b6829f21f17c527307dbfc5b63",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "af5180422e3136db6732f81bc11ea5e40e86d420c2378bd505fd2c08f782b401",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "61fbbd91a42c3e99939a2782c6a6d7bfd8c6fb28b39829c46e02a6123b96f170",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "bc8767fb6c96d99eb0b425727ed70c9655d58165b2eed931f9bcf7b3fbace56d",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "8fdf00460ecf479ba6a357c0ce062f34595ec5f1fb38b697b73d67c3a6cd29ba",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "97e70433e6040b36894217986bf8b2d504d9a1b4fb47df39a3bdc604251c07c1",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "dc19698bef0aab2e8989f66cf44a65e610a593bd938a23b0235902b60a942670",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "a19e421217f3fb40cdc4288700fbd721cc593513c2daccc92ca2ed131bda39d7",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "ca182232ba11175dd8779506cbb5fb86803bb4de8123b0282d9c2a1524a86b28",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "fc8e54316310b843b5e94b6a7d800bb8988d8f5746987fbc7b47606d48359933",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "d194a6452e5a5879b1fe94f69befcf284f3b3d69a861939b09be2f1f714ac699",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "758bf5ab536115490f737b08a88d3777526338fe3724b1ab3a3d1c65c2f2a33e",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "d371a54ca24b9c255e1c53459e5d72d00c64c1efdb3cabb89792718d08973465",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.3024794520547945202",
+    "totalMonthlyCost": "220.81",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "resourceType": "aws_db_instance",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_db_instance.this",
+         "endLine": 160,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+         "startLine": 30
+        }
+       ],
+       "checksum": "39d82538f11d9579fb4e157c3a096a9edb83f6b2e99be94ede19ab1e907dd15b",
+       "endLine": 160,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+       "startLine": 30
+      },
+      "hourlyCost": "0.1764794520547945202",
+      "monthlyCost": "128.83",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, Single-AZ, db.t3.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.173",
+        "hourlyCost": "0.173",
+        "monthlyCost": "126.29",
+        "priceNotFound": false
+       },
+       {
+        "name": "Storage (general purpose SSD, gp2)",
+        "unit": "GB",
+        "hourlyQuantity": "0.0273972602739726",
+        "monthlyQuantity": "20",
+        "price": "0.127",
+        "hourlyCost": "0.0034794520547945202",
+        "monthlyCost": "2.54",
+        "priceNotFound": false
+       },
+       {
+        "name": "Additional backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.095",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Performance Insights API",
+        "unit": "1000 requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.01",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "aws_directory_service_directory.demo",
+      "resourceType": "aws_directory_service_directory",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_directory_service_directory.demo",
+         "endLine": 155,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 142
+        }
+       ],
+       "checksum": "5f227e02276c4ccf2c1e1b475df75c430f159bcd8f201a19e45b8200142a2461",
+       "endLine": 155,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+       "startLine": 142
+      },
+      "hourlyCost": "0.126",
+      "monthlyCost": "91.98",
+      "costComponents": [
+       {
+        "name": "Directory service (Microsoft AD, Standard)",
+        "unit": "controllers",
+        "hourlyQuantity": "0.0027397260273973",
+        "monthlyQuantity": "2",
+        "price": "45.99",
+        "hourlyCost": "0.126",
+        "monthlyCost": "91.98",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"error\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 178,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+         "startLine": 167
+        }
+       ],
+       "checksum": "f69575ceccd8d4f3f73c5a2aff1b973dffd33c5ead186b630c35545a69e2aadc",
+       "endLine": 178,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+       "startLine": 167
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "aws_iam_role.rds_ad_auth",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "aws_iam_role.rds_ad_auth",
+         "endLine": 131,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 124
+        }
+       ],
+       "checksum": "7ecb402103ae1da386908c91d362f7deef8f555d0646f135448b833ce9f5b6de",
+       "endLine": 131,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+       "startLine": 124
+      }
+     },
+     {
+      "name": "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_instance",
+         "endLine": 171,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 64
+        },
+        {
+         "blockName": "aws_iam_role.enhanced_monitoring",
+         "endLine": 212,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+         "startLine": 197
+        }
+       ],
+       "checksum": "419086b6c4e02f74ebb718c5492bc385e95bbe780a7392ec0edbf5b611263780",
+       "endLine": 212,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_instance/main.tf",
+       "startLine": 197
+      }
+     },
+     {
+      "name": "module.db.module.db_option_group.aws_db_option_group.this[0]",
+      "resourceType": "aws_db_option_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.db",
+         "endLine": 74,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 26
+        },
+        {
+         "blockName": "module.db_option_group",
+         "endLine": 62,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/main.tf",
+         "startLine": 44
+        },
+        {
+         "blockName": "aws_db_option_group.this",
+         "endLine": 57,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_option_group/main.tf",
+         "startLine": 8
+        }
+       ],
+       "checksum": "12bf61f8d015110fa7d4abeb2177dc40889249949f4df5fc15758da5331b8ea6",
+       "endLine": 57,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/modules/db_option_group/main.tf",
+       "startLine": 8
+      }
+     },
+     {
+      "name": "module.security_group.aws_security_group.this_name_prefix[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.security_group",
+         "endLine": 209,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 178
+        },
+        {
+         "blockName": "aws_security_group.this_name_prefix",
+         "endLine": 60,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+         "startLine": 37
+        }
+       ],
+       "checksum": "812797dd1791cf4794efe4b9022e8bbbd7a374e8accab1435a2186fce9b529e1",
+       "endLine": 60,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/993d842e5fd783c5c4562ae18299922e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-security-group/blob/HEAD/main.tf",
+       "startLine": 37
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "d28ec1295c00acfa643e19e60bfdfd36d34069b6829f21f17c527307dbfc5b63",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "af5180422e3136db6732f81bc11ea5e40e86d420c2378bd505fd2c08f782b401",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "61fbbd91a42c3e99939a2782c6a6d7bfd8c6fb28b39829c46e02a6123b96f170",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "5cea23086d79dae9674ebbf2432d8607cd0f73cdbbec43afdfeffd8c581ec83f",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "bc8767fb6c96d99eb0b425727ed70c9655d58165b2eed931f9bcf7b3fbace56d",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "8fdf00460ecf479ba6a357c0ce062f34595ec5f1fb38b697b73d67c3a6cd29ba",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "97e70433e6040b36894217986bf8b2d504d9a1b4fb47df39a3bdc604251c07c1",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "dc19698bef0aab2e8989f66cf44a65e610a593bd938a23b0235902b60a942670",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "a19e421217f3fb40cdc4288700fbd721cc593513c2daccc92ca2ed131bda39d7",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "ca182232ba11175dd8779506cbb5fb86803bb4de8123b0282d9c2a1524a86b28",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "fc8e54316310b843b5e94b6a7d800bb8988d8f5746987fbc7b47606d48359933",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "d194a6452e5a5879b1fe94f69befcf284f3b3d69a861939b09be2f1f714ac699",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "758bf5ab536115490f737b08a88d3777526338fe3724b1ab3a3d1c65c2f2a33e",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "complete-mssql",
+       "Name": "complete-mssql",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-rds"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 176,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/main.tf",
+         "startLine": 161
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "d371a54ca24b9c255e1c53459e5d72d00c64c1efdb3cabb89792718d08973465",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp5ilydh05/repo/examples/complete-mssql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.3024794520547945202",
+    "totalMonthlyCost": "220.81",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 41,
+    "totalSupportedResources": 3,
+    "totalUnsupportedResources": 1,
+    "totalUsageBasedResources": 3,
+    "totalNoPriceResources": 37,
+    "unsupportedResourceCounts": {
+     "aws_db_instance_automated_backups_replication": 1
+    },
+    "noPriceResourceCounts": {
+     "aws_db_option_group": 1,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_iam_role": 2,
+     "aws_iam_role_policy_attachment": 2,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 9,
+     "aws_security_group": 1,
+     "aws_security_group_rule": 2,
+     "aws_subnet": 9,
+     "aws_vpc": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.3024794520547945202",
+ "totalMonthlyCost": "220.81",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.3024794520547945202",
+ "pastTotalMonthlyCost": "220.81",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:37:14.356863Z",
+ "summary": {
+  "totalDetectedResources": 41,
+  "totalSupportedResources": 3,
+  "totalUnsupportedResources": 1,
+  "totalUsageBasedResources": 3,
+  "totalNoPriceResources": 37,
+  "unsupportedResourceCounts": {
+   "aws_db_instance_automated_backups_replication": 1
+  },
+  "noPriceResourceCounts": {
+   "aws_db_option_group": 1,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_iam_role": 2,
+   "aws_iam_role_policy_attachment": 2,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 9,
+   "aws_security_group": 1,
+   "aws_security_group_rule": 2,
+   "aws_subnet": 9,
+   "aws_vpc": 1
+  }
+ }
+}

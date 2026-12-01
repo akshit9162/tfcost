@@ -8,3 +8,51 @@ Given a public GitHub repository (pinned to a commit) that contains Terraform, r
 monthly on-demand AWS cost of what it deploys, line by line with the price-list SKU and unit
 price for each line and every assumption it made, with a total within 5% of Infracost's
 estimate for the same commit.
+
+## Run it
+
+Needs [uv](https://docs.astral.sh/uv/) and a free Gemini API key from
+https://aistudio.google.com/apikey.
+
+```sh
+git clone https://github.com/akshit9162/tfcost && cd tfcost
+echo "GEMINI_API_KEY=your-key" > .env
+uv run tfcost terraform-aws-modules/terraform-aws-rds@175da043429c4ef6a9ad9ca3cba86d39d4e1f5ab:examples/complete-postgres
+```
+
+The estimate prints to the terminal; the full trail of the run is in `runs/<run id>/log.md`.
+
+## How it works
+
+1. **Retrieve the code.** The repository is downloaded as a tarball pinned to a commit; Terraform
+   Registry modules it calls are fetched the same way when the agent asks for them.
+2. **Retrieve prices.** AWS's public Price List bulk files are trimmed to on-demand rows and kept as
+   Parquet (`data/prices/`, a snapshot is committed so results are reproducible). A region missing
+   from the snapshot is downloaded on first use.
+3. **Reason.** Gemini reads the Terraform (variables, count, modules), writes SQL against a
+   read-only DuckDB table of prices to find each resource's SKU, and submits line items.
+4. **Output.** Code, not the model, multiplies quantity by the SKU's price and sums the lines.
+
+Every run writes `runs/<run id>/log.jsonl` and a readable `log.md`: the input, the model's plan,
+every tool call with its input and output, the final output, and the time and tokens spent.
+
+## Evaluate
+
+```sh
+uv run python scripts/eval.py --label v1     # runs every case in cases/cases.jsonl
+```
+
+`cases/cases.jsonl` pins public repositories to commits, with Infracost's estimate as the
+reference (`scripts/make_cases.py` built it; it never runs the agent). Results go to
+`results/<label>.md`.
+
+| Option | Default |
+|---|---|
+| `TFCOST_MODEL` | `gemini-3.5-flash-lite` |
+| `TFCOST_RPM` | `10` model calls per minute, shared by parallel runs |
+
+## Tests
+
+```sh
+uv run pytest
+```

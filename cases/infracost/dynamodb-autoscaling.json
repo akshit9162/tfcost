@@ -1,0 +1,515 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_kdmhf756",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling",
+    "type": "terraform_dir",
+    "policySha": "4b0e0609f6f6d311660b059a77aacb377f6fb660",
+    "pastPolicySha": "4b0e0609f6f6d311660b059a77aacb377f6fb660",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "resourceType": "aws_dynamodb_table",
+      "tags": {
+       "Environment": "staging",
+       "Name": "my-table-hcl-c16895c9878f9d8e2d2ecfafb4aa32652c52d175ba232d2e4cdfb497c91197c4",
+       "Terraform": "true"
+      },
+      "tagPropagation": {
+       "to": "replica",
+       "from": "",
+       "attribute": "replica.0.propagate_tags"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_dynamodb_table.autoscaled_gsi_ignore",
+         "endLine": 474,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/main.tf",
+         "startLine": 365
+        }
+       ],
+       "checksum": "74d5cec83e2d05d9b585491d8fa04fe26f5412e64892f8451819ec80996b2525",
+       "endLine": 474,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/main.tf",
+       "startLine": 365
+      },
+      "hourlyCost": "0.00441",
+      "monthlyCost": "3.2193",
+      "monthlyUsageCost": "3.2193",
+      "costComponents": [
+       {
+        "name": "Write capacity unit (WCU, autoscaling)",
+        "unit": "WCU",
+        "hourlyQuantity": "0.0068493150684932",
+        "monthlyQuantity": "5",
+        "price": "0.53655",
+        "hourlyCost": "0.003675",
+        "monthlyCost": "2.68275",
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Read capacity unit (RCU, autoscaling)",
+        "unit": "RCU",
+        "hourlyQuantity": "0.0068493150684932",
+        "monthlyQuantity": "5",
+        "price": "0.10731",
+        "hourlyCost": "0.000735",
+        "monthlyCost": "0.53655",
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Data storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.283",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "On-demand backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.11",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Table data restored",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.17",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Streams read request unit (sRRU)",
+        "unit": "sRRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.000000226",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.index_read[\"TitleIndex\"]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.index_read",
+         "endLine": 69,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 61
+        }
+       ],
+       "checksum": "d07aa451db22cfd6972d4ee666dcb9dfdc95a73d60515835e5b0cab6b6c6c41e",
+       "endLine": 69,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 61
+      }
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.index_write[\"TitleIndex\"]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.index_write",
+         "endLine": 99,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 91
+        }
+       ],
+       "checksum": "43f01f43b598610546c2baf0ae00f21f1f97cde4e2b766b10ff4dd8bc3e478cb",
+       "endLine": 99,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 91
+      }
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.table_read",
+         "endLine": 9,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 1
+        }
+       ],
+       "checksum": "702eb7ffc83e1fda15e2fb30e24a77dadadd2162ba56403879b63911bab4674c",
+       "endLine": 9,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 1
+      }
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.table_write",
+         "endLine": 39,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 31
+        }
+       ],
+       "checksum": "ea61e9da313cccb72b93a6c3edab2ed1111f0d4fd47e73543405b697a1c8f61f",
+       "endLine": 39,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 31
+      }
+     }
+    ],
+    "totalHourlyCost": "0.00441",
+    "totalMonthlyCost": "3.2193",
+    "totalMonthlyUsageCost": "3.2193"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "resourceType": "aws_dynamodb_table",
+      "tags": {
+       "Environment": "staging",
+       "Name": "my-table-hcl-c16895c9878f9d8e2d2ecfafb4aa32652c52d175ba232d2e4cdfb497c91197c4",
+       "Terraform": "true"
+      },
+      "tagPropagation": {
+       "to": "replica",
+       "from": "",
+       "attribute": "replica.0.propagate_tags"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_dynamodb_table.autoscaled_gsi_ignore",
+         "endLine": 474,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/main.tf",
+         "startLine": 365
+        }
+       ],
+       "checksum": "74d5cec83e2d05d9b585491d8fa04fe26f5412e64892f8451819ec80996b2525",
+       "endLine": 474,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/main.tf",
+       "startLine": 365
+      },
+      "hourlyCost": "0.00441",
+      "monthlyCost": "3.2193",
+      "monthlyUsageCost": "3.2193",
+      "costComponents": [
+       {
+        "name": "Write capacity unit (WCU, autoscaling)",
+        "unit": "WCU",
+        "hourlyQuantity": "0.0068493150684932",
+        "monthlyQuantity": "5",
+        "price": "0.53655",
+        "hourlyCost": "0.003675",
+        "monthlyCost": "2.68275",
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Read capacity unit (RCU, autoscaling)",
+        "unit": "RCU",
+        "hourlyQuantity": "0.0068493150684932",
+        "monthlyQuantity": "5",
+        "price": "0.10731",
+        "hourlyCost": "0.000735",
+        "monthlyCost": "0.53655",
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Data storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.283",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "On-demand backup storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.11",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Table data restored",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.17",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Streams read request unit (sRRU)",
+        "unit": "sRRUs",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.000000226",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.index_read[\"TitleIndex\"]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.index_read",
+         "endLine": 69,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 61
+        }
+       ],
+       "checksum": "d07aa451db22cfd6972d4ee666dcb9dfdc95a73d60515835e5b0cab6b6c6c41e",
+       "endLine": 69,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 61
+      }
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.index_write[\"TitleIndex\"]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.index_write",
+         "endLine": 99,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 91
+        }
+       ],
+       "checksum": "43f01f43b598610546c2baf0ae00f21f1f97cde4e2b766b10ff4dd8bc3e478cb",
+       "endLine": 99,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 91
+      }
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.table_read",
+         "endLine": 9,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 1
+        }
+       ],
+       "checksum": "702eb7ffc83e1fda15e2fb30e24a77dadadd2162ba56403879b63911bab4674c",
+       "endLine": 9,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 1
+      }
+     },
+     {
+      "name": "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+      "resourceType": "aws_appautoscaling_target",
+      "tags": {},
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.dynamodb_table",
+         "endLine": 75,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/examples/autoscaling/main.tf",
+         "startLine": 9
+        },
+        {
+         "blockName": "aws_appautoscaling_target.table_write",
+         "endLine": 39,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+         "startLine": 31
+        }
+       ],
+       "checksum": "ea61e9da313cccb72b93a6c3edab2ed1111f0d4fd47e73543405b697a1c8f61f",
+       "endLine": 39,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpi8n3w6n4/repo/autoscaling.tf",
+       "startLine": 31
+      }
+     }
+    ],
+    "totalHourlyCost": "0.00441",
+    "totalMonthlyCost": "3.2193",
+    "totalMonthlyUsageCost": "3.2193"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 9,
+    "totalSupportedResources": 5,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 1,
+    "totalNoPriceResources": 4,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_appautoscaling_policy": 4
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.00441",
+ "totalMonthlyCost": "3.2193",
+ "totalMonthlyUsageCost": "3.2193",
+ "pastTotalHourlyCost": "0.00441",
+ "pastTotalMonthlyCost": "3.2193",
+ "pastTotalMonthlyUsageCost": "3.2193",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:39:27.52204Z",
+ "summary": {
+  "totalDetectedResources": 9,
+  "totalSupportedResources": 5,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 1,
+  "totalNoPriceResources": 4,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_appautoscaling_policy": 4
+  }
+ }
+}

@@ -1,7 +1,7 @@
 [project]
 name = "tfcost"
 version = "0.1.0"
-description = "Add your description here"
+description = "An agent that prices the AWS infrastructure a Terraform repository deploys"
 readme = "README.md"
 authors = [
     { name = "akshit9162", email = "akshitgupta9162@gmail.com" }
@@ -20,3 +20,6 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.2.0",
 ]
+
+[project.scripts]
+tfcost = "tfcost.cli:main"

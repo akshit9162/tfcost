@@ -1,0 +1,2653 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_rwtllqzz",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql",
+    "type": "terraform_dir",
+    "policySha": "f027926a7af8af55267cd6e6424fedc75a0f80ca",
+    "pastPolicySha": "f027926a7af8af55267cd6e6424fedc75a0f80ca",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "b96a8b6122899ac3ad8ebdd87ba3e2ad7bf8a30ac2a2c156fde3138c0c05df91",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "1.58",
+      "monthlyCost": "1153.4",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.2xlarge)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "1.58",
+        "hourlyCost": "1.58",
+        "monthlyCost": "1153.4",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "707fa75e0363d7e70412e35b1adf1c50af6e2c63d8d2e148d62eae0d2fae991d",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "1.58",
+      "monthlyCost": "1153.4",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.2xlarge)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "1.58",
+        "hourlyCost": "1.58",
+        "monthlyCost": "1153.4",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "979c9fd492365c30a0e4664d8e201a6a62a2d7d885cc728c9605597817dc3e2a",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "0.395",
+      "monthlyCost": "288.35",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.395",
+        "hourlyCost": "0.395",
+        "monthlyCost": "288.35",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.kms.aws_kms_key.this[0]",
+      "resourceType": "aws_kms_key",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "attributesWithUnknownKeys": [
+        {
+         "attribute": "policy",
+         "missingVariables": [
+          "data.aws_iam_policy_document.this.json"
+         ]
+        }
+       ],
+       "calls": [
+        {
+         "blockName": "module.kms",
+         "endLine": 166,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 153
+        },
+        {
+         "blockName": "aws_kms_key.this",
+         "endLine": 36,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/29c7fba8af6a54bfeee200c88e399eee/main.tf",
+         "startLine": 18
+        }
+       ],
+       "checksum": "942fa494807e648408147a53cea6780fa52c0ca2956250ed4b00e4c7e2278577",
+       "endLine": 36,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/29c7fba8af6a54bfeee200c88e399eee/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-kms/blob/HEAD/main.tf",
+       "startLine": 18
+      },
+      "hourlyCost": "0.0013698630136986",
+      "monthlyCost": "1",
+      "costComponents": [
+       {
+        "name": "Customer master key",
+        "unit": "months",
+        "hourlyQuantity": "0.0013698630136986",
+        "monthlyQuantity": "1",
+        "price": "1",
+        "hourlyCost": "0.0013698630136986",
+        "monthlyCost": "1",
+        "priceNotFound": false
+       },
+       {
+        "name": "Requests",
+        "unit": "10k requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       },
+       {
+        "name": "ECC GenerateDataKeyPair requests",
+        "unit": "10k requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.1",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       },
+       {
+        "name": "RSA GenerateDataKeyPair requests",
+        "unit": "10k requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.1",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 529,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 517
+        }
+       ],
+       "checksum": "3b5400b96d410a60b734031017f0447c6b42e3d382e3bb6134171c207aba3d59",
+       "endLine": 529,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 517
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster.this[0]",
+      "resourceType": "aws_rds_cluster",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster.this",
+         "endLine": 180,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 43
+        }
+       ],
+       "checksum": "bd06503cd25bbe1391e874927b3aaddf304888bb1ac67a4b23c801cbcfb176c4",
+       "endLine": 180,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 43
+      },
+      "costComponents": [
+       {
+        "name": "Storage (I/O-optimized)",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.248",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "I/O requests",
+        "unit": "1M requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.22",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Snapshot export",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.011",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.aurora.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 510,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 485
+        }
+       ],
+       "checksum": "f35dc5b0aaa5a1638e55586c296726dffec462ffe8244cf403da1425e30d5c36",
+       "endLine": 510,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 485
+      }
+     },
+     {
+      "name": "module.aurora.aws_iam_role.rds_enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_iam_role.rds_enhanced_monitoring",
+         "endLine": 310,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "24b460b9e505255956ba0ea98d3fb07c39b13c9f8fa42a7801cd4142d4204db9",
+       "endLine": 310,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_endpoint.this[\"excluded\"]",
+      "resourceType": "aws_rds_cluster_endpoint",
+      "tags": {
+       "Endpoint": "excluded-members",
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_endpoint.this",
+         "endLine": 250,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 235
+        }
+       ],
+       "checksum": "7c7d5ce0d092376980e6e527181034c5c0c2aa7ab80f6cb147f8eeeb0eec461d",
+       "endLine": 250,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 235
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_endpoint.this[\"static\"]",
+      "resourceType": "aws_rds_cluster_endpoint",
+      "tags": {
+       "Endpoint": "static-members",
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_endpoint.this",
+         "endLine": 250,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 235
+        }
+       ],
+       "checksum": "4722027f10c7cb651d4b9cd7f2594512b638299d0c66437f252dbe7ce0f9e070",
+       "endLine": 250,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 235
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_parameter_group.this[0]",
+      "resourceType": "aws_rds_cluster_parameter_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_parameter_group.this",
+         "endLine": 475,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 450
+        }
+       ],
+       "checksum": "132cf3ec78762712b71f3b788dfa7a92d02d38db49cb3a0b2408cfc669e1f9fe",
+       "endLine": 475,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 450
+      }
+     },
+     {
+      "name": "module.aurora.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 397,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 378
+        }
+       ],
+       "checksum": "c743a667c886a0ac237fa0d5026b2fd6be78c85147437158ffbdb75cf882d4a3",
+       "endLine": 397,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 378
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az1\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-az1"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "a43664f6aab1b79654a839c1efc2299817560923417247ea36ca0c54cbe9ea11",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az2\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-az2"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "5dcff841a1cc3dce971489d1aff57e49fa43c8263917ee9d45db118dc2451f83",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az3\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-az3"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "a72d56c9fc357b382ba378bb7e4580ffeecd2b32d4c87e9c0ac430a676d5da13",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "e02c720d784f8c15874bd30108864cc93f2c8b1ec21759c41e7e7f4e7b276e4c",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "8a237da8efc79e31a02eac1d5a9bdd4e528f4d5054eeebcacf7d132aaf6a2a28",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "8ea1b199377e9e13874822224ba030f9982e5eea75a7c9a8ed0e85379d426560",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "6d849672b26ec8c7dff206c65a0d5d395c02ba8ca0a9592c9ed5815e71da8feb",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "98b06046610ac084b8e54e9021640cdda644315649101c37f83cefd108abedef",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "f409be63748008cbae593f933bdb9be39191a8af4b4e4d4f02af46eb25e9a455",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "9b62c3aae5312e92563e86b05d48451ef13e355f5fc0c299fdb5cc1f9276f8d4",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "efb785cc842dac0118cd7f82d5f8ff8a4381396079ea907ddb4613400a41bfb0",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "ba79b64ee5058ee819dab5d236ce15b9afb7d71aec9e7efa2db63050bc071a4b",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-db-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "9536ef935c6a55c4d4a3936bb74dac67a27976dab85ae96c7690e2a85340bd6e",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-db-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "b0202b9aa9b7995160d0cb7b7b70ca167b2edb74a519dcc36126dc038ee5701b",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-db-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "826579d3c923d5c0ab38a3daaaad96902ddbf9e0099474ef2f3837c1686229e0",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "494fa6c7ecdc71174510642bbf7423027388672b2fea24233c23b54a1a713997",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "dcd403552ca2687c6d775479a7a0870ffaf33b42ad91de5c7f4e00b8169c2dc0",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "7edd5706f20b08b1fd70f707d3802ae941c03b3c31b7bced6d09eb6b9bf81218",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "97ef1b364251c1021aa9a2964bac9500936fa6adc779bf37bfbb69aeb451a277",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "d404b840fb61c072216e3bb3ad9d7cdd0e9e3e4e57bcbe327c90e16c9754c984",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "7867b8c6a38759064412d4b99043bcaf16d4a93bcf68b7992b308459339464b2",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "4b3b4e801d96c1a8d1f2f08ed5197f853ec5b521b1c25228a691d8ed291bfd2c",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "3.5563698630136986",
+    "totalMonthlyCost": "2596.15",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "b96a8b6122899ac3ad8ebdd87ba3e2ad7bf8a30ac2a2c156fde3138c0c05df91",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "1.58",
+      "monthlyCost": "1153.4",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.2xlarge)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "1.58",
+        "hourlyCost": "1.58",
+        "monthlyCost": "1153.4",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "707fa75e0363d7e70412e35b1adf1c50af6e2c63d8d2e148d62eae0d2fae991d",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "1.58",
+      "monthlyCost": "1153.4",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.2xlarge)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "1.58",
+        "hourlyCost": "1.58",
+        "monthlyCost": "1153.4",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "resourceType": "aws_rds_cluster_instance",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_instance.this",
+         "endLine": 229,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 186
+        }
+       ],
+       "checksum": "979c9fd492365c30a0e4664d8e201a6a62a2d7d885cc728c9605597817dc3e2a",
+       "endLine": 229,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 186
+      },
+      "hourlyCost": "0.395",
+      "monthlyCost": "288.35",
+      "costComponents": [
+       {
+        "name": "Database instance (on-demand, db.r8g.large)",
+        "unit": "hours",
+        "hourlyQuantity": "1",
+        "monthlyQuantity": "730",
+        "price": "0.395",
+        "hourlyCost": "0.395",
+        "monthlyCost": "288.35",
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.kms.aws_kms_key.this[0]",
+      "resourceType": "aws_kms_key",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "attributesWithUnknownKeys": [
+        {
+         "attribute": "policy",
+         "missingVariables": [
+          "data.aws_iam_policy_document.this.json"
+         ]
+        }
+       ],
+       "calls": [
+        {
+         "blockName": "module.kms",
+         "endLine": 166,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 153
+        },
+        {
+         "blockName": "aws_kms_key.this",
+         "endLine": 36,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/29c7fba8af6a54bfeee200c88e399eee/main.tf",
+         "startLine": 18
+        }
+       ],
+       "checksum": "942fa494807e648408147a53cea6780fa52c0ca2956250ed4b00e4c7e2278577",
+       "endLine": 36,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/29c7fba8af6a54bfeee200c88e399eee/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-kms/blob/HEAD/main.tf",
+       "startLine": 18
+      },
+      "hourlyCost": "0.0013698630136986",
+      "monthlyCost": "1",
+      "costComponents": [
+       {
+        "name": "Customer master key",
+        "unit": "months",
+        "hourlyQuantity": "0.0013698630136986",
+        "monthlyQuantity": "1",
+        "price": "1",
+        "hourlyCost": "0.0013698630136986",
+        "monthlyCost": "1",
+        "priceNotFound": false
+       },
+       {
+        "name": "Requests",
+        "unit": "10k requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       },
+       {
+        "name": "ECC GenerateDataKeyPair requests",
+        "unit": "10k requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.1",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       },
+       {
+        "name": "RSA GenerateDataKeyPair requests",
+        "unit": "10k requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.1",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]",
+      "resourceType": "aws_cloudwatch_log_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_cloudwatch_log_group.this",
+         "endLine": 529,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 517
+        }
+       ],
+       "checksum": "3b5400b96d410a60b734031017f0447c6b42e3d382e3bb6134171c207aba3d59",
+       "endLine": 529,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 517
+      },
+      "costComponents": [
+       {
+        "name": "Data ingested",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.57",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Archival Storage",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.03",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Insights queries data scanned",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.0057",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster.this[0]",
+      "resourceType": "aws_rds_cluster",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster.this",
+         "endLine": 180,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 43
+        }
+       ],
+       "checksum": "bd06503cd25bbe1391e874927b3aaddf304888bb1ac67a4b23c801cbcfb176c4",
+       "endLine": 180,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 43
+      },
+      "costComponents": [
+       {
+        "name": "Storage (I/O-optimized)",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.248",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "I/O requests",
+        "unit": "1M requests",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.22",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       },
+       {
+        "name": "Snapshot export",
+        "unit": "GB",
+        "hourlyQuantity": null,
+        "monthlyQuantity": null,
+        "price": "0.011",
+        "hourlyCost": null,
+        "monthlyCost": null,
+        "usageBased": true,
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.aurora.aws_db_parameter_group.this[0]",
+      "resourceType": "aws_db_parameter_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_db_parameter_group.this",
+         "endLine": 510,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 485
+        }
+       ],
+       "checksum": "f35dc5b0aaa5a1638e55586c296726dffec462ffe8244cf403da1425e30d5c36",
+       "endLine": 510,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 485
+      }
+     },
+     {
+      "name": "module.aurora.aws_iam_role.rds_enhanced_monitoring[0]",
+      "resourceType": "aws_iam_role",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_iam_role.rds_enhanced_monitoring",
+         "endLine": 310,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "24b460b9e505255956ba0ea98d3fb07c39b13c9f8fa42a7801cd4142d4204db9",
+       "endLine": 310,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_endpoint.this[\"excluded\"]",
+      "resourceType": "aws_rds_cluster_endpoint",
+      "tags": {
+       "Endpoint": "excluded-members",
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_endpoint.this",
+         "endLine": 250,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 235
+        }
+       ],
+       "checksum": "7c7d5ce0d092376980e6e527181034c5c0c2aa7ab80f6cb147f8eeeb0eec461d",
+       "endLine": 250,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 235
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_endpoint.this[\"static\"]",
+      "resourceType": "aws_rds_cluster_endpoint",
+      "tags": {
+       "Endpoint": "static-members",
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_endpoint.this",
+         "endLine": 250,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 235
+        }
+       ],
+       "checksum": "4722027f10c7cb651d4b9cd7f2594512b638299d0c66437f252dbe7ce0f9e070",
+       "endLine": 250,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 235
+      }
+     },
+     {
+      "name": "module.aurora.aws_rds_cluster_parameter_group.this[0]",
+      "resourceType": "aws_rds_cluster_parameter_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_rds_cluster_parameter_group.this",
+         "endLine": 475,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 450
+        }
+       ],
+       "checksum": "132cf3ec78762712b71f3b788dfa7a92d02d38db49cb3a0b2408cfc669e1f9fe",
+       "endLine": 475,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 450
+      }
+     },
+     {
+      "name": "module.aurora.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 397,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 378
+        }
+       ],
+       "checksum": "c743a667c886a0ac237fa0d5026b2fd6be78c85147437158ffbdb75cf882d4a3",
+       "endLine": 397,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 378
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az1\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-az1"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "a43664f6aab1b79654a839c1efc2299817560923417247ea36ca0c54cbe9ea11",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az2\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-az2"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "5dcff841a1cc3dce971489d1aff57e49fa43c8263917ee9d45db118dc2451f83",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az3\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-az3"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.aurora",
+         "endLine": 132,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 31
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 418,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+         "startLine": 399
+        }
+       ],
+       "checksum": "a72d56c9fc357b382ba378bb7e4580ffeecd2b32d4c87e9c0ac430a676d5da13",
+       "endLine": 418,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/main.tf",
+       "startLine": 399
+      }
+     },
+     {
+      "name": "module.vpc.aws_db_subnet_group.database[0]",
+      "resourceType": "aws_db_subnet_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_db_subnet_group.database",
+         "endLine": 470,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 454
+        }
+       ],
+       "checksum": "e02c720d784f8c15874bd30108864cc93f2c8b1ec21759c41e7e7f4e7b276e4c",
+       "endLine": 470,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 454
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1506,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1457
+        }
+       ],
+       "checksum": "8a237da8efc79e31a02eac1d5a9bdd4e528f4d5054eeebcacf7d132aaf6a2a28",
+       "endLine": 1506,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1457
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1549,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1512
+        }
+       ],
+       "checksum": "8ea1b199377e9e13874822224ba030f9982e5eea75a7c9a8ed0e85379d426560",
+       "endLine": 1549,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1512
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-default"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1451,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1409
+        }
+       ],
+       "checksum": "6d849672b26ec8c7dff206c65a0d5d395c02ba8ca0a9592c9ed5815e71da8feb",
+       "endLine": 1451,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1409
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1172,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 1160
+        }
+       ],
+       "checksum": "98b06046610ac084b8e54e9021640cdda644315649101c37f83cefd108abedef",
+       "endLine": 1172,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1160
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "f409be63748008cbae593f933bdb9be39191a8af4b4e4d4f02af46eb25e9a455",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "9b62c3aae5312e92563e86b05d48451ef13e355f5fc0c299fdb5cc1f9276f8d4",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 341,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 324
+        }
+       ],
+       "checksum": "efb785cc842dac0118cd7f82d5f8ff8a4381396079ea907ddb4613400a41bfb0",
+       "endLine": 341,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 324
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 193,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 176
+        }
+       ],
+       "checksum": "ba79b64ee5058ee819dab5d236ce15b9afb7d71aec9e7efa2db63050bc071a4b",
+       "endLine": 193,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 176
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-db-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "9536ef935c6a55c4d4a3936bb74dac67a27976dab85ae96c7690e2a85340bd6e",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-db-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "b0202b9aa9b7995160d0cb7b7b70ca167b2edb74a519dcc36126dc038ee5701b",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.database[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-db-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.database",
+         "endLine": 452,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 425
+        }
+       ],
+       "checksum": "826579d3c923d5c0ab38a3daaaad96902ddbf9e0099474ef2f3837c1686229e0",
+       "endLine": 452,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 425
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "494fa6c7ecdc71174510642bbf7423027388672b2fea24233c23b54a1a713997",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "dcd403552ca2687c6d775479a7a0870ffaf33b42ad91de5c7f4e00b8169c2dc0",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-private-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 321,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 293
+        }
+       ],
+       "checksum": "7edd5706f20b08b1fd70f707d3802ae941c03b3c31b7bced6d09eb6b9bf81218",
+       "endLine": 321,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 293
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public-eu-west-1a"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "97ef1b364251c1021aa9a2964bac9500936fa6adc779bf37bfbb69aeb451a277",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public-eu-west-1b"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "d404b840fb61c072216e3bb3ad9d7cdd0e9e3e4e57bcbe327c90e16c9754c984",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql-public-eu-west-1c"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 174,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 145
+        }
+       ],
+       "checksum": "7867b8c6a38759064412d4b99043bcaf16d4a93bcf68b7992b308459339464b2",
+       "endLine": 174,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 145
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-postgresql",
+       "GithubOrg": "terraform-aws-modules",
+       "GithubRepo": "terraform-aws-rds-aurora",
+       "Name": "ex-postgresql"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 151,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/main.tf",
+         "startLine": 138
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 53,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "4b3b4e801d96c1a8d1f2f08ed5197f853ec5b521b1c25228a691d8ed291bfd2c",
+       "endLine": 53,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmp8h9wxs55/repo/examples/postgresql/.infracost/terraform_modules/c70c5b3873bb8be1eee3daa57c2d2e4b/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "3.5563698630136986",
+    "totalMonthlyCost": "2596.15",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 47,
+    "totalSupportedResources": 6,
+    "totalUnsupportedResources": 1,
+    "totalUsageBasedResources": 5,
+    "totalNoPriceResources": 40,
+    "unsupportedResourceCounts": {
+     "aws_rds_cluster_activity_stream": 1
+    },
+    "noPriceResourceCounts": {
+     "aws_db_parameter_group": 1,
+     "aws_db_subnet_group": 1,
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_iam_role": 1,
+     "aws_iam_role_policy_attachment": 1,
+     "aws_internet_gateway": 1,
+     "aws_kms_alias": 1,
+     "aws_rds_cluster_endpoint": 2,
+     "aws_rds_cluster_parameter_group": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 9,
+     "aws_security_group": 1,
+     "aws_subnet": 9,
+     "aws_vpc": 1,
+     "aws_vpc_security_group_ingress_rule": 3
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "3.5563698630136986",
+ "totalMonthlyCost": "2596.15",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "3.5563698630136986",
+ "pastTotalMonthlyCost": "2596.15",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:39:36.610438Z",
+ "summary": {
+  "totalDetectedResources": 47,
+  "totalSupportedResources": 6,
+  "totalUnsupportedResources": 1,
+  "totalUsageBasedResources": 5,
+  "totalNoPriceResources": 40,
+  "unsupportedResourceCounts": {
+   "aws_rds_cluster_activity_stream": 1
+  },
+  "noPriceResourceCounts": {
+   "aws_db_parameter_group": 1,
+   "aws_db_subnet_group": 1,
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_iam_role": 1,
+   "aws_iam_role_policy_attachment": 1,
+   "aws_internet_gateway": 1,
+   "aws_kms_alias": 1,
+   "aws_rds_cluster_endpoint": 2,
+   "aws_rds_cluster_parameter_group": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 9,
+   "aws_security_group": 1,
+   "aws_subnet": 9,
+   "aws_vpc": 1,
+   "aws_vpc_security_group_ingress_rule": 3
+  }
+ }
+}

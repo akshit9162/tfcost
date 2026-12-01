@@ -1,0 +1,1421 @@
+{
+ "version": "0.2",
+ "metadata": {
+  "infracostCommand": "breakdown",
+  "vcsBranch": "",
+  "vcsCommitSha": "",
+  "vcsCommitAuthorName": "",
+  "vcsCommitAuthorEmail": "",
+  "vcsCommitTimestamp": "0001-01-01T00:00:00Z",
+  "vcsCommitMessage": ""
+ },
+ "currency": "USD",
+ "projects": [
+  {
+   "name": "project_lbxkpfqq",
+   "displayName": "main",
+   "metadata": {
+    "path": "/var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster",
+    "type": "terraform_dir",
+    "policySha": "4e525e458715c210892d086285a3490d0aafc2f7",
+    "pastPolicySha": "4e525e458715c210892d086285a3490d0aafc2f7",
+    "providers": [
+     {
+      "name": "aws",
+      "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+      "startLine": 1,
+      "endLine": 3
+     }
+    ]
+   },
+   "pastBreakdown": {
+    "resources": [
+     {
+      "name": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "resourceType": "aws_elasticache_cluster",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_cluster.this",
+         "endLine": 66,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 15
+        }
+       ],
+       "checksum": "be8e55fd3988d15948c14634f319266d289f455e2fa3c80ffd09292a065fb898",
+       "endLine": 66,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 15
+      },
+      "hourlyCost": "0.068",
+      "monthlyCost": "49.64",
+      "costComponents": [
+       {
+        "name": "ElastiCache (on-demand, cache.t4g.small)",
+        "unit": "hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.034",
+        "hourlyCost": "0.068",
+        "monthlyCost": "49.64",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.elasticache.aws_elasticache_parameter_group.this[0]",
+      "resourceType": "aws_elasticache_parameter_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_parameter_group.this",
+         "endLine": 272,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 251
+        }
+       ],
+       "checksum": "7319697c600cc51239ec57e3a8cb62548c45b959829a0d3e74d47677cf9dcc25",
+       "endLine": 272,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 251
+      }
+     },
+     {
+      "name": "module.elasticache.aws_elasticache_subnet_group.this[0]",
+      "resourceType": "aws_elasticache_subnet_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_subnet_group.this",
+         "endLine": 295,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 283
+        }
+       ],
+       "checksum": "00d79fa705e16096e169ef1e57adaaa6263a70b67399362d599a03bf1e2594cf",
+       "endLine": 295,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 283
+      }
+     },
+     {
+      "name": "module.elasticache.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 319,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 306
+        }
+       ],
+       "checksum": "e9ad41fd24acd068fddc08b654d1712dfd41b694d504915c6311c1b545cf4689",
+       "endLine": 319,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 306
+      }
+     },
+     {
+      "name": "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress_vpc\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 338,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 321
+        }
+       ],
+       "checksum": "10b85e32190885d9bc5b0f6707df7abb52ca971fbb28777e814f3b26f324dd45",
+       "endLine": 338,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 321
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1358,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1311
+        }
+       ],
+       "checksum": "676b4f19a12c5e06ec384b31eb00eb0621c8c2c0567e1962c54998a64b026ebd",
+       "endLine": 1358,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1311
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1399,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1364
+        }
+       ],
+       "checksum": "785daed4579f568fee57714bd13d007246e14dc88ce8adc849352f9d9874a6e9",
+       "endLine": 1399,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1364
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1305,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1265
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 1305,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1265
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1061,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1051
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 1061,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1051
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 179,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 164
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 179,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 164
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "fbc8061d4a8686bc26cb55bfc23a7e122cc400b3b9054cbe677779ce9ee36a73",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "8f031ec1a35ef406dcd9373b5bbf7fb64b4dc60ab83207b7c6f8ad3df9d9519a",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "a17f3f1e5c0611dc0aa07f829da030538f92ddff45379b3b1b7460e512f7ce2e",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "6fc0b5aea956bd833be79262d268ad2270cd45e32d44818e602f3c513ba3c483",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "648df544d100a311cfb3bbaf4e0256e82e6fd48ac8300f49bf8ab4a52e3ec565",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "06caad407d90542c88d6699c8d4c2c6cbad996bd83b2aac1c686186af5cfcf7a",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 51,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "58f545775070f26e3721ba4c19ef961105d0c77775243092443c3d1958712f12",
+       "endLine": 51,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.068",
+    "totalMonthlyCost": "49.64",
+    "totalMonthlyUsageCost": "0"
+   },
+   "breakdown": {
+    "resources": [
+     {
+      "name": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "resourceType": "aws_elasticache_cluster",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_cluster.this",
+         "endLine": 66,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 15
+        }
+       ],
+       "checksum": "be8e55fd3988d15948c14634f319266d289f455e2fa3c80ffd09292a065fb898",
+       "endLine": 66,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 15
+      },
+      "hourlyCost": "0.068",
+      "monthlyCost": "49.64",
+      "costComponents": [
+       {
+        "name": "ElastiCache (on-demand, cache.t4g.small)",
+        "unit": "hours",
+        "hourlyQuantity": "2",
+        "monthlyQuantity": "1460",
+        "price": "0.034",
+        "hourlyCost": "0.068",
+        "monthlyCost": "49.64",
+        "priceNotFound": false
+       }
+      ]
+     }
+    ],
+    "freeResources": [
+     {
+      "name": "module.elasticache.aws_elasticache_parameter_group.this[0]",
+      "resourceType": "aws_elasticache_parameter_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_parameter_group.this",
+         "endLine": 272,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 251
+        }
+       ],
+       "checksum": "7319697c600cc51239ec57e3a8cb62548c45b959829a0d3e74d47677cf9dcc25",
+       "endLine": 272,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 251
+      }
+     },
+     {
+      "name": "module.elasticache.aws_elasticache_subnet_group.this[0]",
+      "resourceType": "aws_elasticache_subnet_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_elasticache_subnet_group.this",
+         "endLine": 295,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 283
+        }
+       ],
+       "checksum": "00d79fa705e16096e169ef1e57adaaa6263a70b67399362d599a03bf1e2594cf",
+       "endLine": 295,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 283
+      }
+     },
+     {
+      "name": "module.elasticache.aws_security_group.this[0]",
+      "resourceType": "aws_security_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_security_group.this",
+         "endLine": 319,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 306
+        }
+       ],
+       "checksum": "e9ad41fd24acd068fddc08b654d1712dfd41b694d504915c6311c1b545cf4689",
+       "endLine": 319,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 306
+      }
+     },
+     {
+      "name": "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress_vpc\"]",
+      "resourceType": "aws_vpc_security_group_ingress_rule",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
+       "terraform-aws-modules": "elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.elasticache",
+         "endLine": 70,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 25
+        },
+        {
+         "blockName": "aws_vpc_security_group_ingress_rule.this",
+         "endLine": 338,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+         "startLine": 321
+        }
+       ],
+       "checksum": "10b85e32190885d9bc5b0f6707df7abb52ca971fbb28777e814f3b26f324dd45",
+       "endLine": 338,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/main.tf",
+       "startLine": 321
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_network_acl.this[0]",
+      "resourceType": "aws_default_network_acl",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_default_network_acl.this",
+         "endLine": 1358,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1311
+        }
+       ],
+       "checksum": "676b4f19a12c5e06ec384b31eb00eb0621c8c2c0567e1962c54998a64b026ebd",
+       "endLine": 1358,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1311
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_route_table.default[0]",
+      "resourceType": "aws_default_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_default_route_table.default",
+         "endLine": 1399,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1364
+        }
+       ],
+       "checksum": "785daed4579f568fee57714bd13d007246e14dc88ce8adc849352f9d9874a6e9",
+       "endLine": 1399,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1364
+      }
+     },
+     {
+      "name": "module.vpc.aws_default_security_group.this[0]",
+      "resourceType": "aws_default_security_group",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_default_security_group.this",
+         "endLine": 1305,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1265
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 1305,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1265
+      }
+     },
+     {
+      "name": "module.vpc.aws_internet_gateway.this[0]",
+      "resourceType": "aws_internet_gateway",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_internet_gateway.this",
+         "endLine": 1061,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 1051
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 1061,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 1051
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[1]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.private[2]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.private",
+         "endLine": 311,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 296
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 311,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 296
+      }
+     },
+     {
+      "name": "module.vpc.aws_route_table.public[0]",
+      "resourceType": "aws_route_table",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_route_table.public",
+         "endLine": 179,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 164
+        }
+       ],
+       "checksum": "d1ae8e4fc1796fde61d2edd78ff952cda06523a322e24fb4342ce22efd66dffd",
+       "endLine": 179,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 164
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "fbc8061d4a8686bc26cb55bfc23a7e122cc400b3b9054cbe677779ce9ee36a73",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "8f031ec1a35ef406dcd9373b5bbf7fb64b4dc60ab83207b7c6f8ad3df9d9519a",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.private[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.private",
+         "endLine": 293,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 267
+        }
+       ],
+       "checksum": "a17f3f1e5c0611dc0aa07f829da030538f92ddff45379b3b1b7460e512f7ce2e",
+       "endLine": 293,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 267
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[0]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "6fc0b5aea956bd833be79262d268ad2270cd45e32d44818e602f3c513ba3c483",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[1]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "648df544d100a311cfb3bbaf4e0256e82e6fd48ac8300f49bf8ab4a52e3ec565",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_subnet.public[2]",
+      "resourceType": "aws_subnet",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_subnet.public",
+         "endLine": 158,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 131
+        }
+       ],
+       "checksum": "06caad407d90542c88d6699c8d4c2c6cbad996bd83b2aac1c686186af5cfcf7a",
+       "endLine": 158,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 131
+      }
+     },
+     {
+      "name": "module.vpc.aws_vpc.this[0]",
+      "resourceType": "aws_vpc",
+      "tags": {
+       "Example": "ex-memcached-cluster",
+       "Name": "ex-memcached-cluster",
+       "Repository": "https://github.com/terraform-aws-modules/terraform-aws-elasticache"
+      },
+      "providerSupportsDefaultTags": true,
+      "providerLink": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf:1",
+      "metadata": {
+       "calls": [
+        {
+         "blockName": "module.vpc",
+         "endLine": 95,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/main.tf",
+         "startLine": 83
+        },
+        {
+         "blockName": "aws_vpc.this",
+         "endLine": 51,
+         "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+         "startLine": 28
+        }
+       ],
+       "checksum": "58f545775070f26e3721ba4c19ef961105d0c77775243092443c3d1958712f12",
+       "endLine": 51,
+       "filename": "../../../../var/folders/bp/p08qb6xj73z_6qmhfh47yhy80000gn/T/tmpzttkbvak/repo/examples/memcached-cluster/.infracost/terraform_modules/6e5ecbfa3ccca759ae0b77bcf05b3c0e/main.tf",
+       "moduleFilename": "https://github.com/terraform-aws-modules/terraform-aws-vpc/blob/HEAD/main.tf",
+       "startLine": 28
+      }
+     }
+    ],
+    "totalHourlyCost": "0.068",
+    "totalMonthlyCost": "49.64",
+    "totalMonthlyUsageCost": "0"
+   },
+   "diff": {
+    "resources": [],
+    "totalHourlyCost": "0",
+    "totalMonthlyCost": "0",
+    "totalMonthlyUsageCost": "0"
+   },
+   "summary": {
+    "totalDetectedResources": 27,
+    "totalSupportedResources": 1,
+    "totalUnsupportedResources": 0,
+    "totalUsageBasedResources": 1,
+    "totalNoPriceResources": 26,
+    "unsupportedResourceCounts": {},
+    "noPriceResourceCounts": {
+     "aws_default_network_acl": 1,
+     "aws_default_route_table": 1,
+     "aws_default_security_group": 1,
+     "aws_elasticache_parameter_group": 1,
+     "aws_elasticache_subnet_group": 1,
+     "aws_internet_gateway": 1,
+     "aws_route": 1,
+     "aws_route_table": 4,
+     "aws_route_table_association": 6,
+     "aws_security_group": 1,
+     "aws_subnet": 6,
+     "aws_vpc": 1,
+     "aws_vpc_security_group_ingress_rule": 1
+    }
+   }
+  }
+ ],
+ "totalHourlyCost": "0.068",
+ "totalMonthlyCost": "49.64",
+ "totalMonthlyUsageCost": "0",
+ "pastTotalHourlyCost": "0.068",
+ "pastTotalMonthlyCost": "49.64",
+ "pastTotalMonthlyUsageCost": "0",
+ "diffTotalHourlyCost": "0",
+ "diffTotalMonthlyCost": "0",
+ "diffTotalMonthlyUsageCost": "0",
+ "timeGenerated": "2026-12-01T12:38:57.310053Z",
+ "summary": {
+  "totalDetectedResources": 27,
+  "totalSupportedResources": 1,
+  "totalUnsupportedResources": 0,
+  "totalUsageBasedResources": 1,
+  "totalNoPriceResources": 26,
+  "unsupportedResourceCounts": {},
+  "noPriceResourceCounts": {
+   "aws_default_network_acl": 1,
+   "aws_default_route_table": 1,
+   "aws_default_security_group": 1,
+   "aws_elasticache_parameter_group": 1,
+   "aws_elasticache_subnet_group": 1,
+   "aws_internet_gateway": 1,
+   "aws_route": 1,
+   "aws_route_table": 4,
+   "aws_route_table_association": 6,
+   "aws_security_group": 1,
+   "aws_subnet": 6,
+   "aws_vpc": 1,
+   "aws_vpc_security_group_ingress_rule": 1
+  }
+ }
+}
