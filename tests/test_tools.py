@@ -100,3 +100,29 @@ def test_failed_price_download_does_not_poison_later_queries(tools, monkeypatch)
         tools.query_prices("us-east-1", "SELECT count(*) FROM prices")
     out = tools.query_prices("us-east-1", "SELECT count(*) FROM prices")
     assert out["rows"][0][0] > 0
+
+
+def test_empty_result_names_the_filter_that_matches_nothing(tools):
+    """Feature from v1 logs: 70 of 263 price queries returned 0 rows, most because one guessed
+    value does not exist (volume_type = 'gp2' where the table says 'General Purpose';
+    service = 'AmazonELB' where it says 'AWSELB')."""
+    out = tools.query_prices("us-east-1", "SELECT sku FROM prices WHERE service = 'AmazonEC2' "
+                             "AND product_family = 'Storage' AND volume_type = 'gp2'")
+    assert out["rows"] == []
+    hint = out["empty_result"]
+    bad = {h["column"]: h for h in hint["filters_matching_nothing"]}
+    assert set(bad) == {"volume_type"}
+    assert "General Purpose" in bad["volume_type"]["existing_values"]
+
+
+def test_empty_result_when_every_filter_matches_alone(tools):
+    out = tools.query_prices("us-east-1", "SELECT sku FROM prices WHERE service = 'AWSELB' "
+                             "AND instance_type = 'm5.large'")
+    assert out["rows"] == []
+    assert out["empty_result"]["filters_matching_nothing"] == []
+    assert "combination" in out["empty_result"]["note"]
+
+
+def test_non_empty_result_has_no_hint(tools):
+    out = tools.query_prices("us-east-1", "SELECT DISTINCT service FROM prices")
+    assert "empty_result" not in out

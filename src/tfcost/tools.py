@@ -17,6 +17,9 @@ from .privacy import redact
 HOURS_PER_MONTH = 730
 MAX_ROWS = 40
 REGION_RE = re.compile(r"^[a-z]{2}(-gov)?-[a-z]+-\d$")
+FILTER_RE = re.compile(r"\b(\w+)\s*(=|I?LIKE)\s*'([^']*)'", re.I)
+COLUMNS = set(prices.VIEW_COLUMNS)
+HINT_VALUES = 15
 
 
 class ToolError(Exception):
@@ -91,9 +94,37 @@ class Tools:
         rows = cur.fetchmany(MAX_ROWS + 1)
         out = {"columns": cols, "rows": [list(r) for r in rows[:MAX_ROWS]],
                "truncated": len(rows) > MAX_ROWS}
+        if not rows:
+            out["empty_result"] = self._explain_empty(region, sql)
         if fetched:
             out["downloaded_price_files"] = fetched
         return out
+
+    def _explain_empty(self, region: str, sql: str) -> dict:
+        """Say which `column = 'value'` / `column LIKE 'pattern'` filters match no row in this region,
+        and list the values that column does have, so the model stops guessing."""
+        filters = [(c.lower(), op.upper(), v) for c, op, v in FILTER_RE.findall(sql) if c.lower() in COLUMNS]
+        service = next((v for c, op, v in filters if c == "service" and op == "="), None)
+        bad = []
+        for col, op, val in filters:
+            hits = self.con.execute(f"SELECT count(*) FROM prices WHERE region = ? AND {col} {op} ?",
+                                    [region, val]).fetchone()[0]
+            if hits:
+                continue
+            scope, params = "region = ?", [region]
+            if service and col != "service" and self._exists(region, "service", service):
+                scope, params = scope + " AND service = ?", params + [service]
+            values = [r[0] for r in self.con.execute(
+                f"SELECT {col}, count(*) n FROM prices WHERE {scope} AND {col} IS NOT NULL "
+                f"GROUP BY 1 ORDER BY n DESC LIMIT {HINT_VALUES}", params).fetchall()]
+            bad.append({"column": col, "filter": f"{col} {op} '{val}'", "existing_values": values})
+        note = ("these filters match no row in this region; use one of the existing values"
+                if bad else "each filter matches rows on its own, but their combination matches nothing")
+        return {"filters_matching_nothing": bad, "note": note}
+
+    def _exists(self, region: str, col: str, val: str) -> bool:
+        return self.con.execute(f"SELECT count(*) FROM prices WHERE region = ? AND {col} = ?",
+                                [region, val]).fetchone()[0] > 0
 
     def submit_estimate(self, region: str, lines: list, usage_based: list | None = None,
                         assumptions: list | None = None) -> dict:
@@ -179,7 +210,8 @@ DECLARATIONS = [
                        "vcpu, memory, tenancy, operating_system, license_model, pre_installed_sw, "
                        "capacity_status, volume_api_name, volume_type, storage_media, database_engine, "
                        "database_edition, deployment_option, cache_engine, group_name, group_description, "
-                       "transfer_type. At most 40 rows are returned.",
+                       "transfer_type. At most 40 rows are returned. If no row matches, the result names any filter "
+                       "that matches nothing and lists the values that column does have.",
         "parameters": {"type": "object", "properties": {
             "region": {"type": "string", "description": "AWS region code, e.g. us-east-1"},
             "sql": {"type": "string"}}, "required": ["region", "sql"]},
