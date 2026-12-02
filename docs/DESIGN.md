@@ -171,9 +171,11 @@ reading nested module addresses. Those are the next improvements.
 
 ## 9. Where a coding assistant was used, and what it got wrong
 
-Claude Code wrote most of the code from design decisions I made in conversation; I chose the agent,
-the yardstick, the cases, the bug to fix and the feature. Full list in `ASSISTANT_LOG.md`. What it got
-wrong:
+I used Claude Code throughout: it proposed options and wrote most of the code, and I directed the
+work. I picked the agent from its shortlist, approved the design, set the rules (state the outcome
+first, freeze v1 and the cases before any run, fix only a bug the logs showed), read the logs and
+results, and decided which bug and feature to ship. Every mistake below is logged in
+`ASSISTANT_LOG.md`. What it got wrong:
 
 - **The Phase 2 bug itself.** It wrote `query_prices` to change state before the download succeeded.
 - **Model choice from memory.** It defaulted to Gemini 2.5 Flash, which rejected the tool schema (400).
