@@ -1,0 +1,30 @@
+case,status,reference_usd,agent_usd,error_pct,passed,run_id,error,seconds,tokens,model_calls,tool_calls
+infracost-example,ok,294.18,294.18,0.0,True,v2-infracost-example,,61.9,11486,6,5
+ec2-complete,ok,449.37,571.9,27.3,False,v2-ec2-complete,,168.2,254680,20,19
+rds-postgres,ok,311.55,512.76,64.6,False,v2-rds-postgres,,288.7,231495,20,19
+rds-mysql,error,660.45,,,False,v2-rds-mysql,"ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 55.20590455s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '55s'}]}}",257.6,91904,12,11
+rds-mssql,error,220.81,,,False,v2-rds-mssql,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",257.7,48072,9,9
+rds-replica-postgres,ok,209.81,310.55,48.0,False,v2-rds-replica-postgres,,15.3,43244,8,8
+vpc-complete,ok,179.58,35.04,-80.5,False,v2-vpc-complete,,99.3,170322,20,19
+alb-complete,error,28.48,,,False,v2-alb-complete,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",177.0,1522,1,1
+nlb-complete,error,23.44,,,False,v2-nlb-complete,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",153.9,48967,8,8
+eks-managed-ng,error,495.48,,,False,v2-eks-managed-ng,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",144.0,5433,3,3
+eks-self-managed-ng,error,183.04,,,False,v2-eks-self-managed-ng,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.7,0,0,0
+redis-cluster,error,24.82,,,False,v2-redis-cluster,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.4,0,0,0
+memcached-cluster,error,49.64,,,False,v2-memcached-cluster,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",137.5,0,0,0
+redis-replication,error,24.82,,,False,v2-redis-replication,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",137.4,0,0,0
+asg-complete,error,1684.86,,,False,v2-asg-complete,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.0,0,0,0
+dynamodb-autoscaling,error,3.22,,,False,v2-dynamodb-autoscaling,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",137.3,0,0,0
+aurora-postgres,error,2596.15,,,False,v2-aurora-postgres,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.4,0,0,0
+learn-eks,error,158.7,,,False,v2-learn-eks,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.2,0,0,0
+learn-variables,error,102.49,,,False,v2-learn-variables,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",137.1,0,0,0
+learn-count,error,102.49,,,False,v2-learn-count,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.3,0,0,0
+learn-for-each,error,102.49,,,False,v2-learn-for-each,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.3,0,0,0
+learn-rds,error,13.71,,,False,v2-learn-rds,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.4,0,0,0
+learn-asg,error,27.79,,,False,v2-learn-asg,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.6,0,0,0
+learn-modules,error,82.48,,,False,v2-learn-modules,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.5,0,0,0
+cloudposse-ec2,error,10.79,,,False,v2-cloudposse-ec2,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.4,0,0,0
+rds-enhanced-monitoring,error,370.79,,,False,v2-rds-enhanced-monitoring,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.5,0,0,0
+valkey-replication,error,19.86,,,False,v2-valkey-replication,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.4,0,0,0
+aurora-mysql,error,1578.53,,,False,v2-aurora-mysql,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.5,0,0,0
+aurora-autoscaling,error,221.92,,,False,v2-aurora-autoscaling,"ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)",136.2,0,0,0

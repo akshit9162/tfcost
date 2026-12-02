@@ -18,3 +18,15 @@ Each entry: what it did, what was wrong, how it was caught.
 - 2026-12-01 · repo.py / agent.py · A network error inside a tool (connection reset while fetching)
   ended the whole run. Fixed before the freeze: fetches retry 3 times, and any tool exception is
   returned to the model as an error result instead of crashing the run.
+- 2026-12-01 · tools.py · Wrote `query_prices` so it recorded a region and closed the old
+  connection before the new one existed. This is the Phase 2 bug: one failed download poisoned
+  every later query for that region (63 AttributeErrors in v1). It was in the frozen v1 code,
+  not planted; the v1 logs exposed it. Fixed in c1f5623 with a regression test.
+- 2026-12-02 · agent.py · The tool dispatcher used `getattr(tools, name)` on whatever name the
+  model sent, so a model could call private methods such as `_resolve`. Noticed while moving the
+  loop onto the provider interface; fixed by allowing only declared tool names (5d865e0).
+- 2026-12-01 · model choice · The assistant first defaulted to `gemini-2.5-flash` from memory;
+  listing the API's models showed newer ones, and a probe showed 2.5 Flash rejected the tool
+  schema (400) while 3.x models accepted it.
+- 2026-12-01 · eval budget · The assistant did not check the free tier's daily request limit
+  before the first eval; v1 hit 500 requests/day after 22 of 29 cases.
