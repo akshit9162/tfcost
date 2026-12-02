@@ -23,3 +23,6 @@ dev = [
 
 [project.scripts]
 tfcost = "tfcost.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
