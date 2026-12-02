@@ -1,0 +1,10 @@
+{"run_id": "v2-asg-complete", "step": 1, "kind": "input", "t": 0.0, "repo": "terraform-aws-modules/terraform-aws-autoscaling", "ref": "6d1bd51670bbc10310a33273aee1fe329da0645b", "path": "examples/complete", "model": "gemini-3.5-flash-lite"}
+{"run_id": "v2-asg-complete", "step": 2, "kind": "retrieval", "t": 0.0, "what": "repo snapshot", "repo": "terraform-aws-modules/terraform-aws-autoscaling", "ref": "6d1bd51670bbc10310a33273aee1fe329da0645b", "downloaded": false, "ms": 0}
+{"run_id": "v2-asg-complete", "step": 3, "kind": "retry", "t": 0.684, "error": "ConnectError", "attempt": 1, "sleep_s": 5}
+{"run_id": "v2-asg-complete", "step": 4, "kind": "retry", "t": 5.754, "error": "ConnectError", "attempt": 2, "sleep_s": 10}
+{"run_id": "v2-asg-complete", "step": 5, "kind": "retry", "t": 15.81, "error": "ConnectError", "attempt": 3, "sleep_s": 20}
+{"run_id": "v2-asg-complete", "step": 6, "kind": "retry", "t": 35.891, "error": "ConnectError", "attempt": 4, "sleep_s": 40}
+{"run_id": "v2-asg-complete", "step": 7, "kind": "retry", "t": 75.971, "error": "ConnectError", "attempt": 5, "sleep_s": 60}
+{"run_id": "v2-asg-complete", "step": 8, "kind": "error", "t": 136.047, "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}
+{"run_id": "v2-asg-complete", "step": 9, "kind": "final", "t": 136.048, "output": {"run_id": "v2-asg-complete", "status": "error", "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}}
+{"run_id": "v2-asg-complete", "step": 10, "kind": "summary", "t": 136.049, "seconds": 136.0, "tokens": 0, "input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}

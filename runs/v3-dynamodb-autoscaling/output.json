@@ -1,0 +1,77 @@
+{
+  "run_id": "v3-dynamodb-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB Table Read Capacity Units (5 RCU)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 3650.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB Table Write Capacity Units (5 WCU)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 3650.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB GSI TitleIndex Read Capacity Units (10 RCU)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 7300.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB GSI TitleIndex Write Capacity Units (10 WCU)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 7300.0,
+      "monthly_usd": 0.0
+    }
+  ],
+  "total_monthly_usd": 0.0,
+  "usage_based": [
+    "module.dynamodb_table.aws_dynamodb_table.autoscaled[0] storage",
+    "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_read_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_write_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_read",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_read_policy",
+    "module.dynamodb_table.aws_appautoscaling_target.index_write",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_write_policy"
+  ],
+  "assumptions": [
+    "DynamoDB table is provisioned with 5 read capacity units and 5 write capacity units.",
+    "Global secondary index TitleIndex is provisioned with 10 read capacity units and 10 write capacity units.",
+    "Provisioned throughput units run continuously for 730 hours in a month.",
+    "Storage and backup costs are usage-based and excluded from fixed monthly cost."
+  ]
+}

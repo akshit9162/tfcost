@@ -1,0 +1,47 @@
+{
+  "run_id": "v1r-learn-asg",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_launch_configuration.terramino",
+      "description": "t2.micro instance (desired capacity of ASG)",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_launch_configuration.terramino",
+      "description": "Root volume (8 GB gp2) for t2.micro instance",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_lb.terramino",
+      "description": "Application Load Balancer hourly charge",
+      "sku": "T7YM254MKBRHU2UX",
+      "unit": "Hrs",
+      "unit_price": 0.0225,
+      "price_description": "$0.0225 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 16.425
+    }
+  ],
+  "total_monthly_usd": 25.69,
+  "usage_based": [],
+  "assumptions": [
+    "AWS Region is us-east-2 as specified in the provider block.",
+    "ASG desired capacity is 1 instance (t2.micro running 730 hours/month).",
+    "EC2 launch configuration defaults to 8 GB gp2 root volume per instance.",
+    "Application Load Balancer runs continuously (730 hours/month).",
+    "NAT Gateway is not deployed since enable_nat_gateway defaults to false in module.vpc (v2.77.0) when not specified.",
+    "Elastic IP (if any) is not deployed as no NAT gateway or explicit EIP resource is created outside the module."
+  ]
+}

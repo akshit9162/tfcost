@@ -1,0 +1,51 @@
+{
+  "run_id": "v1-nlb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.nlb.aws_lb.this[0]",
+      "description": "Network Load Balancer (eu-west-1)",
+      "sku": "ZEBJ6Q6SEUWPQG9R",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Network LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "EC2 instance t3.nano Linux (eu-west-1)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "EBS General Purpose SSD (gp2) volume (8 GB)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 23.44,
+  "usage_based": [
+    "aws_eip.this",
+    "module.log_bucket.aws_s3_bucket.this[0]",
+    "module.acm.aws_acm_certificate.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Network Load Balancer runs continuously (730 hours/month).",
+    "EC2 instance (t3.nano) runs continuously (730 hours/month).",
+    "Default EBS root volume for t3.nano is 8 GB gp2.",
+    "EIPs attached to subnets via subnet_mapping in this configuration are attached to active EC2 instances / NLB nodes, so they are not billed as idle EIPs.",
+    "S3 storage, WAF, ACM certificate generation, and Route 53 DNS queries/hosted zone are either free or usage-based and excluded from fixed monthly cost estimation."
+  ]
+}

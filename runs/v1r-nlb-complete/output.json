@@ -1,0 +1,80 @@
+{
+  "run_id": "v1r-nlb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.nlb.aws_lb.this[0]",
+      "description": "Network Load Balancer (eu-west-1)",
+      "sku": "K4DYPUFCZD7G382S",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Network LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "t3.nano instance (eu-west-1)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "8 GB gp2 root volume for aws_instance.this",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 23.44,
+  "usage_based": [
+    "module.nlb.aws_lb_listener.this",
+    "module.nlb.aws_lb_target_group.this",
+    "module.nlb.aws_lb_target_group_attachment.this",
+    "module.nlb.aws_security_group.this[0]",
+    "module.nlb.aws_vpc_security_group_ingress_rule.this",
+    "module.nlb.aws_vpc_security_group_egress_rule.this",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public[0]",
+    "module.vpc.aws_route_table.private[0]",
+    "module.vpc.aws_route_table_association.public[0]",
+    "module.vpc.aws_route_table_association.public[1]",
+    "module.vpc.aws_route_table_association.public[2]",
+    "module.vpc.aws_route_table_association.private[0]",
+    "module.vpc.aws_route_table_association.private[1]",
+    "module.vpc.aws_route_table_association.private[2]",
+    "module.vpc.aws_route.public_internet_gateway[0]",
+    "module.acm.aws_acm_certificate.this[0]",
+    "module.acm.aws_route53_record.validation[0]",
+    "module.acm.aws_acm_certificate_validation.this[0]",
+    "aws_eip.this[0]",
+    "aws_eip.this[1]",
+    "aws_eip.this[2]",
+    "module.log_bucket.aws_s3_bucket.this[0]",
+    "module.log_bucket.aws_s3_bucket_policy.this[0]",
+    "module.log_bucket.aws_s3_bucket_public_access_block.this[0]",
+    "module.log_bucket.aws_s3_bucket_ownership_controls.this[0]"
+  ],
+  "assumptions": [
+    "AWS Region is eu-west-1 (from local.region in examples/complete-nlb/main.tf).",
+    "Network Load Balancer runs continuously (730 hours/month).",
+    "t3.nano EC2 instance runs continuously (730 hours/month).",
+    "EC2 root EBS volume defaults to 8 GB gp2.",
+    "S3 bucket storage, requests, ACM certificates, Route 53 zones/records, NAT gateways, and data processing/LCUs are usage-based or free and priced at $0 or handled as usage_based."
+  ]
+}

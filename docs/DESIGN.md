@@ -30,7 +30,7 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
 
 | Area | Chose | Rejected | Why |
 |---|---|---|---|
-| Model | Gemini 3.5 Flash-Lite (free tier) | Gemini 3.8 Flash; Claude/GPT via paid API | On 2026-12-01 a probe of 9 identical tool-calling requests to 3.8 Flash returned 6 errors (503 "high demand", 504 timeouts); 3/3 to 3.5 Flash-Lite answered in 1–2 s. Free tier is what a reviewer can run. Availability over capability, measured, not assumed. |
+| Model | Gemini 3.5 Flash-Lite, called through OpenRouter for the final runs | Gemini 3.8 Flash; staying on the Gemini free tier | A probe of 9 tool-calling requests to 3.8 Flash on 2026-12-01 returned 6 errors (503 "high demand", 504); 3/3 to 3.5 Flash-Lite answered in 1–2 s. The free tier then capped v1 at 500 requests/day after 22 of 29 cases, and a firewall on my network intercepted TLS to Google. OpenRouter serves the same model; v1 was re-run on that route (v1r) so every comparison uses one model and one route. A full round of 29 cases costs about $0.60. |
 | Temperature | provider default | 0 | Gemini 3.8 Flash returned 503 on every request with temperature 0 (3/3) and succeeded without it. |
 | Price retrieval | AWS Price List bulk CSV → on-demand rows only → Parquet → DuckDB | AWS Pricing API (`GetProducts`); live calls per lookup | Bulk files need no AWS account; the EC2 file for one region is 300 MB but 4 MB after trimming. One SQL table lets the model filter on any column. Snapshot is committed, so grades are reproducible. |
 | Code retrieval | GitHub tarball at a pinned commit; registry modules resolved through the registry's download endpoint | `git clone`; the GitHub contents API | Tarballs need no auth and no rate-limited API calls; pinning makes every run read the same code. |
@@ -42,7 +42,10 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
 
 - **What the model sees:** Terraform source and SQL query results (public price rows). Before any file
   text leaves the machine, `privacy.redact` replaces AWS key IDs, private keys, GitHub tokens and
-  `password|secret|token|… = "literal"` values. Public repos still leak credentials; the brief says to
+  `password|secret|token|… = "literal"` values. Across all runs it fired 104 times: real
+  secrets (`password`, `auth_token`, `secret_key` in example code) and some harmless settings that
+  match the name rule (`http_tokens = "required"`). Over-redacting is the safe direction: none of
+  those settings changes the cost. Public repos still leak credentials; the brief says to
   treat data as a customer's, and the model never needs a secret to price infrastructure.
 - **What the logs keep:** the same redacted text (redaction runs on every log event before it is
   written), tool inputs and outputs, token counts and timings. No API keys: the Gemini key is read
@@ -72,6 +75,11 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
   as `{"error": …}` so it can correct itself; they never crash the run.
 - `submit_estimate` rejects unknown SKUs and returns the errors instead of accepting a partial estimate.
 - Any unexpected exception still writes a `final` and `summary` event, so every run has an ending.
+- What the retries did not cover: on 2026-12-01 a Sophos firewall on my network re-signed TLS traffic,
+  so 23 of 29 runs in a round failed with "certificate is not trusted" after exhausting their retries.
+  Backoff is right for blips, wrong for a certificate problem that lasts minutes; that round was
+  discarded (kept in `results/v2-network-failed.*`) and re-run on a clean network. Certificate checks
+  stayed on: turning them off would have sent the API key through whatever was intercepting.
 
 ## 6. Tests
 
@@ -83,12 +91,69 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
 
 ## 7. Phase 2: the bug the logs exposed
 
-_To be written from the v1 logs: symptom, hypothesis, log lines that confirmed or killed it, fix,
-fixes rejected, before/after on the same cases._
+**Symptom.** The v1 scorecard had two runs with no estimate after 40 turns (`learn-count`,
+`learn-variables`). `scripts/logstats.py v1` counted 63 `query_prices` calls failing with
+`AttributeError: 'NoneType' object has no attribute 'execute'`.
+
+**Hypothesis 1: the model sends malformed SQL.** Killed: the same SQL shape succeeds in other runs,
+and the error comes from Python, not from DuckDB (`SQL error:` prefix absent).
+
+**Hypothesis 2: the connection is lost after a failed price download.** Every streak starts right
+after one network error while downloading a region's price file:
+
+```
+v1-learn-count  step 18  query_prices us-east-2 → URLError: Connection reset by peer
+v1-learn-count  step 20  query_prices us-east-2 → AttributeError: 'NoneType' ... 'execute'
+                ... same error at every step to 40, then the 40-turn limit
+v1-learn-eks    step 25 URLError → steps 27–31 AttributeError → step 33 asks another region,
+                which happens to rebuild the connection, and the run recovers
+```
+
+Confirmed by the code: `query_prices` appended the region to `self.regions` and closed the old
+connection *before* calling `prices.connect`. When the download raised, the region stayed marked
+as loaded with no connection behind it. The re-run on OpenRouter (v1r, same frozen code) hit a
+second form of it by chance: in `v1r-rds-mssql` a failed download for a second region (step 58)
+had already closed the working connection, so even the region that worked before failed with
+"Connection already closed!" for 12 calls.
+
+**Fix (c1f5623).** Build the new connection first; swap it in and record the region only after it
+exists. A regression test injects one failed download and checks the next query succeeds.
+
+**Rejected.** (a) Retry the download: makes the failure rarer but leaves the state broken once
+retries run out. (b) Catch `AttributeError` and reconnect: treats the symptom, and would have
+missed the "already closed" variant. (c) Download every region up front: the region is unknown
+until the Terraform is read, and it costs ~300 MB per region.
+
+**After.** v2 and v3 together saw 3 download failures; each run recovered on the next call
+(`v2-rds-mssql` step 40 reset → step 42 `rows=40`). Zero poisoned queries, against 63 in v1 and 12
+in v1r. `scripts/demo_fault.py` injects the failure on demand for the video.
 
 ## 8. Phase 2: the feature the logs argued for
 
-_To be written from `scripts/logstats.py v1`._
+**Evidence.** The most common data problem in v1 was a price query returning nothing: 70 of 263
+queries. Grouping the filters in those queries showed why: one guessed value that the column does not
+have (`volume_type = 'gp2'` where the table says `General Purpose`; `service = 'AmazonELB'` where
+it says `AWSELB`). An empty result tells the model nothing, so it guessed again; the longest run of
+consecutive empty queries in one run was 17 (v1r).
+
+**Feature (5ac2591).** On an empty result, `query_prices` names each `column = 'value'` or `LIKE`
+filter that matches no row in the region and lists the values that column does have. Before running
+it, I replayed the 75 empty queries from the v1 logs through it: 65 got a named filter.
+
+**Effect** (same model and route; v1r and v2 are the before):
+
+| | v1r | v2 | v3 |
+|---|---|---|---|
+| empty price queries | 60 | 80 | 45 |
+| next query returns rows after an empty one | 42% | 44% | 69% |
+| mean / max run of consecutive empty queries | 2.31 / 17 | 2.05 / 27 | 1.45 / 6 |
+| passed (within 5% of Infracost) | 15/29 | 12/29 | 15/29 |
+
+The pass rate did not move. v1r and v2 differ only by a fix the model never sees and still scored 15
+and 12, so ±3 cases is run-to-run noise at n=29; I judge each change on the log metric it targets,
+not on the headline. What still fails is reasoning, not retrieval: treating VPC interface endpoints
+as usage-only (−$145 on `vpc-complete`), pricing capacity reservations Infracost leaves out, and
+reading nested module addresses. Those are the next improvements.
 
 ## 9. Where a coding assistant was used, and what it got wrong
 

@@ -30,3 +30,5 @@ Each entry: what it did, what was wrong, how it was caught.
   schema (400) while 3.x models accepted it.
 - 2026-12-01 · eval budget · The assistant did not check the free tier's daily request limit
   before the first eval; v1 hit 500 requests/day after 22 of 29 cases.
+- 2026-12-02 · README.md · The run example used a full commit SHA the assistant made up from the
+  first 12 characters it had seen. Caught by checking it against cases/cases.jsonl before release.

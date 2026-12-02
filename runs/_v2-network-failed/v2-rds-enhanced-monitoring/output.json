@@ -1,0 +1,5 @@
+{
+  "run_id": "v2-rds-enhanced-monitoring",
+  "status": "error",
+  "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"
+}

@@ -1,0 +1,66 @@
+{
+  "run_id": "v2-learn-modules",
+  "status": "ok",
+  "region": "us-west-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instances[0].aws_instance.this[0]",
+      "description": "EC2 Instance (t3.micro)",
+      "sku": "VJNS2RY9CFHRVCMH",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.ec2_instances[0].aws_instance.this[0]",
+      "description": "EBS Root Volume (gp2, 8 GB)",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.ec2_instances[1].aws_instance.this[0]",
+      "description": "EC2 Instance (t3.micro)",
+      "sku": "VJNS2RY9CFHRVCMH",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.ec2_instances[1].aws_instance.this[0]",
+      "description": "EBS Root Volume (gp2, 8 GB)",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway",
+      "sku": "44T683R45QPT8RYQ",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    }
+  ],
+  "total_monthly_usd": 66.42,
+  "usage_based": [
+    "NAT Gateway data processed"
+  ],
+  "assumptions": [
+    "Region is us-west-2 as specified in provider block.",
+    "2 EC2 instances of type t3.micro running Linux with no special licenses (default 8 GB gp2 root volume each).",
+    "VPC module creates 1 NAT Gateway (single_nat_gateway defaults to true in terraform-aws-modules/vpc v3.18.1)."
+  ]
+}

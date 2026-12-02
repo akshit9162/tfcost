@@ -1,0 +1,79 @@
+{
+  "run_id": "v1-eks-managed-ng",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.eks_al2023.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage in EU (Ireland)",
+      "sku": "HYMNGN7MKVJ8Y4HA",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in EU (Ireland)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks_bottlerocket.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage in EU (Ireland)",
+      "sku": "HYMNGN7MKVJ8Y4HA",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in EU (Ireland)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks_al2023.module.eks_managed_node_group[\"example\"].aws_eks_node_group.this[0]",
+      "description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 156.22
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.eks_managed_node_group[\"example\"].aws_eks_node_group.this[0]",
+      "description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 156.22
+    },
+    {
+      "resource": "module.eks_al2023.module.eks_managed_node_group[\"example\"].aws_launch_template.this[0]",
+      "description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 32.0,
+      "monthly_usd": 3.52
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "Hourly charge for Regional NAT Gateways",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 497.0,
+  "usage_based": [
+    "module.vpc.aws_eip.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (Ireland).",
+    "EKS clusters: 2 clusters (eks_al2023 and eks_bottlerocket), priced at $0.10/hour each.",
+    "NAT Gateway: 1 single NAT gateway (`module.vpc.aws_nat_gateway.this[0]`) priced at $0.048/hour.",
+    "EKS Managed Node Groups: 2 node groups (one in each cluster), each with desired_size = 2 instances of type m6i.large ($0.107/hour each).",
+    "Root volumes for EC2 instances default to 8 GB gp2 per instance (2 clusters * 2 instances = 4 instances * 8 GB = 32 GB gp2 storage at $0.11 per GB-month).",
+    "Data transfer, NAT gateway data processed, S3 storage, and Lambda/CloudWatch log ingestion are usage-based and priced at $0."
+  ]
+}

@@ -1,0 +1,9 @@
+FAIL learn-asg: agent 25.69 vs ref 27.79 (-7.6%) ok 
+PASS valkey-replication: agent 19.86 vs ref 19.86 (0.0%) ok 
+PASS aurora-mysql: agent 1553.44 vs ref 1578.53 (-1.6%) ok 
+FAIL cloudposse-ec2: agent 8.59 vs ref 10.79 (-20.4%) ok 
+FAIL rds-enhanced-monitoring: agent 207.29 vs ref 370.79 (-44.1%) ok 
+FAIL aurora-autoscaling: agent 195.64 vs ref 221.92 (-11.8%) ok 
+FAIL learn-modules: agent 49.63 vs ref 82.48 (-39.8%) ok 
+
+13/29 passed -> results/v1.md

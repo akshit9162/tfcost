@@ -1,0 +1,67 @@
+{
+  "run_id": "v2-learn-for-each",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_instance.app[0]",
+      "description": "EC2 instance t2.micro (app[0])",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_instance.app[1]",
+      "description": "EC2 instance t2.micro (app[1])",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_instance.app[0]",
+      "description": "EBS gp2 storage (8 GB) for app[0]",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_instance.app[1]",
+      "description": "EBS gp2 storage (8 GB) for app[1]",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.elb_http.aws_elb.this[0]",
+      "description": "Classic Elastic Load Balancer (module.elb_http.aws_elb.this[0])",
+      "sku": "4DXNDNJD98BQYNPE",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    }
+  ],
+  "total_monthly_usd": 36.79,
+  "usage_based": [
+    "module.elb_http.aws_elb.this[0] data processing"
+  ],
+  "assumptions": [
+    "AWS Region is us-east-2 (Ohio) as configured in variables.tf default.",
+    "2 EC2 instances of type t2.micro running continuously (730 hours each).",
+    "Each EC2 instance defaults to 8 GB gp2 root volume.",
+    "Classic Elastic Load Balancer (ELB) running continuously (730 hours)."
+  ]
+}

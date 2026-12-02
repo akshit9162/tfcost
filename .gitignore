@@ -2,7 +2,6 @@
 __pycache__/
 *.pyc
 work/
-runs/
 .pytest_cache/
 data/**/*.lock
 data/**/*.tmp

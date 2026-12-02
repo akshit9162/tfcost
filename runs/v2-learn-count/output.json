@@ -1,0 +1,79 @@
+{
+  "run_id": "v2-learn-count",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_instance.app_a",
+      "description": "t2.micro instance app_a",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_instance.app_b",
+      "description": "t2.micro instance app_b",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_instance.app_a",
+      "description": "Root EBS volume for app_a (8 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_instance.app_b",
+      "description": "Root EBS volume for app_b (8 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.elb_http.aws_elb.this[0]",
+      "description": "Classic Load Balancer",
+      "sku": "DS383YAS45U23YMQ",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    }
+  ],
+  "total_monthly_usd": 69.64,
+  "usage_based": [
+    "module.elb_http (data processing / LCU usage)",
+    "module.vpc.aws_nat_gateway.this[0] (data processed)"
+  ],
+  "assumptions": [
+    "AWS region is us-east-2 as specified in default variables.",
+    "EC2 instances use t2.micro, Linux, shared tenancy, running 730 hours per month.",
+    "Each EC2 instance has an 8 GB gp2 root volume (default).",
+    "Classic Load Balancer (module.elb_http) runs continuously for 730 hours.",
+    "NAT Gateway created by the VPC module runs continuously for 730 hours."
+  ]
+}

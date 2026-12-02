@@ -1,0 +1,37 @@
+{
+  "run_id": "v1r-cloudposse-ec2",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instance.aws_instance.default[0]",
+      "description": "EC2 t3.micro instance (us-east-2)",
+      "sku": "J8F5Q9BVHKTDD4YC",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instance.aws_ebs_volume.default[0]",
+      "description": "Root volume (10 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 10.0,
+      "monthly_usd": 1.0
+    }
+  ],
+  "total_monthly_usd": 8.59,
+  "usage_based": [],
+  "assumptions": [
+    "Region: us-east-2 (Ohio)",
+    "EC2 instance: t3.micro (730 hours/month)",
+    "Root volume: 10 GB gp2 storage (10 GB-months)",
+    "EIP address: assign_eip_address is false in fixtures.us-east-2.tfvars",
+    "VPC, subnets, key pair, security groups, IAM roles/profiles have no fixed hourly/monthly cost in Terraform",
+    "CloudWatch alarms have no fixed cost in Terraform"
+  ]
+}

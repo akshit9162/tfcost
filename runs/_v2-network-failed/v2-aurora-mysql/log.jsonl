@@ -1,0 +1,10 @@
+{"run_id": "v2-aurora-mysql", "step": 1, "kind": "input", "t": 0.0, "repo": "terraform-aws-modules/terraform-aws-rds-aurora", "ref": "43ee8383afec1a7e7c00c591864e6c4d5690f709", "path": "examples/mysql", "model": "gemini-3.5-flash-lite"}
+{"run_id": "v2-aurora-mysql", "step": 2, "kind": "retrieval", "t": 0.001, "what": "repo snapshot", "repo": "terraform-aws-modules/terraform-aws-rds-aurora", "ref": "43ee8383afec1a7e7c00c591864e6c4d5690f709", "downloaded": false, "ms": 0}
+{"run_id": "v2-aurora-mysql", "step": 3, "kind": "retry", "t": 0.96, "error": "ConnectError", "attempt": 1, "sleep_s": 5}
+{"run_id": "v2-aurora-mysql", "step": 4, "kind": "retry", "t": 6.006, "error": "ConnectError", "attempt": 2, "sleep_s": 10}
+{"run_id": "v2-aurora-mysql", "step": 5, "kind": "retry", "t": 16.086, "error": "ConnectError", "attempt": 3, "sleep_s": 20}
+{"run_id": "v2-aurora-mysql", "step": 6, "kind": "retry", "t": 36.168, "error": "ConnectError", "attempt": 4, "sleep_s": 40}
+{"run_id": "v2-aurora-mysql", "step": 7, "kind": "retry", "t": 76.241, "error": "ConnectError", "attempt": 5, "sleep_s": 60}
+{"run_id": "v2-aurora-mysql", "step": 8, "kind": "error", "t": 136.453, "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}
+{"run_id": "v2-aurora-mysql", "step": 9, "kind": "final", "t": 136.459, "output": {"run_id": "v2-aurora-mysql", "status": "error", "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}}
+{"run_id": "v2-aurora-mysql", "step": 10, "kind": "summary", "t": 136.459, "seconds": 136.5, "tokens": 0, "input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}

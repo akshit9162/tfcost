@@ -1,0 +1,10 @@
+{"run_id": "v2-eks-self-managed-ng", "step": 1, "kind": "input", "t": 0.0, "repo": "terraform-aws-modules/terraform-aws-eks", "ref": "25c846a384bc66d16cc801d2f851431deb38de5d", "path": "examples/self-managed-node-group", "model": "gemini-3.5-flash-lite"}
+{"run_id": "v2-eks-self-managed-ng", "step": 2, "kind": "retrieval", "t": 0.003, "what": "repo snapshot", "repo": "terraform-aws-modules/terraform-aws-eks", "ref": "25c846a384bc66d16cc801d2f851431deb38de5d", "downloaded": false, "ms": 2}
+{"run_id": "v2-eks-self-managed-ng", "step": 3, "kind": "retry", "t": 1.015, "error": "ConnectError", "attempt": 1, "sleep_s": 5}
+{"run_id": "v2-eks-self-managed-ng", "step": 4, "kind": "retry", "t": 6.06, "error": "ConnectError", "attempt": 2, "sleep_s": 10}
+{"run_id": "v2-eks-self-managed-ng", "step": 5, "kind": "retry", "t": 16.096, "error": "ConnectError", "attempt": 3, "sleep_s": 20}
+{"run_id": "v2-eks-self-managed-ng", "step": 6, "kind": "retry", "t": 36.167, "error": "ConnectError", "attempt": 4, "sleep_s": 40}
+{"run_id": "v2-eks-self-managed-ng", "step": 7, "kind": "retry", "t": 76.273, "error": "ConnectError", "attempt": 5, "sleep_s": 60}
+{"run_id": "v2-eks-self-managed-ng", "step": 8, "kind": "error", "t": 136.669, "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}
+{"run_id": "v2-eks-self-managed-ng", "step": 9, "kind": "final", "t": 136.67, "output": {"run_id": "v2-eks-self-managed-ng", "status": "error", "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}}
+{"run_id": "v2-eks-self-managed-ng", "step": 10, "kind": "summary", "t": 136.67, "seconds": 136.7, "tokens": 0, "input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}

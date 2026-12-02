@@ -11,13 +11,14 @@ estimate for the same commit.
 
 ## Run it
 
-Needs [uv](https://docs.astral.sh/uv/) and a free Gemini API key from
-https://aistudio.google.com/apikey.
+Needs [uv](https://docs.astral.sh/uv/) and a model key: a Gemini API key from
+https://aistudio.google.com/apikey, or an OpenRouter key (the evaluation used
+`TFCOST_MODEL=google/gemini-3.5-flash-lite` through OpenRouter).
 
 ```sh
 git clone https://github.com/akshit9162/tfcost && cd tfcost
-echo "GEMINI_API_KEY=your-key" > .env
-uv run tfcost terraform-aws-modules/terraform-aws-rds@175da043429c4ef6a9ad9ca3cba86d39d4e1f5ab:examples/complete-postgres
+echo "GEMINI_API_KEY=your-key" > .env      # or: printf 'OPENROUTER_API_KEY=...\nTFCOST_MODEL=google/gemini-3.5-flash-lite\n' > .env
+uv run tfcost terraform-aws-modules/terraform-aws-rds@175da043429cbbe41c512f976105719f6d0e538c:examples/complete-postgres
 ```
 
 The estimate prints to the terminal; the full trail of the run is in `runs/<run id>/log.md`.
@@ -48,7 +49,7 @@ reference (`scripts/make_cases.py` built it; it never runs the agent). Results g
 
 | Option | Default |
 |---|---|
-| `TFCOST_MODEL` | `gemini-3.5-flash-lite` |
+| `TFCOST_MODEL` | `gemini-3.5-flash-lite` (Gemini API); an id with a slash, e.g. `google/gemini-3.5-flash-lite`, goes to OpenRouter |
 | `TFCOST_RPM` | `10` model calls per minute, shared by parallel runs |
 
 ## Tests

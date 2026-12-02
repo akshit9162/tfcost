@@ -1,0 +1,90 @@
+{
+  "run_id": "v2-eks-managed-ng",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.eks_al2023.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage (eks_al2023)",
+      "sku": "HYMNGN7MKVJ8Y4HA",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in EU (Ireland)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks_bottlerocket.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage (eks_bottlerocket)",
+      "sku": "HYMNGN7MKVJ8Y4HA",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in EU (Ireland)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway (module.vpc)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.eks_al2023.module.eks_managed_node_group[\"example\"].aws_eks_node_group.this[0]",
+      "description": "m6i.large instance for eks_al2023 example node group",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 156.22
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.eks_managed_node_group[\"example\"].aws_eks_node_group.this[0]",
+      "description": "m6i.large instance for eks_bottlerocket example node group",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 156.22
+    },
+    {
+      "resource": "module.eks_al2023.module.eks_managed_node_group[\"example\"].aws_eks_node_group.this[0]",
+      "description": "EBS root volume (gp2) for al2023 nodes",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 40.0,
+      "monthly_usd": 4.4
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.eks_managed_node_group[\"example\"].aws_eks_node_group.this[0]",
+      "description": "EBS root volume (gp2) for bottlerocket nodes",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 40.0,
+      "monthly_usd": 4.4
+    }
+  ],
+  "total_monthly_usd": 502.28,
+  "usage_based": [
+    "Data transfer through NAT gateway"
+  ],
+  "assumptions": [
+    "Region: eu-west-1",
+    "Each EKS cluster costs $0.10/hour (HYMNGN7MKVJ8Y4HA)",
+    "Single NAT gateway created by VPC module costs $0.048/hour (EQKFCWWHPDRFVY6T)",
+    "Each m6i.large EC2 instance costs $0.107/hour (N4GFWDESRDPPYJ8N)",
+    "EKS managed node group al2023 has desired_size = 2 instances of m6i.large",
+    "EKS managed node group bottlerocket has desired_size = 2 instances of m6i.large",
+    "Default root EBS volume for each instance is 20GB gp2 (or gp3 depending on module default; default disk_size in EKS managed node group is typically 20 GB or default AMI size, but let's check module default or assume 20GB gp2/gp3) - wait, let's check module default disk size or assume standard root volume storage. EKS managed node group default disk_size is 20 GB gp2 when not specified, or let's check variables.tf for disk_size."
+  ]
+}

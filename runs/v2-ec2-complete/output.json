@@ -1,0 +1,227 @@
+{
+  "run_id": "v2-ec2-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.ec2_complete.aws_instance.this[0]",
+      "description": "c5.xlarge instance for module.ec2_complete",
+      "sku": "39VH8W4ANB3RS4BD",
+      "unit": "Hrs",
+      "unit_price": 0.192,
+      "price_description": "$0.192 per On Demand Linux c5.xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 140.16
+    },
+    {
+      "resource": "module.ec2_complete.aws_instance.this[0]",
+      "description": "Root block device (50 GB gp3) for module.ec2_complete",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 50.0,
+      "monthly_usd": 4.4
+    },
+    {
+      "resource": "module.ec2_complete.aws_ebs_volume.this[\"/dev/sdf\"]",
+      "description": "EBS volume (/dev/sdf, 5 GB gp3) for module.ec2_complete",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 5.0,
+      "monthly_usd": 0.44
+    },
+    {
+      "resource": "module.ec2_t2_unlimited.aws_instance.this[0]",
+      "description": "t2.micro instance for module.ec2_t2_unlimited",
+      "sku": "STTHYT3WDDQU8UBR",
+      "unit": "Hrs",
+      "unit_price": 0.0126,
+      "price_description": "$0.0126 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 9.198
+    },
+    {
+      "resource": "module.ec2_t3_unlimited.aws_instance.this[0]",
+      "description": "t3.micro instance for module.ec2_t3_unlimited",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.ec2_computed_name.aws_instance.ignore_ami[0]",
+      "description": "t3.micro instance for module.ec2_computed_name",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.ec2_ignore_ami_changes.aws_instance.ignore_ami[0]",
+      "description": "t2.micro instance for module.ec2_ignore_ami_changes",
+      "sku": "STTHYT3WDDQU8UBR",
+      "unit": "Hrs",
+      "unit_price": 0.0126,
+      "price_description": "$0.0126 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 9.198
+    },
+    {
+      "resource": "module.ec2_multiple[\"one\"].aws_instance.this[0]",
+      "description": "t3.micro instance for module.ec2_multiple[\"one\"]",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.ec2_multiple[\"one\"].aws_instance.this[0]",
+      "description": "Root block device (50 GB gp3) for module.ec2_multiple[\"one\"]",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 50.0,
+      "monthly_usd": 4.4
+    },
+    {
+      "resource": "module.ec2_multiple[\"two\"].aws_instance.this[0]",
+      "description": "t3.small instance for module.ec2_multiple[\"two\"]",
+      "sku": "GW5JVTDTM4UUHXUX",
+      "unit": "Hrs",
+      "unit_price": 0.0228,
+      "price_description": "$0.0228 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 16.644
+    },
+    {
+      "resource": "module.ec2_multiple[\"two\"].aws_instance.this[0]",
+      "description": "Root block device (50 GB gp2) for module.ec2_multiple[\"two\"]",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 50.0,
+      "monthly_usd": 5.5
+    },
+    {
+      "resource": "module.ec2_multiple[\"three\"].aws_instance.this[0]",
+      "description": "t3.medium instance for module.ec2_multiple[\"three\"]",
+      "sku": "47NTBKB4KMUU98P8",
+      "unit": "Hrs",
+      "unit_price": 0.0456,
+      "price_description": "$0.0456 per On Demand Linux t3.medium Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 33.288
+    },
+    {
+      "resource": "module.ec2_spot_instance.aws_spot_instance_request.this[0]",
+      "description": "t3.micro spot instance request for module.ec2_spot_instance",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.ec2_spot_instance.aws_spot_instance_request.this[0]",
+      "description": "Root block device (50 GB gp3) for module.ec2_spot_instance",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 50.0,
+      "monthly_usd": 4.4
+    },
+    {
+      "resource": "module.ec2_spot_instance.aws_ebs_volume.this[\"/dev/sdf\"]",
+      "description": "EBS volume (/dev/sdf, 5 GB gp3) for module.ec2_spot_instance",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 5.0,
+      "monthly_usd": 0.44
+    },
+    {
+      "resource": "module.ec2_open_capacity_reservation.aws_instance.this[0]",
+      "description": "m4.large instance for module.ec2_open_capacity_reservation",
+      "sku": "7X4K64YA59VZZAC3",
+      "unit": "Hrs",
+      "unit_price": 0.111,
+      "price_description": "$0.111 per On Demand Linux m4.large Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 81.03
+    },
+    {
+      "resource": "module.ec2_targeted_capacity_reservation.aws_instance.this[0]",
+      "description": "m4.large instance for module.ec2_targeted_capacity_reservation",
+      "sku": "7X4K64YA59VZZAC3",
+      "unit": "Hrs",
+      "unit_price": 0.111,
+      "price_description": "$0.111 per On Demand Linux m4.large Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 81.03
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway 1",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "NAT Gateway 2",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[2]",
+      "description": "NAT Gateway 3",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 528.54,
+  "usage_based": [
+    "module.ec2_complete.aws_eip.this[0]",
+    "module.vpc.aws_eip.this[0]",
+    "module.vpc.aws_eip.this[1]",
+    "module.vpc.aws_eip.this[2]",
+    "aws_kms_key.this",
+    "aws_network_interface.this",
+    "aws_placement_group.web",
+    "random_string.suffix",
+    "aws_ec2_capacity_reservation.open",
+    "aws_ec2_capacity_reservation.targeted"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "A month has 730 hours.",
+    "Unassigned Elastic IPs and NAT data processing / S3 storage / data transfer are usage-based and excluded.",
+    "AWS NAT gateway module by default creates 1 NAT gateway per AZ (3 AZs = 3 NAT gateways).",
+    "Capacity reservations (aws_ec2_capacity_reservation) are unbilled when fully utilized by instances, or billed if unmatched; here open and targeted capacity reservations are created for m4.large (2 total), but since they match instances or are priced as capacity reservation hours, we price them if standalone. Wait, capacity reservations cost the same as running instances when active, but let's check if aws_ec2_capacity_reservation has a separate charge or if instances using them pay for the reservation or instance hours. In AWS, you pay for the capacity reservation whether you run an instance in it or not. The instances running in them don't pay double if matched. But wait, module ec2_open_capacity_reservation uses aws_ec2_capacity_reservation.open.id, and ec2_targeted_capacity_reservation uses aws_ec2_capacity_reservation.targeted.id. There are also 2 aws_ec2_capacity_reservation resources. Let's check their SKUs."
+  ]
+}

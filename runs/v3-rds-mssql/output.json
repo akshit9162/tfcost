@@ -1,0 +1,41 @@
+{
+  "run_id": "v3-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS DB Instance (Single-AZ, db.t3.large, SQL Server Express)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS Storage (20 GB gp2)",
+      "sku": "35AV4MDBAEHEH2Y4",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-Month of provisioned Single-AZ GP2 storage",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]",
+    "module.vpc.aws_nat_gateway.this",
+    "module.vpc.aws_vpn_gateway.this"
+  ],
+  "assumptions": [
+    "Region for main resources is eu-west-1 and eu-central-1 for region2 automated backups replication provider.",
+    "RDS SQL Server Express single-az instance db.t3.large runs 730 hours per month.",
+    "Allocated storage of 20 GB gp2 (default storage type when not specified) runs for 730 hours.",
+    "AWS Directory Service Microsoft AD Standard edition is usage-based or not priced as part of fixed infrastructure cost items in the queryable catalog, hence treated as usage-based/zero fixed cost in estimate.",
+    "Automated backups replication module with create = true (default) creates replication settings without incurring direct fixed instance cost until replication target is active (handled by service or zero fixed SKU unless explicitly priced)."
+  ]
+}

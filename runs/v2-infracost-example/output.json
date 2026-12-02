@@ -1,0 +1,36 @@
+{
+  "run_id": "v2-infracost-example",
+  "status": "ok",
+  "region": "us-east-1",
+  "lines": [
+    {
+      "resource": "aws_instance.my_web_app",
+      "description": "EC2 instance m3.xlarge Linux/Shared",
+      "sku": "A83EBS2T67UP72G2",
+      "unit": "Hrs",
+      "unit_price": 0.266,
+      "price_description": "$0.266 per On Demand Linux m3.xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 194.18
+    },
+    {
+      "resource": "aws_instance.my_web_app",
+      "description": "Root EBS volume (gp2) 1000 GB",
+      "sku": "HY3BZPP2B6K8MSJF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Northern Virginia)",
+      "quantity": 1000.0,
+      "monthly_usd": 100.0
+    }
+  ],
+  "total_monthly_usd": 294.18,
+  "usage_based": [
+    "aws_lambda_function.my_hello_world"
+  ],
+  "assumptions": [
+    "The EC2 instance runs continuously (730 hours) in us-east-1 using Linux/Shared tenancy with no pre-installed software.",
+    "The root block device uses 1000 GB of gp2 storage as specified by volume_size = 1000 without an explicit volume_type (defaulting to gp2).",
+    "AWS Lambda function is usage-based and priced at $0."
+  ]
+}

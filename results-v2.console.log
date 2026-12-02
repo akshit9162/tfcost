@@ -1,0 +1,31 @@
+PASS infracost-example: agent 294.18 vs ref 294.18 (0.0%) ok 
+FAIL ec2-complete: agent 571.9 vs ref 449.37 (27.3%) ok 
+FAIL rds-replica-postgres: agent 310.55 vs ref 209.81 (48.0%) ok 
+FAIL rds-mysql: agent None vs ref 660.45 (None%) error ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exc
+FAIL vpc-complete: agent 35.04 vs ref 179.58 (-80.5%) ok 
+FAIL rds-postgres: agent 512.76 vs ref 311.55 (64.6%) ok 
+FAIL rds-mssql: agent None vs ref 220.81 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL eks-managed-ng: agent None vs ref 495.48 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL alb-complete: agent None vs ref 28.48 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL nlb-complete: agent None vs ref 23.44 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL eks-self-managed-ng: agent None vs ref 183.04 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL redis-cluster: agent None vs ref 24.82 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL memcached-cluster: agent None vs ref 49.64 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL redis-replication: agent None vs ref 24.82 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL asg-complete: agent None vs ref 1684.86 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL dynamodb-autoscaling: agent None vs ref 3.22 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL aurora-postgres: agent None vs ref 2596.15 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-eks: agent None vs ref 158.7 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-variables: agent None vs ref 102.49 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-count: agent None vs ref 102.49 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-for-each: agent None vs ref 102.49 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-rds: agent None vs ref 13.71 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-asg: agent None vs ref 27.79 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL learn-modules: agent None vs ref 82.48 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL cloudposse-ec2: agent None vs ref 10.79 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL rds-enhanced-monitoring: agent None vs ref 370.79 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL valkey-replication: agent None vs ref 19.86 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL aurora-mysql: agent None vs ref 1578.53 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+FAIL aurora-autoscaling: agent None vs ref 221.92 (None%) error ConnectError: ('“Sophos SSL CA_C510288F8CBWY20” certificate is not trusted',)
+
+1/29 passed -> results/v2.md

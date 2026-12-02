@@ -1,0 +1,21 @@
+{
+  "run_id": "v2-dynamodb-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [],
+  "total_monthly_usd": 0,
+  "usage_based": [
+    "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_read_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_write_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_read",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_write"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "DynamoDB provisioned capacity units (RCU and WCU) and storage depend on usage / data size, or are categorized as usage-based.",
+    "Module disabled_dynamodb_table has create_table = false so it incurs no cost."
+  ]
+}

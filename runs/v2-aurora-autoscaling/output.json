@@ -1,0 +1,48 @@
+{
+  "run_id": "v2-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "RDS Aurora PostgreSQL db.r8g.large primary cluster instance running continuously",
+      "sku": "GJ78R8KNHCZ7Q4AF",
+      "unit": "Hrs",
+      "unit_price": 0.268,
+      "price_description": "USD 0.268 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 195.64
+    },
+    {
+      "resource": "module.aurora.aws_appautoscaling_target.this[0]",
+      "description": "RDS Aurora PostgreSQL db.r8g.large autoscaled minimum read replica instance running continuously",
+      "sku": "GJ78R8KNHCZ7Q4AF",
+      "unit": "Hrs",
+      "unit_price": 0.268,
+      "price_description": "USD 0.268 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 195.64
+    }
+  ],
+  "total_monthly_usd": 391.28,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.aurora.aws_appautoscaling_policy.this[0]",
+    "module.vpc.aws_subnet.public",
+    "module.vpc.aws_subnet.private",
+    "module.vpc.aws_subnet.database",
+    "module.aurora.aws_security_group.this[0]",
+    "module.aurora.aws_vpc_security_group_ingress_rule.this",
+    "module.aurora.aws_vpc_security_group_egress_rule.this",
+    "module.aurora.aws_iam_role.rds_enhanced_monitoring[0]",
+    "module.aurora.aws_db_subnet_group.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 based on local.region in main.tf.",
+    "Aurora cluster has 1 initial instance defined in instances = { 1 = {} }, plus autoscaling min_capacity = 1 (meaning 1 reader instance minimum managed by appautoscaling target/policy or total 1 instance running minimum - wait, let's check how many instances are deployed).",
+    "In module aurora, instances = { 1 = {} } creates 1 cluster instance. Autoscaling enabled min_capacity = 1, max_capacity = 5. Terraform aws_rds_cluster_instance has for_each for var.instances (which has 1 instance). App autoscaling target manages ReadReplicaCount between 1 and 5. Therefore, minimum active instances deployed is 1 primary instance (from var.instances) + 1 minimum read replica (from autoscaling min_capacity = 1) = 2 db.r8g.large instances running continuously (730 hours each).",
+    "Aurora storage is usage-based (consumed storage or I/O requests) and therefore placed in usage_based.",
+    "Enhanced monitoring role, security groups, IAM roles, subnet groups have $0 cost.",
+    "VPC module creates no billable fixed cost components (NAT gateways, VPN gateways, load balancers are not created by default in terraform-aws-modules/vpc)."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "run_id": "v1-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t3.large Single-AZ instance running SQL Server Express (License Included)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS allocated storage (GP3) for SQL Server",
+      "sku": "2MW8UGA7YF56UU6J",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned GP3 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "module.db_automated_backups_replication",
+    "module.vpc",
+    "module.security_group"
+  ],
+  "assumptions": [
+    "RDS SQL Server Express db.t3.large instance runs continuously in eu-west-1 (730 hours)",
+    "RDS allocated storage of 20 GB gp3 runs continuously in eu-west-1",
+    "AWS Directory Service MicrosoftAD Standard Edition is usage-based or free tier / not priced as a fixed hourly instance in price database",
+    "Automated backups replication module in eu-central-1 creates no direct billing resources beyond storage replication which is usage-based",
+    "VPC and security groups have no fixed hourly cost"
+  ]
+}

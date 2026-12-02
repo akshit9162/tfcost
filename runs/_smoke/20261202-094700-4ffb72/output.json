@@ -1,0 +1,39 @@
+{
+  "run_id": "20261202-094700-4ffb72",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.ec2.aws_instance.this[0]",
+      "description": "Linux t3.micro Instance Hour",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.ec2.aws_instance.this[0]",
+      "description": "General Purpose SSD (gp2) provisioned storage - 8 GB",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 9.2,
+  "usage_based": [
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ec2messages\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ssm\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ssmmessages\"]"
+  ],
+  "assumptions": [
+    "Region: eu-west-1",
+    "EC2 instance type: t3.micro (default)",
+    "Root volume: default 8 GB gp2 (provisioned storage)",
+    "VPC Endpoints (ssm, ssmmessages, ec2messages) have usage-based or zero hourly base cost in this dataset and are treated as usage-based/included in usage_based list"
+  ]
+}

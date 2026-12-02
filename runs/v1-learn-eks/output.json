@@ -1,0 +1,70 @@
+{
+  "run_id": "v1-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "EKS cluster control plane",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"one\"].aws_eks_managed_node_group.this[0]",
+      "description": "Node Group 1 t3.small instance",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 30.368
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"two\"].aws_eks_managed_node_group.this[0]",
+      "description": "Node Group 2 t3.small instance",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"one\"].aws_eks_managed_node_group.this[0]",
+      "description": "EBS root volume for Node Group 1 instances (16 GB total)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"two\"].aws_eks_managed_node_group.this[0]",
+      "description": "EBS root volume for Node Group 2 instance (8 GB)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    }
+  ],
+  "total_monthly_usd": 120.95,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0]",
+    "module.vpc.aws_internet_gateway.this[0]"
+  ],
+  "assumptions": [
+    "Region is us-east-2 as specified in variables.tf.",
+    "EKS cluster incurs the standard $0.10/hour charge (730 hours/month).",
+    "Node group 1 has desired_size = 2 instances of t3.small running 730 hours each.",
+    "Node group 2 has desired_size = 1 instance of t3.small running 730 hours.",
+    "EBS root volumes (8 GB gp2) associated with the t3.small instances are priced at $0.10 per GB-month (3 instances * 8 GB = 24 GB).",
+    "NAT Gateway is usage-based or free in certain contexts, but VPC module provisions 1 NAT Gateway which is usage-based for data processed while hourly fee or data fee is handled as usage-based / excluded as per standard Infracost rules."
+  ]
+}

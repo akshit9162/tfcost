@@ -1,0 +1,41 @@
+{
+  "run_id": "v2-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t3.large Single-AZ instance hour running SQL Server Exp (LI)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp2 storage running SQL Server",
+      "sku": "NRTN57HQA7Y2QGS7",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]",
+    "module.db.aws_cloudwatch_log_group.this[\"error\"]"
+  ],
+  "assumptions": [
+    "AWS Directory Service Microsoft AD Standard Edition pricing is not available in the pricing database; Directory Service is treated as usage-based/zero fixed cost in pricing.",
+    "RDS automated backups storage up to the allocated database size (20 GB) is included free; additional backup storage is usage-based.",
+    "RDS database instance uses db.t3.large in eu-west-1 with SQL Server Express Edition (License Included), Single-AZ.",
+    "RDS storage uses 20 GB of gp2 storage in eu-west-1.",
+    "Module db_disabled has create_db_instance = false and incurs no cost.",
+    "Module db_automated_backups_replication is created in eu-central-1 but has no fixed hourly or capacity cost (replication transfer/storage is usage-based)."
+  ]
+}

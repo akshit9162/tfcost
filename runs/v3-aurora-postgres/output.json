@@ -1,0 +1,54 @@
+{
+  "run_id": "v3-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL instance 1 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora PostgreSQL instance 2 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora PostgreSQL instance 3 (db.r8g.large, IO-optimized)",
+      "sku": "TF4KKXGYJF3TDBVP",
+      "unit": "Hrs",
+      "unit_price": 0.395,
+      "price_description": "USD 0.395 per RDS db.r8g.large IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 288.35
+    }
+  ],
+  "total_monthly_usd": 2595.15,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.database[0]",
+    "module.kms.aws_kms_key.this[0]",
+    "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Aurora PostgreSQL instance 1 uses db.r8g.2xlarge with storage_type aurora-iopt1 (IO-optimized).",
+    "Aurora PostgreSQL instance 2 uses db.r8g.2xlarge with storage_type aurora-iopt1 (IO-optimized).",
+    "Aurora PostgreSQL instance 3 uses db.r8g.large with storage_type aurora-iopt1 (IO-optimized).",
+    "Storage and I/O costs for Aurora iopt1 are usage-based and not fixed monthly infrastructure costs."
+  ]
+}

@@ -1,0 +1,60 @@
+# Video script (target 3:00; hard limit is under 4:00)
+
+Screen: terminal on the left, `log.md` open in an editor on the right. Font large. Pre-run
+everything below once so cached snapshots make the live parts fast; keep the recorded runs'
+`log.md` files open in tabs as backup.
+
+## 0:00–0:20 · Outcome
+> "tfcost takes a public GitHub repo with Terraform, pinned to a commit, and returns the monthly AWS
+> cost of what it deploys, every line tied to an AWS price-list SKU. The check is objective: the total
+> must be within 5% of Infracost on the same commit. I stated that before writing code; it's the first
+> commit."
+
+Show: `git log --oneline | tail -2` (a47aa8a "State the outcome before building").
+
+## 0:20–1:05 · Phase 1 reaching the outcome
+```sh
+uv run tfcost terraform-aws-modules/terraform-aws-rds@175da043429cbbe41c512f976105719f6d0e538c:examples/complete-postgres
+```
+> "It downloads the repo at that commit, reads the Terraform, fetches the registry modules it calls,
+> and writes SQL against a local DuckDB table of AWS prices. Code, not the model, multiplies price by
+> quantity."
+
+Show the printed table and total next to the reference ($311.55). Scroll `log.md`: the plan, one
+`read_file`, one `query_prices` with its SQL and rows, `submit_estimate`, tokens and seconds.
+> "Every run writes this log: input, plan, each tool call with input and output, final output, time,
+> tokens, dollars."
+
+## 1:05–2:05 · The bug, before and after
+> "I ran 29 public repos, frozen in a commit before the first run, and read the logs. Two runs never
+> finished. logstats counted 63 price queries failing with AttributeError."
+
+Show `runs/v1-learn-count/log.md`: step 18 `URLError: Connection reset by peer`, then step 20 onward
+`AttributeError ... 'execute'` until the 40-turn limit.
+> "One network blip while downloading a region's price file. The code recorded the region as loaded
+> before the download succeeded, so every later query hit a missing connection. The re-run even found
+> a second form: a failed second region closed the connection that was working."
+
+Side by side, the injected-fault demo (same case, same forced failure):
+```sh
+# v1 code                                   # fixed code
+runs/demo-before-fix/log.md                 runs/demo-after-fix/log.md
+```
+> "Before: stuck. After: the next query retries the download and the run finishes. The fix changes
+> state only after the connection exists; I rejected retries alone, because they leave the same
+> broken state once they run out."
+
+Show the regression test passing: `uv run pytest -q -k poison`.
+
+## 2:05–2:40 · The feature
+> "The most common data problem in the logs: 70 of 263 price queries returned nothing, because the
+> model guessed a value the column doesn't have, like volume_type 'gp2' when the table says 'General
+> Purpose'. Now an empty result names the filter that matched nothing and lists the real values."
+
+Show one v3 `query_prices` output with `empty_result`. Then the table from DESIGN.md §8:
+next query succeeds after an empty one 42% → 69%; longest streak of empty queries 17 → 6.
+
+## 2:40–3:00 · Honest scorecard
+> "Pass rate: 15 of 29 before and after. Two runs that differ only by a fix the model never sees
+> scored 15 and 12, so three cases is noise; I judge each change on the metric it targets. What's left
+> is reasoning, like treating VPC endpoints as free. That's the next thing I'd fix."

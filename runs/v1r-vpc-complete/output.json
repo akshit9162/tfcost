@@ -1,0 +1,28 @@
+{
+  "run_id": "v1r-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway One",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 35.04,
+  "usage_based": [
+    "module.vpc_endpoints.aws_vpc_endpoint.this",
+    "module.vpc_endpoints_existing_sg.aws_vpc_endpoint.this",
+    "module.vpc.aws_flow_log.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as defined in the configuration.",
+    "NAT Gateway runs continuously throughout the month (730 hours).",
+    "Data transfer, VPC endpoint data processed, and NAT gateway data processed are usage-based and excluded from fixed costs."
+  ]
+}

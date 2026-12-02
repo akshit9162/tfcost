@@ -1,0 +1,10 @@
+{"run_id": "v2-redis-replication", "step": 1, "kind": "input", "t": 0.0, "repo": "terraform-aws-modules/terraform-aws-elasticache", "ref": "b214db21d2d2c506327d4da3185a1cb4f1cf9976", "path": "examples/redis-replication-group", "model": "gemini-3.5-flash-lite"}
+{"run_id": "v2-redis-replication", "step": 2, "kind": "retrieval", "t": 0.001, "what": "repo snapshot", "repo": "terraform-aws-modules/terraform-aws-elasticache", "ref": "b214db21d2d2c506327d4da3185a1cb4f1cf9976", "downloaded": false, "ms": 0}
+{"run_id": "v2-redis-replication", "step": 3, "kind": "retry", "t": 0.971, "error": "ConnectError", "attempt": 1, "sleep_s": 5}
+{"run_id": "v2-redis-replication", "step": 4, "kind": "retry", "t": 6.162, "error": "ConnectError", "attempt": 2, "sleep_s": 10}
+{"run_id": "v2-redis-replication", "step": 5, "kind": "retry", "t": 16.365, "error": "ConnectError", "attempt": 3, "sleep_s": 20}
+{"run_id": "v2-redis-replication", "step": 6, "kind": "retry", "t": 36.429, "error": "ConnectError", "attempt": 4, "sleep_s": 40}
+{"run_id": "v2-redis-replication", "step": 7, "kind": "retry", "t": 76.557, "error": "ConnectError", "attempt": 5, "sleep_s": 60}
+{"run_id": "v2-redis-replication", "step": 8, "kind": "error", "t": 137.373, "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}
+{"run_id": "v2-redis-replication", "step": 9, "kind": "final", "t": 137.374, "output": {"run_id": "v2-redis-replication", "status": "error", "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}}
+{"run_id": "v2-redis-replication", "step": 10, "kind": "summary", "t": 137.374, "seconds": 137.4, "tokens": 0, "input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}

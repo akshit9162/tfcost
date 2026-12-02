@@ -1,0 +1,10 @@
+{"run_id": "v2-learn-asg", "step": 1, "kind": "input", "t": 0.0, "repo": "hashicorp-education/learn-terraform-aws-asg", "ref": "e619fbb42e6b2d1f5bbe4253d0e2d91190b9f764", "path": "", "model": "gemini-3.5-flash-lite"}
+{"run_id": "v2-learn-asg", "step": 2, "kind": "retrieval", "t": 0.0, "what": "repo snapshot", "repo": "hashicorp-education/learn-terraform-aws-asg", "ref": "e619fbb42e6b2d1f5bbe4253d0e2d91190b9f764", "downloaded": false, "ms": 0}
+{"run_id": "v2-learn-asg", "step": 3, "kind": "retry", "t": 0.986, "error": "ConnectError", "attempt": 1, "sleep_s": 5}
+{"run_id": "v2-learn-asg", "step": 4, "kind": "retry", "t": 6.137, "error": "ConnectError", "attempt": 2, "sleep_s": 10}
+{"run_id": "v2-learn-asg", "step": 5, "kind": "retry", "t": 16.189, "error": "ConnectError", "attempt": 3, "sleep_s": 20}
+{"run_id": "v2-learn-asg", "step": 6, "kind": "retry", "t": 36.27, "error": "ConnectError", "attempt": 4, "sleep_s": 40}
+{"run_id": "v2-learn-asg", "step": 7, "kind": "retry", "t": 76.508, "error": "ConnectError", "attempt": 5, "sleep_s": 60}
+{"run_id": "v2-learn-asg", "step": 8, "kind": "error", "t": 136.563, "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}
+{"run_id": "v2-learn-asg", "step": 9, "kind": "final", "t": 136.563, "output": {"run_id": "v2-learn-asg", "status": "error", "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}}
+{"run_id": "v2-learn-asg", "step": 10, "kind": "summary", "t": 136.563, "seconds": 136.6, "tokens": 0, "input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}

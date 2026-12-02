@@ -1,0 +1,71 @@
+{
+  "run_id": "v3-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "EKS cluster control plane",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"one\"]",
+      "description": "EKS managed node group one instance",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 30.368
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"two\"]",
+      "description": "EKS managed node group two instance",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"one\"]",
+      "description": "EBS root volume for EKS nodes",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 24.0,
+      "monthly_usd": 2.4
+    }
+  ],
+  "total_monthly_usd": 153.8,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processed)",
+    "EBS CSI driver dynamic volumes"
+  ],
+  "assumptions": [
+    "Region is us-east-2 as specified in variables.tf.",
+    "EKS Cluster runs continuously (730 hours/month).",
+    "EKS managed node group 'one' has desired_size = 2 instances of t3.small, running continuously (730 hours/month each).",
+    "EKS managed node group 'two' has desired_size = 1 instance of t3.small, running continuously (730 hours/month).",
+    "NAT Gateway runs continuously (730 hours/month).",
+    "NAT Gateway data processed is usage-based and excluded.",
+    "EBS volumes default to 8 GB gp2 per node instance (3 nodes total -> 24 GB gp2)."
+  ]
+}

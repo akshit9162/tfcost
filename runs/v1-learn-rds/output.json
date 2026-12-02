@@ -1,0 +1,35 @@
+{
+  "run_id": "v1-learn-rds",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_db_instance.education",
+      "description": "RDS db.t3.micro Single-AZ PostgreSQL instance hour",
+      "sku": "FGFQT92QQRRPUS26",
+      "unit": "Hrs",
+      "unit_price": 0.018,
+      "price_description": "USD 0.018 per db.t3.micro Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 13.14
+    },
+    {
+      "resource": "aws_db_instance.education",
+      "description": "RDS 5 GB gp2 storage running PostgreSQL",
+      "sku": "2KS92YCZ9CESPECM",
+      "unit": "GB-Mo",
+      "unit_price": 0.115,
+      "price_description": "$0.115 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 5.0,
+      "monthly_usd": 0.575
+    }
+  ],
+  "total_monthly_usd": 13.71,
+  "usage_based": [],
+  "assumptions": [
+    "Region is us-east-2 as specified by default in variables.tf.",
+    "RDS instance class db.t3.micro is Single-AZ PostgreSQL 18.3, running continuously (730 hours).",
+    "RDS allocated storage is 5 GB gp2 (default for RDS instance when storage_type is not explicitly specified is gp2).",
+    "VPC module resources (subnets, route tables, internet gateways) are free of hourly charges except NAT gateways (none created here)."
+  ]
+}

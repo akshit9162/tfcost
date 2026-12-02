@@ -1,0 +1,27 @@
+{
+  "run_id": "v1r-redis-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "ElastiCache replication group node (cache.t4g.small, Redis)",
+      "sku": "Q8MBFSX7FCA3HNJW",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Redis",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 24.82,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Replication group deploys 1 primary node (default num_cache_clusters = null, replicas_per_node_group = null, cluster_mode_enabled = false results in 1 cache cluster / node).",
+    "Node type is cache.t4g.small running Redis.",
+    "Free tier / usage-based components (NAT gateways, load balancers, CloudWatch logs storage/ingestion, etc.) are excluded per instructions."
+  ]
+}

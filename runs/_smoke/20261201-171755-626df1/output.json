@@ -1,0 +1,5 @@
+{
+  "run_id": "20261201-171755-626df1",
+  "status": "error",
+  "error": "RemoteProtocolError: Server disconnected without sending a response."
+}

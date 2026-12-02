@@ -1,0 +1,10 @@
+{"run_id": "v2-cloudposse-ec2", "step": 1, "kind": "input", "t": 0.0, "repo": "cloudposse/terraform-aws-ec2-instance", "ref": "02f06189090c2d464f27ee812856ae296f320d63", "path": "examples/complete", "model": "gemini-3.5-flash-lite"}
+{"run_id": "v2-cloudposse-ec2", "step": 2, "kind": "retrieval", "t": 0.0, "what": "repo snapshot", "repo": "cloudposse/terraform-aws-ec2-instance", "ref": "02f06189090c2d464f27ee812856ae296f320d63", "downloaded": false, "ms": 0}
+{"run_id": "v2-cloudposse-ec2", "step": 3, "kind": "retry", "t": 0.991, "error": "ConnectError", "attempt": 1, "sleep_s": 5}
+{"run_id": "v2-cloudposse-ec2", "step": 4, "kind": "retry", "t": 6.047, "error": "ConnectError", "attempt": 2, "sleep_s": 10}
+{"run_id": "v2-cloudposse-ec2", "step": 5, "kind": "retry", "t": 16.235, "error": "ConnectError", "attempt": 3, "sleep_s": 20}
+{"run_id": "v2-cloudposse-ec2", "step": 6, "kind": "retry", "t": 36.281, "error": "ConnectError", "attempt": 4, "sleep_s": 40}
+{"run_id": "v2-cloudposse-ec2", "step": 7, "kind": "retry", "t": 76.362, "error": "ConnectError", "attempt": 5, "sleep_s": 60}
+{"run_id": "v2-cloudposse-ec2", "step": 8, "kind": "error", "t": 136.425, "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}
+{"run_id": "v2-cloudposse-ec2", "step": 9, "kind": "final", "t": 136.425, "output": {"run_id": "v2-cloudposse-ec2", "status": "error", "error": "ConnectError: ('\u201cSophos SSL CA_C510288F8CBWY20\u201d certificate is not trusted',)"}}
+{"run_id": "v2-cloudposse-ec2", "step": 10, "kind": "summary", "t": 136.426, "seconds": 136.4, "tokens": 0, "input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}

@@ -1,0 +1,69 @@
+{
+  "run_id": "v2-aurora-mysql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora MySQL instance 1 (db.r8g.large)",
+      "sku": "UW72PAHEMNGXHGG8",
+      "unit": "Hrs",
+      "unit_price": 0.304,
+      "price_description": "USD 0.304 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running Aurora MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 221.92
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora MySQL instance 2 (db.r8g.2xlarge)",
+      "sku": "GMKJ56CVDQME5MRC",
+      "unit": "Hrs",
+      "unit_price": 1.216,
+      "price_description": "USD 1.216 per RDS db.r8g.2xlarge Single-AZ instance hour (or partial hour) running Aurora MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 887.68
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora MySQL instance 3 (db.r8g.xlarge)",
+      "sku": "PSASP7RVVX2ERVZK",
+      "unit": "Hrs",
+      "unit_price": 0.608,
+      "price_description": "USD 0.608 per RDS db.r8g.xlarge Single-AZ instance hour (or partial hour) running Aurora MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 443.84
+    }
+  ],
+  "total_monthly_usd": 1553.44,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[*]",
+    "module.vpc.aws_subnet.private[*]",
+    "module.vpc.aws_subnet.database[*]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public[*]",
+    "module.vpc.aws_route_table.private[*]",
+    "module.vpc.aws_route_table.database[*]",
+    "module.vpc.aws_route_table_association.public[*]",
+    "module.vpc.aws_route_table_association.private[*]",
+    "module.vpc.aws_route_table_association.database[*]",
+    "module.kms.aws_kms_key.this[0]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"kms\"]",
+    "module.vpc_endpoints.aws_security_group.this[0]",
+    "module.aurora.aws_security_group.this[0]",
+    "module.aurora.aws_vpc_security_group_ingress_rule.this[*]",
+    "module.aurora.aws_vpc_security_group_egress_rule.this[*]",
+    "module.aurora.aws_rds_cluster_parameter_group.this[0]",
+    "module.aurora.aws_db_parameter_group.this[0]",
+    "module.aurora.aws_db_subnet_group.this[0]",
+    "module.aurora.aws_cloudwatch_log_group.this[*]",
+    "module.aurora.aws_secretsmanager_secret_rotation.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 based on the local configuration in examples/mysql/main.tf.",
+    "Aurora MySQL instances run continuously (730 hours/month).",
+    "Standard Single-AZ instance hour SKUs are used for the instances.",
+    "Aurora storage and other auxiliary components like KMS, VPC endpoints, CloudWatch log groups, and networking are usage-based or free tier / covered under usage-based terms, so they are excluded from fixed monthly costs."
+  ]
+}

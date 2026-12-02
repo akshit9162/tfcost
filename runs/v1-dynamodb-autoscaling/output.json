@@ -1,0 +1,52 @@
+{
+  "run_id": "v1-dynamodb-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB table read capacity units (5 RCUs + 10 RCUs GSI = 15 RCUs, within 25 free tier)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 10950.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB table write capacity units (5 WCUs + 10 WCUs GSI = 15 WCUs, within 25 free tier)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 10950.0,
+      "monthly_usd": 0.0
+    }
+  ],
+  "total_monthly_usd": 0.0,
+  "usage_based": [
+    "module.dynamodb_table.aws_dynamodb_table.autoscaled[0] (storage, backups)",
+    "module.dynamodb_table.aws_appautoscaling_target.table_read",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_read_policy",
+    "module.dynamodb_table.aws_appautoscaling_target.table_write",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_write_policy",
+    "module.dynamodb_table.aws_appautoscaling_target.index_read",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_read_policy",
+    "module.dynamodb_table.aws_appautoscaling_target.index_write",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_write_policy"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Provisioned RCUs: base table (5) + GSI (10) = 15 RCUs (covered by 25 free tier RCUs, so 0 cost).",
+    "Provisioned WCUs: base table (5) + GSI (10) = 15 WCUs (covered by 25 free tier WCUs, so 0 cost).",
+    "DynamoDB storage and backup costs are usage-based and priced at $0.",
+    "Auto Scaling targets and policies have no fixed monthly cost."
+  ]
+}

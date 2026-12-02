@@ -1,0 +1,64 @@
+{
+  "run_id": "v2-rds-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ PostgreSQL instance hour (module.db)",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 1460.0,
+      "monthly_usd": 404.42
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for Multi-AZ PostgreSQL instance (module.db)",
+      "sku": "EZTPT5BFN5KAUPEW",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ PostgreSQL instance hour (module.db_default)",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for Single-AZ PostgreSQL instance (module.db_default)",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 512.76,
+  "usage_based": [
+    "module.kms.aws_kms_key.this[0]",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.database[0]",
+    "module.security_group.aws_security_group.this[0]"
+  ],
+  "assumptions": [
+    "Region eu-west-1 for module.db, module.db_default, module.vpc, module.security_group; region eu-central-1 for module.kms and module.db_automated_backups_replication.",
+    "Database instances use db.t4g.large instances running PostgreSQL with Multi-AZ for module.db (2 instances total for Multi-AZ) and Single-AZ for module.db_default (1 instance).",
+    "Allocated storage is 20 GB gp2 for each database instance.",
+    "AWS KMS key created by terraform-aws-modules/kms/aws in region2 is usage-based or fixed (standard KMS key is $1/month).",
+    "AWS Secrets Manager secret rotation / IAM roles / CloudWatch log groups / VPC / Security Groups have $0 fixed cost."
+  ]
+}

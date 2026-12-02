@@ -1,0 +1,56 @@
+{
+  "run_id": "v1-rds-mysql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour for module.db",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage Multi-AZ for module.db (20 GB)",
+      "sku": "9BUS74XYTW35ZE9Q",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running MySQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour for module.db_default",
+      "sku": "VPWMPTSW8P9N52MX",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage Single-AZ for module.db_default (200 GB)",
+      "sku": "VYTC4NSAASCDGC5K",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running MySQL",
+      "quantity": 200.0,
+      "monthly_usd": 25.4
+    }
+  ],
+  "total_monthly_usd": 333.41,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region in main.tf.",
+    "Module db (multi-az = true, instance_class = db.t4g.large, allocated_storage = 20) uses Multi-AZ MySQL db.t4g.large instance hours (730 hrs) and Multi-AZ gp2 storage (20 GB).",
+    "Module db_default (multi-az = false / default, instance_class = db.t4g.large, allocated_storage = 200) uses Single-AZ MySQL db.t4g.large instance hours (730 hrs) and Single-AZ gp2 storage (200 GB).",
+    "Module db_disabled has create_db_instance = false, so no resources are created for it.",
+    "VPC and Security Group modules do not incur direct hourly charges in this configuration (NAT gateways, load balancers, etc. are not created)."
+  ]
+}
