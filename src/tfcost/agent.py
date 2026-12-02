@@ -1,18 +1,17 @@
-"""The agent loop: Gemini plans, reads Terraform, looks up prices, and submits an estimate."""
+"""The agent loop: the model plans, reads Terraform, looks up prices, and submits an estimate."""
 
 import json
 import os
-import threading
 import time
 import uuid
 from pathlib import Path
 
-from google import genai
-from google.genai import errors, types
-
 from . import repo
+from .providers import RateLimiter, make_chat
 from .runlog import RunLog
 from .tools import DECLARATIONS, ToolError, Tools
+
+TOOL_NAMES = {d["name"] for d in DECLARATIONS}
 
 def _load_dotenv() -> None:
     """Read KEY=value lines from the project's .env into the environment, without overriding."""
@@ -25,8 +24,8 @@ def _load_dotenv() -> None:
 
 
 _load_dotenv()
+# "gemini-…" goes to the Gemini API, "google/gemini-…" (any id with a slash) to OpenRouter.
 MODEL = os.environ.get("TFCOST_MODEL", "gemini-3.5-flash-lite")
-CALL_TIMEOUT_MS = 90_000
 MAX_TURNS = 40
 RUNS = Path(os.environ.get("TFCOST_RUNS", Path(__file__).resolve().parents[2] / "runs"))
 
@@ -63,54 +62,14 @@ Use the Terraform resource address as the line's resource (e.g. module.vpc.aws_n
 State every assumption you make (unresolved variables, defaults you relied on) in assumptions."""
 
 
-class RateLimiter:
-    """Spaces model calls across threads to stay under the provider's requests-per-minute limit."""
-
-    def __init__(self, rpm: float):
-        self.interval = 60.0 / rpm
-        self.lock = threading.Lock()
-        self.next_at = 0.0
-
-    def wait(self) -> None:
-        with self.lock:
-            now = time.monotonic()
-            delay = max(0.0, self.next_at - now)
-            self.next_at = max(now, self.next_at) + self.interval
-        if delay:
-            time.sleep(delay)
-
-
 LIMITER = RateLimiter(float(os.environ.get("TFCOST_RPM", "10")))
-
-
-def _retryable(e: Exception) -> str | None:
-    """A short label if the error is worth retrying: rate limits, server errors, dropped connections."""
-    if isinstance(e, errors.APIError):
-        return str(e.code) if e.code in (429, 500, 503, 504) else None
-    names = {cls.__name__ for cls in type(e).__mro__}  # the SDK's HTTP library raises *TransportError
-    return type(e).__name__ if names & {"TransportError", "TimeoutException", "ConnectionError"} else None
-
-
-def _call_model(client, contents, config, log: RunLog) -> tuple[types.GenerateContentResponse, int]:
-    for attempt in range(6):
-        LIMITER.wait()
-        try:
-            return client.models.generate_content(model=MODEL, contents=contents, config=config), attempt
-        except Exception as e:
-            label = _retryable(e)
-            if label is None or attempt == 5:
-                raise
-            backoff = min(60, 5 * 2 ** attempt)
-            log.event("retry", error=label, attempt=attempt + 1, sleep_s=backoff)
-            time.sleep(backoff)
-    raise RuntimeError("unreachable")
 
 
 def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> dict:
     run_id = run_id or time.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:6]
     log = RunLog(RUNS, run_id)
     log.event("input", repo=repo_name, ref=ref, path=path, model=MODEL)
-    totals = {"input": 0, "output": 0, "thinking": 0, "model_calls": 0, "tool_calls": 0}
+    totals = {"input": 0, "output": 0, "thinking": 0, "usd": 0.0, "model_calls": 0, "tool_calls": 0}
     t0 = time.monotonic()
     result: dict = {"run_id": run_id, "status": "error"}
     try:
@@ -122,44 +81,29 @@ def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> 
         start = "repo/" + path.strip("/") if path else "repo"
         tools._resolve(start)
 
-        client = genai.Client()
-        config = types.GenerateContentConfig(
-            system_instruction=SYSTEM,
-            tools=[types.Tool(function_declarations=[
-                types.FunctionDeclaration(name=d["name"], description=d["description"],
-                                          parameters_json_schema=d["parameters"]) for d in DECLARATIONS])],
-            automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
-            http_options=types.HttpOptions(timeout=CALL_TIMEOUT_MS),
-        )
-        contents = [types.Content(role="user", parts=[types.Part.from_text(
-            text=f"Estimate the monthly cost of the Terraform configuration in {start}.")])]
+        chat = make_chat(MODEL, SYSTEM, DECLARATIONS,
+                         f"Estimate the monthly cost of the Terraform configuration in {start}.", LIMITER)
 
         for _turn in range(MAX_TURNS):
             t = time.monotonic()
-            resp, retries = _call_model(client, contents, config, log)
-            um = resp.usage_metadata
-            usage = {"input": um.prompt_token_count or 0, "output": um.candidates_token_count or 0,
-                     "thinking": um.thoughts_token_count or 0}
-            for k in usage:
-                totals[k] += usage[k]
+            step = chat.step(log)
+            for k in ("input", "output", "thinking"):
+                totals[k] += step.usage[k]
+            totals["usd"] += step.usage.get("usd") or 0.0
             totals["model_calls"] += 1
-            content = resp.candidates[0].content
-            text = "".join(p.text for p in (content.parts or []) if p.text and not p.thought)
-            calls = resp.function_calls or []
-            log.event("model_call", usage=usage, ms=int((time.monotonic() - t) * 1000), text=text,
-                      calls=[c.name for c in calls], retries=retries,
-                      finish_reason=str(resp.candidates[0].finish_reason))
-            contents.append(content)
-            if not calls:
-                contents.append(types.Content(role="user", parts=[types.Part.from_text(
-                    text="Continue with tool calls. Finish by calling submit_estimate.")]))
+            log.event("model_call", usage=step.usage, ms=int((time.monotonic() - t) * 1000), text=step.text,
+                      calls=[name for _id, name, _a in step.calls], retries=step.retries,
+                      finish_reason=step.finish_reason)
+            if not step.calls:
+                chat.nudge("Continue with tool calls. Finish by calling submit_estimate.")
                 continue
-            parts = []
-            for c in calls:
-                args = dict(c.args or {})
+            results = []
+            for call_id, name, args in step.calls:
                 t = time.monotonic()
                 try:
-                    out = getattr(tools, c.name)(**args)
+                    if name not in TOOL_NAMES:  # never dispatch to private methods like _resolve
+                        raise ToolError(f"unknown tool {name}")
+                    out = getattr(tools, name)(**args)
                 except ToolError as e:
                     out = {"error": str(e)}
                 except TypeError as e:
@@ -167,9 +111,9 @@ def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> 
                 except Exception as e:  # e.g. a network error while fetching a module
                     out = {"error": f"{type(e).__name__}: {e}"}
                 totals["tool_calls"] += 1
-                log.event("tool_call", name=c.name, args=args, output=out, ms=int((time.monotonic() - t) * 1000))
-                parts.append(types.Part.from_function_response(name=c.name, response={"result": out}))
-            contents.append(types.Content(role="user", parts=parts))
+                log.event("tool_call", name=name, args=args, output=out, ms=int((time.monotonic() - t) * 1000))
+                results.append((call_id, name, out))
+            chat.add_results(results)
             if tools.final:
                 break
 
@@ -182,6 +126,7 @@ def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> 
         log.event("error", error=result["error"])
     finally:
         log.event("final", output=result)
+        totals["usd"] = round(totals["usd"], 4)
         log.event("summary", seconds=round(time.monotonic() - t0, 1), tokens=totals["input"] + totals["output"]
                   + totals["thinking"], **totals)
         log.close()
