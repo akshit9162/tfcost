@@ -55,9 +55,14 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
   external access disabled and the configuration locked, so a query cannot read local files or reach
   the network (unit-tested with `read_csv('/etc/passwd')`).
 
+- **Rejected:** sending the whole repository up front (simpler prompt, but ships every file whether it
+  matters or not); masking resource names and amounts (the model needs them to price anything);
+  a local model (keeps everything on the machine, but a reviewer would need a GPU, and small local
+  models are unreliable at long tool-calling loops).
+
 ## 4. Concurrency
 
-- **Parallel:** evaluation runs cases on a thread pool (3 workers). Each run has its own DuckDB
+- **Parallel:** evaluation runs cases on a thread pool (3–4 workers); the three final rounds ran at the same time from separate git worktrees, each with its own price cache. Each run has its own DuckDB
   connection and its own log file, so runs share no mutable state.
 - **Must not run twice:** downloading a price file or a repo snapshot. Both use a file lock plus a
   "complete" marker checked again after acquiring the lock, so two runs that need the same region wait
@@ -66,6 +71,10 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
   default), because the free-tier limit is per key, not per run.
 - **Sequential within a run:** tool calls execute in the order the model asked for them; the model's
   next step depends on their results.
+
+- **Rejected:** parallel tool calls inside a run (the model's next step depends on each result, and
+  ordering bugs would hide in the logs); one DuckDB connection shared by all runs (sharing across
+  threads needs locking, and a per-run connection costs about a second).
 
 ## 5. Error handling
 
@@ -81,13 +90,18 @@ right answer: fetching, SQL execution, looking up the unit price, multiplying, s
   discarded (kept in `results/v2-network-failed.*`) and re-run on a clean network. Certificate checks
   stayed on: turning them off would have sent the API key through whatever was intercepting.
 
+- **Rejected:** ending the run on the first tool error (one bad path would waste every earlier step);
+  silently skipping resources whose price lookup fails (the total would look right and be wrong).
+
 ## 6. Tests
 
-- Unit tests (9): SQL guard (one SELECT only), external access off, region validation, path escape,
+- Unit tests (13): SQL guard (one SELECT only), external access off, region validation, path escape,
   pricing comes from the SKU not the model, unknown SKU rejected, tiered pricing, redaction, version
-  constraints.
+  constraints, the Phase 2 regression test, and three tests for the empty-result feature.
 - The evaluation set (29 public repos at pinned commits) is the integration test; `scripts/eval.py`
   grades every run against Infracost and writes a scorecard.
+- **Rejected:** mocking the model in tests (it would test my mock, not the agent); an LLM judge for
+  the outcome (Infracost is deterministic and independent; a judge is neither).
 
 ## 7. Phase 2: the bug the logs exposed
 
@@ -157,10 +171,14 @@ reading nested module addresses. Those are the next improvements.
 
 ## 9. Where a coding assistant was used, and what it got wrong
 
-Claude Code wrote most of the code from design decisions made in conversation. What it got wrong is
-in ASSISTANT_LOG.md; the main items:
-- Typed missing Parquet columns as `NULL`, which broke loading services together (caught by tests).
-- Ran Infracost inside the agent's snapshot directory, so the agent saw Infracost's module cache
-  (caught in the pre-freeze smoke run's file listing).
-- Retried only API errors, not dropped connections, and let a tool's network error crash the run
-  (caught in the pre-freeze smoke runs).
+Claude Code wrote most of the code from design decisions I made in conversation; I chose the agent,
+the yardstick, the cases, the bug to fix and the feature. Full list in `ASSISTANT_LOG.md`. What it got
+wrong:
+
+- **The Phase 2 bug itself.** It wrote `query_prices` to change state before the download succeeded.
+- **Model choice from memory.** It defaulted to Gemini 2.5 Flash, which rejected the tool schema (400).
+- **No quota check.** It started the first eval without checking the free tier's 500 requests/day.
+- **Infracost's cache in the agent's input.** It ran Infracost inside the snapshot the agent reads.
+- **Unsafe dispatch.** The loop would call any method name the model sent, including private ones.
+- **A made-up commit SHA** in the README example, built from the 12 characters it had seen.
+- **Parquet schema.** Missing columns typed as `NULL` broke loading services together (tests caught it).
