@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Video walkthrough: press Enter to advance. Lines in grey are what to say.
+# Video walkthrough: press Enter to advance (nothing is printed for it). Narration: docs/VIDEO_SCRIPT.md,
+# or DEMO_NOTES=1 to show it on screen while rehearsing.
 #   scripts/demo.sh            # live Phase 1 run (needs a model key in .env)
 #   DEMO_LIVE=0 scripts/demo.sh  # replay a recorded run instead
 set -uo pipefail
@@ -11,10 +12,11 @@ if [ -z "${TFCOST_MODEL:-}" ] && grep -q '^OPENROUTER_API_KEY=' .env 2>/dev/null
 fi
 CASE="terraform-aws-modules/terraform-aws-rds@175da043429cbbe41c512f976105719f6d0e538c:examples/complete-postgres"
 show() { uv run --quiet python scripts/showlog.py "$@"; }
-say() { printf '\n\033[2m  “%s”\033[0m\n' "$*"; }
+# Narration stays off screen for recording; DEMO_NOTES=1 shows it for a rehearsal.
+say() { [ "${DEMO_NOTES:-0}" = 1 ] && printf '\n\033[2m  “%s”\033[0m\n' "$*"; return 0; }
 title() { clear; printf '\033[1;36m%s\033[0m\n\n' "$*"; }
 run() { printf '\033[1;32m$ %s\033[0m\n' "$*"; eval "$@"; }
-next() { read -r -p $'\n\033[2m[enter]\033[0m ' _; }
+next() { read -r -s _; }
 
 # ---------------------------------------------------------------- 0:00 outcome
 title "tfcost · the outcome, stated before any code"

@@ -1,6 +1,6 @@
 # Video script (target 3:00; hard limit is under 4:00)
 
-Run it: `scripts/demo.sh` (Enter advances; grey lines are what to say). `DEMO_LIVE=0` replays a recorded run instead of a live one.
+Run it: `scripts/demo.sh` (Enter advances, nothing else shows on screen; read the lines below aloud, or rehearse with `DEMO_NOTES=1`). `DEMO_LIVE=0` replays a recorded run instead of a live one.
 
 Screen: terminal on the left, `log.md` open in an editor on the right. Font large. Pre-run
 everything below once so cached snapshots make the live parts fast; keep the recorded runs'
