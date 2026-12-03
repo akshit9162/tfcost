@@ -2,6 +2,9 @@
 
 An agent that prices the AWS infrastructure a Terraform repository deploys.
 
+**Video walkthrough (3 min):** https://www.loom.com/share/e3f1bb6fc66f4124b68ee5a83ea50448  
+**Design doc:** [docs/DESIGN.md](docs/DESIGN.md)
+
 ## Outcome
 
 Given a public GitHub repository (pinned to a commit) that contains Terraform, return the

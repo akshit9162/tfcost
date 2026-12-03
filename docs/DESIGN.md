@@ -1,5 +1,7 @@
 # tfcost: an agent that prices Terraform, improved from its own logs
 
+**Repository:** https://github.com/akshit9162/tfcost · **Video:** https://www.loom.com/share/e3f1bb6fc66f4124b68ee5a83ea50448
+
 **Outcome (stated before any code, commit a47aa8a).** Given a public GitHub repository pinned to a
 commit, return the monthly on-demand AWS cost of what its Terraform deploys, line by line with the
 price-list SKU and unit price and every assumption made, with a total within 5% of Infracost's
@@ -197,4 +199,6 @@ results, and decided which bug and feature to ship. Every mistake below is logge
 - **Infracost's cache in the agent's input.** It ran Infracost inside the snapshot the agent reads.
 - **Unsafe dispatch.** The loop would call any method name the model sent, including private ones.
 - **A made-up commit SHA** in the README example, built from the 12 characters it had seen.
+- **An incomplete rule (v4).** Its NAT-gateway rule left out `enable_nat_gateway`; the scorecard caught two
+  cases it broke.
 - **Parquet schema.** Missing columns typed as `NULL` broke loading services together (tests caught it).
