@@ -54,7 +54,14 @@ Pricing conventions (match Infracost's defaults):
   instances of the launch template's or node group's instance type.
 - RDS: instance hours for the engine and deployment option (Single-AZ or Multi-AZ), plus storage
   GB-months for the storage type (and provisioned IOPS if set).
+- RDS Extended Support: an engine major version past AWS standard support is billed extra per vCPU-hour
+  (quantity = the instance class's vCPUs x 730, not doubled for Multi-AZ). As of the price snapshot that
+  includes RDS MySQL 5.7 and 8.0 and RDS PostgreSQL 11, 12 and 13. Those SKUs have no product_family:
+  find them with price_description LIKE '%Extended Support for <engine> <major version> in Year 1%'.
 - Load balancers, NAT gateways, EKS clusters, ElastiCache nodes: their hourly charge.
+- Count what a module actually creates: evaluate the count or for_each expression in the module's code
+  with the inputs passed to it. For example the VPC module creates one NAT gateway per private subnet
+  (or per AZ with one_nat_gateway_per_az) unless single_nat_gateway = true.
 - Check every SKU you choose: the WHERE clause must narrow to exactly the right row. If a query returns
   several candidate rows, look at the columns that differ and decide which one applies.
 
