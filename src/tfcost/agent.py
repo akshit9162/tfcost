@@ -69,7 +69,7 @@ def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> 
     run_id = run_id or time.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:6]
     log = RunLog(RUNS, run_id)
     log.event("input", repo=repo_name, ref=ref, path=path, model=MODEL)
-    totals = {"input": 0, "output": 0, "thinking": 0, "usd": 0.0, "model_calls": 0, "tool_calls": 0}
+    totals = {"input": 0, "output": 0, "thinking": 0, "usd": None, "model_calls": 0, "tool_calls": 0}
     t0 = time.monotonic()
     result: dict = {"run_id": run_id, "status": "error"}
     try:
@@ -89,7 +89,8 @@ def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> 
             step = chat.step(log)
             for k in ("input", "output", "thinking"):
                 totals[k] += step.usage[k]
-            totals["usd"] += step.usage.get("usd") or 0.0
+            if step.usage.get("usd") is not None:  # the Gemini API reports no price; keep that as null, not $0
+                totals["usd"] = (totals["usd"] or 0.0) + step.usage["usd"]
             totals["model_calls"] += 1
             log.event("model_call", usage=step.usage, ms=int((time.monotonic() - t) * 1000), text=step.text,
                       calls=[name for _id, name, _a in step.calls], retries=step.retries,
@@ -126,7 +127,7 @@ def run(repo_name: str, ref: str, path: str = "", run_id: str | None = None) -> 
         log.event("error", error=result["error"])
     finally:
         log.event("final", output=result)
-        totals["usd"] = round(totals["usd"], 4)
+        totals["usd"] = None if totals["usd"] is None else round(totals["usd"], 4)
         log.event("summary", seconds=round(time.monotonic() - t0, 1), tokens=totals["input"] + totals["output"]
                   + totals["thinking"], **totals)
         log.close()
