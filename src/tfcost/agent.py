@@ -55,10 +55,6 @@ Pricing conventions (match Infracost's defaults):
 - RDS: instance hours for the engine and deployment option (Single-AZ or Multi-AZ), plus storage
   GB-months for the storage type (and provisioned IOPS if set).
 - Load balancers, NAT gateways, EKS clusters, ElastiCache nodes: their hourly charge.
-- Count what a module actually creates: evaluate the count or for_each expression in the module's code
-  with the inputs passed to it. For example the VPC module creates NAT gateways only if
-  enable_nat_gateway = true (its default is false); then one if single_nat_gateway = true, one per AZ
-  if one_nat_gateway_per_az = true, otherwise one per subnet in its largest subnet list.
 - Check every SKU you choose: the WHERE clause must narrow to exactly the right row. If a query returns
   several candidate rows, look at the columns that differ and decide which one applies.
 
