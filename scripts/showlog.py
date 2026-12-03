@@ -4,6 +4,7 @@
     uv run python scripts/showlog.py calls   <run id> [tool name] [max lines]
     uv run python scripts/showlog.py empty   <run id>     # first empty price query and its hint
     uv run python scripts/showlog.py summary <run id>
+    uv run python scripts/showlog.py estimate <run id>    # the table `tfcost` prints
 """
 
 import json
@@ -68,6 +69,14 @@ def empty(ev):
         print("→", result(nxt["output"]))
 
 
+def estimate(ev):
+    out = next(e["output"] for e in ev if e["kind"] == "final")
+    print(f"{'resource':58} {'quantity':>10} {'unit':>8} {'monthly USD':>12}")
+    for line in out["lines"]:
+        print(f"{line['resource'][:58]:58} {line['quantity']:>10g} {line['unit'][:8]:>8} {line['monthly_usd']:>12.2f}")
+    print(f"{'TOTAL (' + out['region'] + ')':58} {'':>10} {'':>8} {out['total_monthly_usd']:>12.2f}")
+
+
 def summary(ev):
     f = next((e["output"] for e in ev if e["kind"] == "final"), {})
     s = next((e for e in ev if e["kind"] == "summary"), {})
@@ -83,4 +92,4 @@ if __name__ == "__main__":
     if view == "calls":
         calls(ev, (rest[0] or None) if rest else None, int(rest[1]) if len(rest) > 1 else 40)
     else:
-        {"plan": plan, "empty": empty, "summary": summary}[view](ev)
+        {"plan": plan, "empty": empty, "summary": summary, "estimate": estimate}[view](ev)

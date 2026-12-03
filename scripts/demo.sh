@@ -28,10 +28,15 @@ next
 
 # ---------------------------------------------------------------- 0:20 phase 1
 title "Phase 1 · the agent reaching its outcome"
+REPO=${CASE%%@*}; REST=${CASE#*@}; SHA=${REST%%:*}; DIR=${REST#*:}
+printf 'repo     %s\ncommit   %s   (the exact version priced)\nfolder   %s\n\n' "$REPO" "${SHA:0:12}" "$DIR"
 say "It downloads the repo at that commit, reads the Terraform, fetches the registry modules it calls, and writes SQL against a local DuckDB table of AWS prices. Code, not the model, multiplies price by quantity."
 if [ "${DEMO_LIVE:-1}" = 1 ]; then
-  run "uv run tfcost $CASE 2> >(tee /tmp/tfcost-demo.err >&2)"
+  uv run tfcost "$CASE" 2> /tmp/tfcost-demo.err
   RUN=$(sed -n 's|^log: runs/\(.*\)/log.md$|\1|p' /tmp/tfcost-demo.err | tail -1)
+else
+  RUN=v3-rds-postgres
+  show estimate "$RUN"
 fi
 RUN=${RUN:-v3-rds-postgres}
 echo; echo "Infracost, same commit: \$311.55"
