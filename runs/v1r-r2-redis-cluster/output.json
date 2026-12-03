@@ -1,0 +1,45 @@
+{
+  "run_id": "v1r-r2-redis-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache node (cache.t4g.small) running Redis",
+      "sku": "Q8MBFSX7FCA3HNJW",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Redis",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 24.82,
+  "usage_based": [
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public[0]",
+    "module.vpc.aws_route.public_internet_gateway[0]",
+    "module.vpc.aws_route_table_association.public[0]",
+    "module.vpc.aws_route_table_association.public[1]",
+    "module.vpc.aws_route_table_association.public[2]",
+    "module.vpc.aws_route_table.private[0]",
+    "module.vpc.aws_route_table_association.private[0]",
+    "module.vpc.aws_route_table_association.private[1]",
+    "module.vpc.aws_route_table_association.private[2]",
+    "module.elasticache.aws_security_group.this[0]",
+    "module.elasticache.aws_vpc_security_group_ingress_rule.this[\"ingress-self-redis\"]",
+    "module.elasticache.aws_elasticache_subnet_group.this[0]",
+    "module.elasticache.aws_elasticache_parameter_group.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "ElastiCache cluster uses 1 cache node of type cache.t4g.small running Redis."
+  ]
+}

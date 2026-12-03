@@ -1,0 +1,200 @@
+{
+  "run_id": "v1r-r3-asg-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.complete.aws_autoscaling_group.idc[0]",
+      "description": "t3.micro instance for complete ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.complete.aws_launch_template.this[0]",
+      "description": "EBS root volume (20 GB gp2) for complete ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 20.0,
+      "monthly_usd": 2.2
+    },
+    {
+      "resource": "module.complete.aws_launch_template.this[0]",
+      "description": "EBS extra volume (30 GB gp2) for complete ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 30.0,
+      "monthly_usd": 3.3
+    },
+    {
+      "resource": "module.mixed_instance.aws_autoscaling_group.this[0]",
+      "description": "t3.micro instances (4 desired capacity) for mixed_instance ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 2920.0,
+      "monthly_usd": 33.288
+    },
+    {
+      "resource": "module.mixed_instance.aws_launch_template.this[0]",
+      "description": "EBS root volume (8 GB gp2) for mixed_instance ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.warm_pool.aws_autoscaling_group.this[0]",
+      "description": "t3.micro instance for warm_pool ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.warm_pool.aws_launch_template.this[0]",
+      "description": "EBS root volume (8 GB gp2) for warm_pool ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.efa.aws_autoscaling_group.this[0]",
+      "description": "c5n.9xlarge instance for efa ASG",
+      "sku": "B5YN5C6UFVHWGRD4",
+      "unit": "Hrs",
+      "unit_price": 2.196,
+      "price_description": "$2.196 per On Demand Linux c5n.9xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 1603.08
+    },
+    {
+      "resource": "module.efa.aws_launch_template.this[0]",
+      "description": "EBS root volume (8 GB gp2) for efa ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.instance_requirements.aws_autoscaling_group.this[0]",
+      "description": "t3.micro instance for instance_requirements ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.instance_requirements.aws_launch_template.this[0]",
+      "description": "EBS root volume (8 GB gp2) for instance_requirements ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.target_tracking_customized_metrics.aws_autoscaling_group.this[0]",
+      "description": "t3.micro instance for target_tracking_customized_metrics ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.target_tracking_customized_metrics.aws_launch_template.this[0]",
+      "description": "EBS root volume (8 GB gp2) for target_tracking_customized_metrics ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.external.aws_autoscaling_group.this[0]",
+      "description": "t3.micro instance for external ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.default.aws_autoscaling_group.this[0]",
+      "description": "t3.micro instance for default ASG",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.default.aws_launch_template.this[0]",
+      "description": "EBS root volume (8 GB gp2) for default ASG",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.alb.aws_lb.this[0]",
+      "description": "Application Load Balancer",
+      "sku": "82M2EADKC2JW45JZ",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "aws_ec2_capacity_reservation.targeted",
+      "description": "Targeted EC2 Capacity Reservation for t3.micro",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    }
+  ],
+  "total_monthly_usd": 1723.8,
+  "usage_based": [
+    "module.alb (data processing)",
+    "module.vpc (NAT gateways data processing)",
+    "aws_sqs_queue.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Root and extra EBS volumes default to gp2 storage ($0.11 per GB-month).",
+    "ASG desired capacities determine the active instances: module.complete has desired_capacity = 1 (t3.micro), module.mixed_instance has desired_capacity = 4 (t3.micro / mixed instances policy), module.warm_pool has desired_capacity = 1 (t3.micro), module.efa has desired_capacity = 1 (c5n.9xlarge), module.instance_requirements has desired_capacity = 1 (t3.micro via fallback/override or default), module.target_tracking_customized_metrics has desired_capacity = 1 (t3.micro), module.external has desired_capacity = 1 (t3.micro), module.launch_template_only and module.disabled have create = false so no active instances.",
+    "ALB is priced at 1 Application LoadBalancer-hour ($0.0252 per hour).",
+    "Capacity reservation aws_ec2_capacity_reservation.targeted is priced for 1 t3.micro instance ($0.0114 per hour)."
+  ]
+}

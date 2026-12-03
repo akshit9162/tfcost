@@ -1,0 +1,27 @@
+{
+  "run_id": "v2-r2-valkey-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "ElastiCache replication group cache node (cache.t4g.small, Valkey)",
+      "sku": "XH66JG3FWE9KJJZP",
+      "unit": "Hrs",
+      "unit_price": 0.0272,
+      "price_description": "$0.0272 per T4G Small Cache node-hour (or partial hour) running Valkey",
+      "quantity": 730.0,
+      "monthly_usd": 19.856
+    }
+  ],
+  "total_monthly_usd": 19.86,
+  "usage_based": [
+    "module.vpc"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (from locals in main.tf).",
+    "Valkey replication group runs 1 primary node (num_cache_clusters defaults to 1 when unspecified in replication group without cluster mode).",
+    "ElastiCache node type is cache.t4g.small running Valkey engine, priced at $0.0272/hr (SKU XH66JG3FWE9KJJZP).",
+    "VPC and associated resources (NAT gateways, internet gateways) are free/usage-based or not explicitly provisioned as billable fixed-cost resources in this example."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "v2-r3-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "db.t3.large Single-AZ instance hour running SQL Server Exp (LI)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "Provisioned storage (gp2) running SQL Server",
+      "sku": "35AV4MDBAEHEH2Y4",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-Month of provisioned Single-AZ GP2 storage",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "module.db_automated_backups_replication",
+    "aws_directory_service_directory.demo"
+  ],
+  "assumptions": [
+    "Module db creates an RDS instance db.t3.large running sqlserver-ex single-az with 20 GB gp2/gp3 storage (default storage type gp2).",
+    "Module db_disabled creates no resources (create_db_instance = false).",
+    "Module db_automated_backups_replication is created in eu-central-1, but automated backups replication storage depends on usage and backup data volume so it is usage-based ($0).",
+    "AWS Directory Service (aws_directory_service_directory.demo) has no fixed hourly/monthly cost in pricing API or is usage-based/not billed as a standard fixed infrastructure resource in this context.",
+    "VPC and Security groups have no fixed hourly charges."
+  ]
+}

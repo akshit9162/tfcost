@@ -1,0 +1,26 @@
+{
+  "run_id": "v1r-r3-redis-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache node (cache.t4g.small) running Redis",
+      "sku": "Q8MBFSX7FCA3HNJW",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Redis",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 24.82,
+  "usage_based": [
+    "module.elasticache.aws_cloudwatch_log_group.this",
+    "module.vpc.*"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (from local.region in examples/redis-cluster/main.tf).",
+    "ElastiCache cluster creates 1 cache node (cache.t4g.small) running Redis continuously for 730 hours."
+  ]
+}

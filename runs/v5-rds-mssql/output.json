@@ -1,0 +1,60 @@
+{
+  "run_id": "v5-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "db.t3.large Single-AZ instance hour running SQL Server Exp (LI)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "Provisioned gp2 storage running SQL Server (20 GB)",
+      "sku": "RUPJYUAAY6PAWAR9",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "aws_iam_role.rds_ad_auth",
+    "aws_iam_role_policy_attachment.rds_directory_services",
+    "aws_secretsmanager_secret_rotation.this",
+    "module.db.aws_cloudwatch_log_group.this",
+    "module.db.module.db_instance.aws_secretsmanager_secret_rotation.this",
+    "module.db.module.db_instance.terraform_data.master_user_password_wo",
+    "module.db.module.db_instance_role_association.this",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]",
+    "module.db_disabled.module.db_instance.aws_db_instance.this[0]",
+    "module.security_group.aws_security_group.this[0]",
+    "module.security_group.aws_security_group_rule.this",
+    "module.vpc.aws_subnet.database[0]",
+    "module.vpc.aws_subnet.database[1]",
+    "module.vpc.aws_subnet.database[2]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]",
+    "module.vpc.aws_vpc.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 for primary resources and eu-central-1 for automated backups replication module as configured.",
+    "RDS instance db.t3.large SQL Server Express Edition (license-included) in eu-west-1 costs $0.173 per hour.",
+    "RDS storage gp2 for SQL Server in eu-west-1 costs $0.127 per GB-month (allocated storage: 20 GB).",
+    "AWS Directory Service Microsoft AD Standard Edition runs usage-based pricing or is not a fixed hourly infrastructure resource priced here.",
+    "VPC, security group, IAM roles/policies, and CloudWatch log groups have $0 fixed infrastructure costs.",
+    "DB instance disabled and cross-region automated backup replication module have 0 quantity or usage-based costs."
+  ]
+}

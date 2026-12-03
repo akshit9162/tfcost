@@ -1,0 +1,54 @@
+{
+  "run_id": "v1r-r2-rds-replica-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.master.aws_db_instance.this[0]",
+      "description": "Master RDS instance (db.t4g.large Multi-AZ PostgreSQL)",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.master.aws_db_instance.this[0]",
+      "description": "Master RDS storage (20 GB gp2 Multi-AZ PostgreSQL)",
+      "sku": "EZTPT5BFN5KAUPEW",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.replica.aws_db_instance.this[0]",
+      "description": "Replica RDS instance (db.t4g.large Single-AZ PostgreSQL)",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.replica.aws_db_instance.this[0]",
+      "description": "Replica RDS storage (20 GB gp2 Single-AZ PostgreSQL)",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 310.55,
+  "usage_based": [],
+  "assumptions": [
+    "Master RDS instance is db.t4g.large Multi-AZ running PostgreSQL in eu-west-1 (730 hours).",
+    "Replica RDS instance is db.t4g.large Single-AZ running PostgreSQL in eu-west-1 (730 hours).",
+    "Master and Replica each allocate 20 GB of gp2 storage."
+  ]
+}

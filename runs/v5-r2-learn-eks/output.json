@@ -1,0 +1,81 @@
+{
+  "run_id": "v5-r2-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway hourly charge",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "EKS cluster hourly charge",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"one\"].aws_eks_node_group.this[0]",
+      "description": "EKS node group 'one' instances (desired_size = 2)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 30.368
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"one\"].aws_eks_node_group.this[0]",
+      "description": "EKS node group 'one' root storage (2 instances * 20 GB gp3)",
+      "sku": "M6UGCCQ3CDJQAA37",
+      "unit": "GB-Mo",
+      "unit_price": 0.08,
+      "price_description": "$0.08 per GB-month of General Purpose (gp3) provisioned storage - US East (Ohio)",
+      "quantity": 40.0,
+      "monthly_usd": 3.2
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"two\"].aws_eks_node_group.this[0]",
+      "description": "EKS node group 'two' instances (desired_size = 1)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"two\"].aws_eks_node_group.this[0]",
+      "description": "EKS node group 'two' root storage (1 instance * 20 GB gp3)",
+      "sku": "M6UGCCQ3CDJQAA37",
+      "unit": "GB-Mo",
+      "unit_price": 0.08,
+      "price_description": "$0.08 per GB-month of General Purpose (gp3) provisioned storage - US East (Ohio)",
+      "quantity": 20.0,
+      "monthly_usd": 1.6
+    }
+  ],
+  "total_monthly_usd": 156.2,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processing)",
+    "EKS data transfer and cluster usage-based features"
+  ],
+  "assumptions": [
+    "Region is us-east-2 as specified in default variable.",
+    "NAT gateway hourly charge is $0.045/hr (SRB9S9CM9RDPW97X).",
+    "EKS cluster hourly charge is $0.10/hr (SQ9N99HNC768KCKN).",
+    "Node group 'one' has desired_size = 2 t3.small instances ($0.0208/hr each, BQPEB7HYTVEZPKJW).",
+    "Node group 'two' has desired_size = 1 t3.small instance ($0.0208/hr, BQPEB7HYTVEZPKJW).",
+    "EKS managed node groups create default root EBS volumes (assumed 20GB gp3 per instance, M6UGCCQ3CDJQAA37 at $0.08/GB-month).",
+    "NAT gateway data processing and EKS data transfer/usage-based components are treated as usage-based ($0)."
+  ]
+}

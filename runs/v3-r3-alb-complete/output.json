@@ -1,0 +1,82 @@
+{
+  "run_id": "v3-r3-alb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.alb.aws_lb.this[0]",
+      "description": "Application Load Balancer",
+      "sku": "82M2EADKC2JW45JZ",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "EC2 Instance (aws_instance.this)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "EC2 Instance (aws_instance.other)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "Root EBS Volume (aws_instance.this)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "Root EBS Volume (aws_instance.other)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 28.48,
+  "usage_based": [
+    "module.alb.aws_lb_listener.this",
+    "module.alb.aws_lb_listener_rule.this",
+    "module.alb.aws_lb_target_group.this",
+    "module.alb.aws_security_group.this[0]",
+    "module.alb.aws_route53_record.this",
+    "aws_cognito_user_pool.this",
+    "aws_cognito_user_pool_client.this",
+    "aws_cognito_user_pool_domain.this",
+    "module.log_bucket.aws_s3_bucket.this[0]",
+    "module.lambda_with_allowed_triggers",
+    "module.lambda_without_allowed_triggers",
+    "module.vpc",
+    "module.acm",
+    "module.wildcard_cert"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (from locals in main.tf).",
+    "Application Load Balancer runs continuously (730 hours).",
+    "EC2 instances aws_instance.this and aws_instance.other are t3.nano and run continuously (730 hours).",
+    "Root EBS volumes for EC2 instances default to 8 GB gp2 each.",
+    "Cognito User Pool, Lambda functions, and S3 storage are usage-based or have no fixed hourly/monthly cost component.",
+    "Route53 records and ACM certificates have no fixed monthly infrastructure cost."
+  ]
+}

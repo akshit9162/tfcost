@@ -1,0 +1,72 @@
+{
+  "run_id": "v3-r2-alb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "aws_instance.this",
+      "description": "aws_instance.this (t3.nano)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "aws_instance.this root EBS volume (8 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 16.0,
+      "monthly_usd": 1.76
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "aws_instance.other (t3.nano)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "aws_instance.other root EBS volume (8 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 16.0,
+      "monthly_usd": 1.76
+    },
+    {
+      "resource": "module.alb.aws_lb.this[0]",
+      "description": "module.alb.aws_lb.this[0] (Application Load Balancer)",
+      "sku": "82M2EADKC2JW45JZ",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    }
+  ],
+  "total_monthly_usd": 30.24,
+  "usage_based": [
+    "module.alb (data processed, LCU usage)",
+    "module.log_bucket (S3 storage and requests)",
+    "module.lambda_with_allowed_triggers (Lambda invocations)",
+    "module.lambda_without_allowed_triggers (Lambda invocations)",
+    "aws_cognito_user_pool.this (Active user sign-ins / MAU)"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (set in local.region).",
+    "Two aws_instance (t3.nano) instances run continuously (730 hours each), with default 8 GB gp2 root volumes each.",
+    "Application Load Balancer runs continuously (730 hours).",
+    "S3 bucket (log_bucket), ACM certificates, Route53 records, Cognito user pool, IAM/Lambda permissions, and WAF associations have no fixed hourly/monthly base cost.",
+    "NAT Gateways are not deployed in this VPC example (only public and private subnets without NAT gateways in the standard terraform-aws-modules/vpc module default)."
+  ]
+}

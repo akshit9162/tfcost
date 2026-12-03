@@ -1,0 +1,56 @@
+{
+  "run_id": "v3-r2-rds-mysql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running MySQL",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS Multi-AZ gp2 storage GB-month",
+      "sku": "KJCX2AMY38ZXZ4GJ",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "USD 0.253 per GB-Month of provisioned Multi-AZ GP2 storage",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour running MySQL",
+      "sku": "VPWMPTSW8P9N52MX",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS Single-AZ gp2 storage GB-month",
+      "sku": "35AV4MDBAEHEH2Y4",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-Month of provisioned Single-AZ GP2 storage",
+      "quantity": 200.0,
+      "monthly_usd": 25.4
+    }
+  ],
+  "total_monthly_usd": 333.41,
+  "usage_based": [],
+  "assumptions": [
+    "Region: eu-west-1",
+    "Module db: db.t4g.large Multi-AZ instance (730 hours), 20 GB gp2 storage.",
+    "Module db_default: db.t4g.large Single-AZ instance (730 hours), 200 GB gp2 storage.",
+    "Module db_disabled: create_db_instance is false, so no resources are created.",
+    "VPC and Security Group modules do not incur direct hourly costs (NAT gateways and load balancers are not created in this example)."
+  ]
+}

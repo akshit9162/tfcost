@@ -1,0 +1,37 @@
+{
+  "run_id": "v4-infracost-example",
+  "status": "ok",
+  "region": "us-east-1",
+  "lines": [
+    {
+      "resource": "aws_instance.my_web_app",
+      "description": "m3.xlarge instance hour (Linux/UNIX, Shared)",
+      "sku": "A83EBS2T67UP72G2",
+      "unit": "Hrs",
+      "unit_price": 0.266,
+      "price_description": "$0.266 per On Demand Linux m3.xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 194.18
+    },
+    {
+      "resource": "aws_instance.my_web_app",
+      "description": "1000 GB gp2 provisioned storage",
+      "sku": "HY3BZPP2B6K8MSJF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Northern Virginia)",
+      "quantity": 1000.0,
+      "monthly_usd": 100.0
+    }
+  ],
+  "total_monthly_usd": 294.18,
+  "usage_based": [
+    "aws_lambda_function.my_hello_world"
+  ],
+  "assumptions": [
+    "Region is us-east-1 as specified in provider configuration.",
+    "aws_instance.my_web_app is an m3.xlarge Linux instance running continuously (730 hours) with Shared tenancy.",
+    "Root block device volume_size is 1000 GB, defaulting to gp2 storage since volume_type is not specified.",
+    "aws_lambda_function.my_hello_world is usage-based (invocations and execution duration), so its fixed cost is $0."
+  ]
+}

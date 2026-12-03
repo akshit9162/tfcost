@@ -1,0 +1,59 @@
+{
+  "run_id": "v1r-r3-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "EKS cluster usage",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway hourly charge",
+      "sku": "KPH3PGCFH22YZ8QT",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"one\"].aws_eks_node_group.this[0]",
+      "description": "EKS managed node group instance (t3.small)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 2190.0,
+      "monthly_usd": 45.552
+    },
+    {
+      "resource": "module.eks.module.eks_managed_node_group[\"one\"].aws_eks_node_group.this[0]",
+      "description": "EKS managed node group instance root volume (gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 24.0,
+      "monthly_usd": 2.4
+    }
+  ],
+  "total_monthly_usd": 153.8,
+  "usage_based": [
+    "NAT Gateway data processed",
+    "Internet Gateway data transfer"
+  ],
+  "assumptions": [
+    "Region is us-east-2 as specified in variables.tf",
+    "EKS node groups one (desired_size = 2) and two (desired_size = 1) run 3 t3.small instances total (730 hours each)",
+    "Each node instance has a default 8 GB gp2 root volume (730 GB-months each)",
+    "EKS cluster runs continuously (730 hours)",
+    "Single NAT Gateway runs continuously (730 hours)"
+  ]
+}

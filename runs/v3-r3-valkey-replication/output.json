@@ -1,0 +1,24 @@
+{
+  "run_id": "v3-r3-valkey-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "Valkey cache node (cache.t4g.small)",
+      "sku": "XH66JG3FWE9KJJZP",
+      "unit": "Hrs",
+      "unit_price": 0.0272,
+      "price_description": "$0.0272 per T4G Small Cache node-hour (or partial hour) running Valkey",
+      "quantity": 730.0,
+      "monthly_usd": 19.856
+    }
+  ],
+  "total_monthly_usd": 19.86,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "ElastiCache replication group creates a single cache node since num_cache_clusters and cluster_mode_enabled / replicas_per_node_group are at their defaults.",
+    "VPC module creates a VPC, internet gateway, route tables, and subnets, but no fixed-cost resources (NAT Gateways, VPN gateways, VPC flow logs are not enabled by default in terraform-aws-modules/vpc/aws)."
+  ]
+}

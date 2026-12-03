@@ -1,0 +1,28 @@
+{
+  "run_id": "v3-r3-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[1]",
+      "description": "Aurora PostgreSQL db.r8g.large instance",
+      "sku": "W4RUJ4R2E5A3JEKT",
+      "unit": "Hrs",
+      "unit_price": 0.304,
+      "price_description": "USD 0.304 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 221.92
+    }
+  ],
+  "total_monthly_usd": 221.92,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0] (storage, backup storage, I/O)",
+    "module.vpc.aws_nat_gateway.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as defined in the local configuration.",
+    "Aurora cluster deploys 1 instance (db.r8g.large) as defined in instances = { 1 = {} }.",
+    "Aurora cluster uses General Purpose storage by default (storage_type is not explicitly specified, defaults to standard Aurora storage priced per GB-month).",
+    "Backup storage and I/O are usage-based and excluded from fixed cost estimation."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "v4-memcached-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache cache node (cache.t4g.small) running Memcached",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 1460.0,
+      "monthly_usd": 49.64
+    }
+  ],
+  "total_monthly_usd": 49.64,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this",
+    "module.vpc.aws_internet_gateway.this"
+  ],
+  "assumptions": [
+    "Region: eu-west-1",
+    "ElastiCache Memcached cluster has 2 cache nodes of type cache.t4g.small running continuously (730 hours each)."
+  ]
+}

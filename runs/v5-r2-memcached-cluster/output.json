@@ -1,0 +1,48 @@
+{
+  "run_id": "v5-r2-memcached-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache cache node cache.t4g.small running Memcached (Node 1)",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    },
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache cache node cache.t4g.small running Memcached (Node 2)",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 49.64,
+  "usage_based": [
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[*]",
+    "module.vpc.aws_subnet.private[*]",
+    "module.vpc.aws_subnet.elasticache[*]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public[*]",
+    "module.vpc.aws_route_table.private[*]",
+    "module.vpc.aws_route_table.elasticache[*]",
+    "module.elasticache.aws_security_group.this[0]",
+    "module.elasticache.aws_vpc_security_group_ingress_rule.this[*]",
+    "module.elasticache.aws_elasticache_subnet_group.this[0]",
+    "module.elasticache.aws_elasticache_parameter_group.this[0]",
+    "module.elasticache.aws_accessibility_zone"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "ElastiCache cluster uses 2 cache nodes of type cache.t4g.small running Memcached (num_cache_nodes = 2).",
+    "NAT Gateways, VPC, Security Groups, Subnets, and Parameter Groups have $0 fixed cost or are usage-based."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "run_id": "v4-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway",
+      "sku": "KPH3PGCFH22YZ8QT",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"one\"]",
+      "description": "EKS Managed Node Group 'one' instances (t3.small)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 30.368
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"one\"]",
+      "description": "EKS Managed Node Group 'one' root volumes (gp2 8GB)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"two\"]",
+      "description": "EKS Managed Node Group 'two' instances (t3.small)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"two\"]",
+      "description": "EKS Managed Node Group 'two' root volume (gp2 8GB)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    }
+  ],
+  "total_monthly_usd": 153.8,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processed)"
+  ],
+  "assumptions": [
+    "Region is us-east-2 (Ohio), as specified by variable region default.",
+    "NAT gateway count is 1 because single_nat_gateway = true in the VPC module.",
+    "EKS managed node group 'one' has desired_size = 2 instances of type t3.small.",
+    "EKS managed node group 'two' has desired_size = 1 instance of type t3.small.",
+    "EKS managed node group instances use default root storage of 8 GB gp2 per instance.",
+    "EKS cluster control plane incurs $0.10/hr.",
+    "NAT gateway hourly charge is $0.045/hr.",
+    "Data transfer, NAT gateway data processed, S3 storage, and other usage-based metrics are excluded as per rules."
+  ]
+}

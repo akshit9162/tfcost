@@ -1,0 +1,68 @@
+{
+  "run_id": "v4-rds-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running PostgreSQL (module.db.aws_db_instance.this[0])",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for PostgreSQL (module.db.aws_db_instance.this[0])",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour running PostgreSQL (module.db_default.aws_db_instance.this[0])",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for PostgreSQL (module.db_default.aws_db_instance.this[0])",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 308.03,
+  "usage_based": [
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[*]",
+    "module.vpc.aws_subnet.private[*]",
+    "module.vpc.aws_subnet.database[*]",
+    "module.vpc.aws_db_subnet_group.this[0]",
+    "module.security_group.aws_security_group.this[0]",
+    "module.kms.aws_kms_key.this[0]",
+    "module.kms.aws_kms_alias.this[0]",
+    "module.db_automated_backups_replication.aws_rds_cluster_instance_automated_backups_replication.this[0]",
+    "module.db.aws_cloudwatch_log_group.this[*]",
+    "module.db.aws_iam_role.enhanced_monitoring[0]",
+    "module.db.aws_secretsmanager_secret_rotation.this[0]"
+  ],
+  "assumptions": [
+    "Module db is multi-az, db.t4g.large running PostgreSQL in eu-west-1 (730 hours), with 20 GB gp2 storage.",
+    "Module db_default is single-az, db.t4g.large running PostgreSQL in eu-west-1 (730 hours), with 20 GB gp2 storage.",
+    "Module db_disabled has create_db_instance = false, so no cost.",
+    "VPC, Security Group, KMS key, and db_automated_backups_replication have no fixed hourly charges (or KMS customer managed keys are usage-based or free of hourly charge)."
+  ]
+}

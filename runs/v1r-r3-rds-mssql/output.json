@@ -1,0 +1,37 @@
+{
+  "run_id": "v1r-r3-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t3.large SQL Server Express Single-AZ instance hour",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage GB-month",
+      "sku": "M49S38HB4WYR8BJS",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "module.vpc.aws_nat_gateway.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (and eu-central-1 for automated backups replication provider, but no resources created by it).",
+    "RDS instance class db.t3.large running SQL Server Express Edition (license-included) in Single-AZ mode with 20 GB gp2 storage.",
+    "AWS Directory Service (MicrosoftAD Standard edition) is a usage-based or unpriced fixed component (no SKU found in pricing database)."
+  ]
+}

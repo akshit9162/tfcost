@@ -1,0 +1,79 @@
+{
+  "run_id": "v3-r2-dynamodb-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "description": "DynamoDB table read capacity (5 RCU)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 3650.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "description": "DynamoDB table write capacity (5 WCU)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 3650.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "description": "DynamoDB GSI read capacity (10 RCU)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 7300.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "description": "DynamoDB GSI write capacity (10 WCU)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 7300.0,
+      "monthly_usd": 0.0
+    }
+  ],
+  "total_monthly_usd": 0.0,
+  "usage_based": [
+    "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_read_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_write_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_read[\"TitleIndex\"]",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_read_policy[\"TitleIndex\"]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_write[\"TitleIndex\"]",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_write_policy[\"TitleIndex\"]",
+    "random_pet.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "DynamoDB table read capacity is 5 units running 730 hours/month.",
+    "DynamoDB table write capacity is 5 units running 730 hours/month.",
+    "DynamoDB GSI (TitleIndex) read capacity is 10 units running 730 hours/month.",
+    "DynamoDB GSI (TitleIndex) write capacity is 10 units running 730 hours/month.",
+    "DynamoDB storage and backup costs are usage-based and excluded."
+  ]
+}

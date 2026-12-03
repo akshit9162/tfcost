@@ -1,0 +1,29 @@
+{
+  "run_id": "v1r-r2-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway hourly charge",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 35.04,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processed)",
+    "module.vpc_endpoints.aws_vpc_endpoint.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region of examples/complete/main.tf",
+    "1 NAT Gateway is deployed (single_nat_gateway = true, len_private_subnets = 3) running continuously (730 hours).",
+    "Virtual Private Gateway (VPN gateway) has no hourly charge on AWS.",
+    "VPC endpoints, security groups, route tables, network ACLs, internet gateways, and subnets do not incur fixed hourly charges.",
+    "No EC2 instances, RDS databases, or ElastiCache clusters are created in examples/complete/main.tf (only VPC, subnets, route tables, endpoints, security group)."
+  ]
+}

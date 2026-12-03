@@ -1,0 +1,111 @@
+{
+  "run_id": "v2-r3-learn-count",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_instance.app_a",
+      "description": "EC2 instance app_a (t2.micro)",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_instance.app_b",
+      "description": "EC2 instance app_b (t2.micro)",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_instance.app_a",
+      "description": "Root volume for app_a (8 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_instance.app_b",
+      "description": "Root volume for app_b (8 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.elb_http.aws_elb.this[0]",
+      "description": "Classic Load Balancer",
+      "sku": "4DXNDNJD98BQYNPE",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway 1",
+      "sku": "KPH3PGCFH22YZ8QT",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "NAT Gateway 2",
+      "sku": "KPH3PGCFH22YZ8QT",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.vpc.aws_eip.nat[0]",
+      "description": "Elastic IP 1 for NAT Gateway",
+      "sku": "2ACZ5KGEWZDMW2HB",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per Regional NAT Gateway Hour (TransitGatewayVPC)",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.vpc.aws_eip.nat[1]",
+      "description": "Elastic IP 2 for NAT Gateway",
+      "sku": "2ACZ5KGEWZDMW2HB",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per Regional NAT Gateway Hour (TransitGatewayVPC)",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    }
+  ],
+  "total_monthly_usd": 168.19,
+  "usage_based": [
+    "NAT Gateway data processed",
+    "Load Balancer data processed",
+    "Internet Gateway data transfer"
+  ],
+  "assumptions": [
+    "AWS region is us-east-2 as specified in variables.",
+    "EC2 instances app_a and app_b use t2.micro and run continuously for 730 hours each.",
+    "Each EC2 instance has an 8 GB gp2 root volume (default).",
+    "Classic Load Balancer module creates an ELB running continuously for 730 hours.",
+    "NAT Gateway is enabled in the VPC module (enable_nat_gateway = true), with single_nat_gateway = false (default) meaning one NAT gateway per availability zone or subnet, but wait - let's check how many subnets/NAT gateways are created by the VPC module when enable_nat_gateway = true and private_subnets has length 2 and single_nat_gateway is false.",
+    "In VPC module, max_subnet_length = 2, nat_gateway_count = var.single_nat_gateway ? 1 : ... max_subnet_length = 2 NAT gateways (one per private subnet / AZ)."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "run_id": "v5-r3-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway hourly charge",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "EKS cluster usage",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"one\"]",
+      "description": "t3.small instance for node group one (instance 1)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"one\"]",
+      "description": "t3.small instance for node group one (instance 2)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"two\"]",
+      "description": "t3.small instance for node group two",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"one\"]",
+      "description": "EBS gp2 storage for EKS node instances",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 24.0,
+      "monthly_usd": 2.4
+    }
+  ],
+  "total_monthly_usd": 153.8,
+  "usage_based": [
+    "module.vpc.aws_eip.nat[0] (data processed / elastic IP)",
+    "Data transfer and network traffic",
+    "S3 storage and EBS CSI driver usage"
+  ],
+  "assumptions": [
+    "Region: us-east-2 (Ohio) as configured in variables.tf",
+    "NAT Gateway: 1 single NAT gateway created by module.vpc since enable_nat_gateway = true and single_nat_gateway = true",
+    "EKS Cluster: 1 EKS cluster control plane (SQ9N99HNC768KCKN) running continuously (730 hours)",
+    "EKS Managed Node Group 'one': desired_size = 2 t3.small instances running continuously (730 hours each)",
+    "EKS Managed Node Group 'two': desired_size = 1 t3.small instance running continuously (730 hours)",
+    "Root EBS storage for each EKS node: default 8 GB gp2 per instance (3 instances total = 24 GB)"
+  ]
+}

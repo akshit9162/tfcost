@@ -1,0 +1,68 @@
+{
+  "run_id": "v5-r2-learn-modules",
+  "status": "ok",
+  "region": "us-west-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instances.aws_instance.this[0]",
+      "description": "EC2 instance (t3.micro)",
+      "sku": "VJNS2RY9CFHRVCMH",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instances.aws_instance.this[0]",
+      "description": "Root EBS volume (gp2, 8 GB)",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.ec2_instances.aws_instance.this[1]",
+      "description": "EC2 instance (t3.micro)",
+      "sku": "VJNS2RY9CFHRVCMH",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instances.aws_instance.this[1]",
+      "description": "Root EBS volume (gp2, 8 GB)",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway",
+      "sku": "44T683R45QPT8RYQ",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    }
+  ],
+  "total_monthly_usd": 49.63,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] data processed"
+  ],
+  "assumptions": [
+    "Region is us-west-2 (from provider block)",
+    "2 EC2 instances created via count = 2 with t3.micro instance type (730 hours each)",
+    "Each EC2 instance has an 8 GB gp2 root volume by default (no explicit root_block_device defined)",
+    "VPC module creates 1 NAT Gateway (single_nat_gateway = true by default in vpc module when enable_nat_gateway = true) running for 730 hours",
+    "NAT gateway data processing and EC2 network traffic are usage-based and priced at $0"
+  ]
+}

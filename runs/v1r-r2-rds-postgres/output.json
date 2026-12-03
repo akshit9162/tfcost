@@ -1,0 +1,56 @@
+{
+  "run_id": "v1r-r2-rds-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour for PostgreSQL",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp2 storage (Multi-AZ PostgreSQL)",
+      "sku": "EZTPT5BFN5KAUPEW",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour for PostgreSQL",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp2 storage (Single-AZ PostgreSQL)",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 310.55,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 for module.db, module.db_default, module.vpc, module.security_group; region2 is eu-central-1 for module.kms and module.db_automated_backups_replication.",
+    "module.db uses db.t4g.large Multi-AZ instance with 20 GB gp2 storage.",
+    "module.db_default uses db.t4g.large Single-AZ instance with 20 GB gp2 storage.",
+    "module.db_disabled is not created (create_db_instance = false).",
+    "VPC, security groups, KMS keys, and IAM roles/cloudwatch log groups carry no fixed hourly/monthly cost."
+  ]
+}

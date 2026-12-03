@@ -1,0 +1,60 @@
+{
+  "run_id": "v4-rds-mysql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance running MySQL (db)",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS GP2 Storage for db (20 GB)",
+      "sku": "9BUS74XYTW35ZE9Q",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running MySQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance running MySQL (db_default)",
+      "sku": "VPWMPTSW8P9N52MX",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.aws_db_instance.this[0]",
+      "description": "RDS Single-AZ GP2 Storage for db_default (200 GB)",
+      "sku": "3A5KBE46SHMZ8ZS4",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running MariaDB",
+      "quantity": 200.0,
+      "monthly_usd": 25.4
+    }
+  ],
+  "total_monthly_usd": 333.41,
+  "usage_based": [
+    "module.db.aws_cloudwatch_log_group.this",
+    "module.vpc.aws_vpc.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 based on local.region in main.tf.",
+    "Module db uses db.t4g.large Multi-AZ instance with allocated_storage = 20 (GP2 storage) for 730 hours/month.",
+    "Module db_default uses db.t4g.large Single-AZ instance with allocated_storage = 200 (GP2 storage) for 730 hours/month.",
+    "Module db_disabled has create_db_instance = false and incurs no cost.",
+    "VPC module creates VPC, subnets, and internet gateway; VPC/subnets/IGW do not have fixed hourly costs except NAT gateways if enabled (none enabled here).",
+    "Security group has no fixed hourly cost."
+  ]
+}

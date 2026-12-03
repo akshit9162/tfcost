@@ -1,0 +1,34 @@
+{
+  "run_id": "v1r-r2-valkey-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "Valkey cache node (cache.t4g.small)",
+      "sku": "XH66JG3FWE9KJJZP",
+      "unit": "Hrs",
+      "unit_price": 0.0272,
+      "price_description": "$0.0272 per T4G Small Cache node-hour (or partial hour) running Valkey",
+      "quantity": 730.0,
+      "monthly_usd": 19.856
+    }
+  ],
+  "total_monthly_usd": 19.86,
+  "usage_based": [
+    "module.elasticache.aws_cloudwatch_log_group.this",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public",
+    "module.vpc.aws_subnet.private",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public",
+    "module.vpc.aws_route_table.private",
+    "module.elasticache.aws_security_group.this[0]",
+    "module.elasticache.aws_elasticache_parameter_group.this[0]",
+    "module.elasticache.aws_elasticache_subnet_group.this[0]"
+  ],
+  "assumptions": [
+    "The Valkey replication group creates a single cache node with cache.t4g.small instance type running 730 hours in EU (Ireland / eu-west-1).",
+    "Supporting resources such as VPC, security groups, subnet groups, parameter groups, and cloudwatch log groups do not carry direct hourly fixed charges."
+  ]
+}

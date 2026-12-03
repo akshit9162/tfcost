@@ -1,0 +1,48 @@
+{
+  "run_id": "v2-r3-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL instance 1 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora PostgreSQL instance 2 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora PostgreSQL instance 3 (db.r8g.large, IO-optimized)",
+      "sku": "TF4KKXGYJF3TDBVP",
+      "unit": "Hrs",
+      "unit_price": 0.395,
+      "price_description": "USD 0.395 per RDS db.r8g.large IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 288.35
+    }
+  ],
+  "total_monthly_usd": 2595.15,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 based on local.region in main.tf.",
+    "Aurora cluster storage_type is aurora-iopt1 (Aurora I/O-Optimized), which bills for IO-optimized instance usage rather than storage GB-months or IOPS.",
+    "Instance 1: db.r8g.2xlarge with Aurora PostgreSQL engine and IO-optimized storage uses SKU CN62WPKDTGCNZYND.",
+    "Instance 2 (static-member-1): db.r8g.2xlarge with Aurora PostgreSQL engine and IO-optimized storage uses SKU CN62WPKDTGCNZYND.",
+    "Instance 3 (excluded-member-1): db.r8g.large with Aurora PostgreSQL engine and IO-optimized storage uses SKU TF4KKXGYJF3TDBVP.",
+    "All instances run continuously (730 hours per month).",
+    "Supporting modules (VPC, KMS, SGs, DB subnet groups, CloudWatch log groups) have no fixed monthly cost."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "run_id": "v3-r3-learn-for-each",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_instance.app[0]",
+      "description": "t2.micro instance (running continuously)",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 16.936
+    },
+    {
+      "resource": "aws_instance.app[0]",
+      "description": "Root volume (gp2, 8 GB per instance, 2 instances = 16 GB total)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.elb_http.aws_load_balancer.this[0]",
+      "description": "Classic Load Balancer (running continuously)",
+      "sku": "DS383YAS45U23YMQ",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway 1 (running continuously)",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "NAT Gateway 2 (running continuously)",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    }
+  ],
+  "total_monthly_usd": 102.49,
+  "usage_based": [
+    "module.elb_http (Data Processed)",
+    "module.vpc.aws_nat_gateway (Data Processed)"
+  ],
+  "assumptions": [
+    "Region is us-east-2 (Ohio), derived from default value of var.aws_region.",
+    "Two EC2 instances (aws_instance.app) of type t2.micro running continuously (730 hours each).",
+    "Each EC2 instance has an 8 GB gp2 root volume.",
+    "VPC NAT gateway module creates NAT gateways in the private subnets (2 Availability Zones -> 2 NAT gateways running continuously).",
+    "Classic Load Balancer (module.elb_http) runs continuously (730 hours).",
+    "Data processed by NAT gateways and load balancers, as well as ELB health check requests and S3/AMI data transfer, are usage-based and excluded from the fixed cost estimate."
+  ]
+}

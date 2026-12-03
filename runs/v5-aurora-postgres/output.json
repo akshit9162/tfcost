@@ -1,0 +1,65 @@
+{
+  "run_id": "v5-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "RDS Aurora PostgreSQL db.r8g.2xlarge instance 1 (Single-AZ, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "RDS Aurora PostgreSQL db.r8g.2xlarge instance 2 (Single-AZ, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "RDS Aurora PostgreSQL db.r8g.large instance 3 (Single-AZ, IO-optimized)",
+      "sku": "TF4KKXGYJF3TDBVP",
+      "unit": "Hrs",
+      "unit_price": 0.395,
+      "price_description": "USD 0.395 per RDS db.r8g.large IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 288.35
+    }
+  ],
+  "total_monthly_usd": 2595.15,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.aurora.aws_rds_cluster_endpoint.this[\"static\"]",
+    "module.aurora.aws_rds_cluster_endpoint.this[\"excluded\"]",
+    "module.aurora.aws_appautoscaling_target.this[0]",
+    "module.aurora.aws_appautoscaling_policy.this[0]",
+    "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]",
+    "module.aurora.aws_rds_cluster_activity_stream.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_subnet.database[0]",
+    "module.vpc.aws_subnet.database[1]",
+    "module.vpc.aws_subnet.database[2]",
+    "module.vpc.aws_db_subnet_group.database[0]",
+    "module.kms.aws_kms_key.this[0]",
+    "module.kms.aws_kms_alias.this[0]"
+  ],
+  "assumptions": [
+    "Aurora PostgreSQL cluster is deployed in region eu-west-1 with 3 instances: two db.r8g.2xlarge and one db.r8g.large using aurora-iopt1 storage type.",
+    "Storage usage and I/O are usage-based, so fixed storage/I/O costs are omitted or treated as usage-based.",
+    "KMS keys, VPC, security groups, IAM roles, and CloudWatch log groups have $0 fixed cost or are usage-based/free."
+  ]
+}

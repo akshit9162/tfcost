@@ -1,0 +1,90 @@
+{
+  "run_id": "v2-r2-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway (hourly)",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc_endpoints.aws_vpc_endpoint.this[\"s3\"]",
+      "description": "VPC Endpoint s3 (Interface)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecs\"]",
+      "description": "VPC Endpoint ecs (Interface)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecr_api\"]",
+      "description": "VPC Endpoint ecr_api (Interface)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecr_dkr\"]",
+      "description": "VPC Endpoint ecr_dkr (Interface)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc_endpoints.aws_vpc_endpoint.this[\"rds\"]",
+      "description": "VPC Endpoint rds (Interface)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc_endpoints_existing_sg.aws_vpc_endpoint.this[\"sts\"]",
+      "description": "VPC Endpoint sts (Interface)",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 245.28,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processed)",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"dynamodb\"] (Gateway endpoint, no hourly charge)",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecs_telemetry\"] (create = false)",
+    "module.vpc_endpoints_nocreate (create = false)"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region.",
+    "1 NAT Gateway is created in module.vpc.",
+    "NAT Gateway runs for 730 hours in the month.",
+    "VPC endpoints (Interface type) incur hourly charges."
+  ]
+}

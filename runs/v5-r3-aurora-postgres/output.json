@@ -1,0 +1,45 @@
+{
+  "run_id": "v5-r3-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora cluster instance 1 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora cluster instance 2 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora cluster instance 3 (db.r8g.large, IO-optimized)",
+      "sku": "TF4KKXGYJF3TDBVP",
+      "unit": "Hrs",
+      "unit_price": 0.395,
+      "price_description": "USD 0.395 per RDS db.r8g.large IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 288.35
+    }
+  ],
+  "total_monthly_usd": 2595.15,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Aurora cluster has 3 instances: instance 1 (db.r8g.2xlarge with aurora-iopt1 storage type -> IO-optimized SKU CN62WPKDTGCNZYND), instance 2 (db.r8g.2xlarge with aurora-iopt1 storage type -> IO-optimized SKU CN62WPKDTGCNZYND), instance 3 (db.r8g.large with aurora-iopt1 storage type -> IO-optimized SKU TF4KKXGYJF3TDBVP).",
+    "Aurora I/O-optimized clusters do not incur storage I/O charges, but storage GB-months are usage-based or included in IOPT1 if applicable; storage itself is usage-based or $0 per standard practices.",
+    "VPC, KMS, IAM, Security Groups, CloudWatch log groups, and RDS endpoints have $0 fixed cost or are usage-based."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "run_id": "v5-learn-asg",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_autoscaling_group.terramino",
+      "description": "t2.micro instance in ASG",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_autoscaling_group.terramino",
+      "description": "Root EBS volume (gp2, 8 GB)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_lb.terramino",
+      "description": "Application Load Balancer",
+      "sku": "HCVPZW9WEWSJKJWJ",
+      "unit": "Hrs",
+      "unit_price": 0.0225,
+      "price_description": "$0.0225 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 16.425
+    }
+  ],
+  "total_monthly_usd": 25.69,
+  "usage_based": [
+    "aws_lb.terramino (LCU hours and data processed)"
+  ],
+  "assumptions": [
+    "Region: us-east-2 (from provider block)",
+    "ASG desired capacity is 1 instance of type t2.micro running 730 hours/month",
+    "Root EBS volume defaults to 8 GB gp2",
+    "Application Load Balancer runs continuously (730 hours/month); LCU usage and data processed are usage-based"
+  ]
+}

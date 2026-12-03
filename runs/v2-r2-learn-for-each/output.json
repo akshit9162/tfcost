@@ -1,0 +1,47 @@
+{
+  "run_id": "v2-r2-learn-for-each",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_instance.app[0]",
+      "description": "T2 Micro instance hour",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 16.936
+    },
+    {
+      "resource": "aws_instance.app[0]",
+      "description": "EBS gp2 storage for root volume (8GB per instance, 2 instances = 16GB)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.elb_http.aws_elb.this[0]",
+      "description": "Classic Load Balancer hourly charge",
+      "sku": "4DXNDNJD98BQYNPE",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    }
+  ],
+  "total_monthly_usd": 36.79,
+  "usage_based": [
+    "module.elb_http (data processing charges)"
+  ],
+  "assumptions": [
+    "AWS Region is us-east-2 (from aws_region variable).",
+    "EC2 instances (aws_instance.app) use t2.micro, running continuously (730 hours/month).",
+    "Default root volume for each EC2 instance is 8 GB gp2 storage.",
+    "Classic ELB (module.elb_http) runs continuously (730 hours/month)."
+  ]
+}

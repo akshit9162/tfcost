@@ -1,0 +1,40 @@
+{
+  "run_id": "v5-r2-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS DB Instance (db.t3.large, SQL Server Express, License Included, Single-AZ)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS DB Storage (20 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 20.0,
+      "monthly_usd": 2.2
+    }
+  ],
+  "total_monthly_usd": 128.49,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]",
+    "module.vpc.aws_nat_gateway.this",
+    "module.db.aws_cloudwatch_log_group.this"
+  ],
+  "assumptions": [
+    "eu-west-1 region for main resources (module.db, module.vpc, module.security_group, aws_iam_role.rds_ad_auth, aws_directory_service_directory.demo)",
+    "eu-central-1 region for module.db_automated_backups_replication (provider region2)",
+    "Default storage type for RDS SQL Server is gp2 (20 GB allocated storage)",
+    "Active Directory MicrosoftAD Standard edition is usage-based or not priced as an AWS fixed pricing component in DuckDB prices database (AmazonDS service not present in price table), hence treated as usage-based/0"
+  ]
+}

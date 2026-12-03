@@ -1,0 +1,54 @@
+{
+  "run_id": "v3-r3-nlb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "aws_instance.this",
+      "description": "t3.nano instance running Linux",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "8 GB gp2 root volume for aws_instance.this",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.nlb.aws_lb.this[0]",
+      "description": "Network Load Balancer hourly charge",
+      "sku": "ZEBJ6Q6SEUWPQG9R",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Network LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    }
+  ],
+  "total_monthly_usd": 23.44,
+  "usage_based": [
+    "aws_eip.this",
+    "module.nlb (LCU, data processed, etc.)",
+    "module.vpc",
+    "module.acm",
+    "module.log_bucket",
+    "aws_route53_zone.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "t3.nano EC2 instance runs continuously (730 hours/month).",
+    "Root EBS volume is 8 GB gp2 (default), running continuously.",
+    "Network Load Balancer runs continuously (730 hours/month).",
+    "Elastic IPs assigned to NLB have no hourly charge when attached to a running load balancer in-use.",
+    "LCU usage and data processing for NLB, S3 bucket storage/requests, ACM certificates, Route 53, and data transfer are usage-based or free and excluded from fixed monthly cost."
+  ]
+}

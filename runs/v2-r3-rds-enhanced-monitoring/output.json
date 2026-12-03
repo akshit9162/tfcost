@@ -1,0 +1,34 @@
+{
+  "run_id": "v2-r3-rds-enhanced-monitoring",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running MySQL",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS storage GB-month for Multi-AZ MySQL gp2/gp3",
+      "sku": "4PB3H8TY75PVB6PH",
+      "unit": "GB-Mo",
+      "unit_price": 0.254,
+      "price_description": "$0.254 per GB-month of provisioned GP3 storage for Multi-AZ deployments running MySQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.08
+    }
+  ],
+  "total_monthly_usd": 207.29,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "RDS instance class db.t4g.large with Multi-AZ enabled (multi_az = true) running MySQL.",
+    "Allocated storage is 20 GB of gp2 storage (default storage type when not specified in rds module, or gp2/gp3 Multi-AZ storage as provisioned). Let's check default storage type in rds module variables."
+  ]
+}

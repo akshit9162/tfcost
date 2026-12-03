@@ -1,0 +1,54 @@
+{
+  "run_id": "v3-r3-rds-replica-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.master.aws_db_instance.this[0]",
+      "description": "Master db.t4g.large Multi-AZ PostgreSQL RDS instance hour",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.master.aws_db_instance.this[0]",
+      "description": "Master 20 GB gp2 PostgreSQL storage",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    },
+    {
+      "resource": "module.replica.aws_db_instance.this[0]",
+      "description": "Replica db.t4g.large Single-AZ PostgreSQL RDS instance hour",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.replica.aws_db_instance.this[0]",
+      "description": "Replica 20 GB gp2 PostgreSQL storage",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 308.03,
+  "usage_based": [],
+  "assumptions": [
+    "Master RDS instance uses db.t4g.large Multi-AZ instance class in eu-west-1 (730 hours/month).",
+    "Replica RDS instance uses db.t4g.large Single-AZ instance class in eu-west-1 (730 hours/month).",
+    "Both instances use 20 GB gp2 storage (allocated_storage = 20)."
+  ]
+}

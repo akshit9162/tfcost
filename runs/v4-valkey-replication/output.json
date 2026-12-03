@@ -1,0 +1,59 @@
+{
+  "run_id": "v4-valkey-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "ElastiCache replication group node (Valkey cache.t4g.small)",
+      "sku": "XH66JG3FWE9KJJZP",
+      "unit": "Hrs",
+      "unit_price": 0.0272,
+      "price_description": "$0.0272 per T4G Small Cache node-hour (or partial hour) running Valkey",
+      "quantity": 730.0,
+      "monthly_usd": 19.856
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway AZ 1",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "NAT Gateway AZ 2",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[2]",
+      "description": "NAT Gateway AZ 3",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 124.98,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processed)",
+    "module.vpc.aws_nat_gateway.this[1] (data processed)",
+    "module.vpc.aws_nat_gateway.this[2] (data processed)"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "ElastiCache replication group has 1 node group and 1 node per node group (num_cache_clusters defaults to 1 or num_node_groups=1, replicas_per_node_group=0).",
+    "NAT Gateways in VPC module: default `single_nat_gateway = false` creates 3 NAT gateways (one per AZ across 3 AZs in eu-west-1).",
+    "NAT data processing and CloudWatch logs/data transfer are usage-based and priced at $0."
+  ]
+}

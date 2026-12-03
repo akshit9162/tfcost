@@ -1,0 +1,49 @@
+{
+  "run_id": "v5probe-nlb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.nlb.aws_lb.this[0]",
+      "description": "Network Load Balancer hourly fee",
+      "sku": "K4DYPUFCZD7G382S",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Network LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "EC2 instance (t3.nano)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "EBS root volume (8 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 23.44,
+  "usage_based": [
+    "module.nlb.aws_lb.this[0] (LCU-Hrs)",
+    "module.log_bucket.aws_s3_bucket.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "NLB runs continuously (730 hours).",
+    "EC2 instance runs continuously (730 hours) with default 8GB gp2 root volume.",
+    "Three Elastic IPs are associated with the NLB.",
+    "Usage-based resources like S3 requests and LCU hours are excluded per instructions."
+  ]
+}

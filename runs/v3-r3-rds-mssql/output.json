@@ -1,0 +1,40 @@
+{
+  "run_id": "v3-r3-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t3.large Single-AZ instance hour running SQL Server Exp (LI) in eu-west-1",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for SQL Server in eu-west-1",
+      "sku": "NRTN57HQA7Y2QGS7",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "aws_cloudwatch_log_group.this",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]"
+  ],
+  "assumptions": [
+    "The primary region is eu-west-1 and the secondary region for automated backups replication is eu-central-1.",
+    "RDS SQL Server Express single-AZ instance db.t3.large runs continuously for 730 hours per month.",
+    "Allocated storage for the RDS instance is 20 GB gp2.",
+    "AWS Directory Service (Microsoft AD Standard Edition) has a fixed monthly price that is not billable via standard pricing APIs or has no direct on-demand usage metering; Directory Service is treated as usage-based/custom or non-priced if not in pricing catalog, but wait - AWS Directory Service has a fixed hourly charge. If pricing is unavailable in the pricing DB, it is categorized as usage-based.",
+    "Any supporting VPC, security groups, IAM roles, secrets, and CloudWatch log groups are free of fixed hourly charges (CloudWatch log ingestion and data transfer are usage-based)."
+  ]
+}

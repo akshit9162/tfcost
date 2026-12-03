@@ -1,0 +1,63 @@
+{
+  "run_id": "v3-r2-rds-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS Multi-AZ PostgreSQL db.t4g.large instance hour",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS Single-AZ PostgreSQL db.t4g.large instance hour",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for db (20 GB)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 20.0,
+      "monthly_usd": 2.2
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for db_default (20 GB)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 20.0,
+      "monthly_usd": 2.2
+    }
+  ],
+  "total_monthly_usd": 307.35,
+  "usage_based": [
+    "module.kms.aws_kms_key.this[0]",
+    "module.db.aws_cloudwatch_log_group.this",
+    "module.db_default.aws_cloudwatch_log_group.this",
+    "module.db.aws_secretsmanager_secret_rotation.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.security_group.aws_security_group.this[0]"
+  ],
+  "assumptions": [
+    "Module db deploys a Multi-AZ db.t4g.large PostgreSQL instance in eu-west-1 running 730 hours/month with 20 GB gp2 storage.",
+    "Module db_default deploys a Single-AZ db.t4g.large PostgreSQL instance in eu-west-1 running 730 hours/month with 20 GB gp2 storage.",
+    "Module db_disabled has create_db_instance = false and incurs zero cost.",
+    "Module db_automated_backups_replication and module kms are in eu-central-1 and KMS customer managed keys cost $1.00/month.",
+    "NAT Gateways, VPC, Security Groups, CloudWatch Log Groups, and Secrets Manager rotation are usage-based or free."
+  ]
+}

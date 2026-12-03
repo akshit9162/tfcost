@@ -1,0 +1,67 @@
+{
+  "run_id": "v3-r2-learn-modules",
+  "status": "ok",
+  "region": "us-west-2",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway hourly charge",
+      "sku": "44T683R45QPT8RYQ",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.ec2_instances[0].aws_instance.this[0]",
+      "description": "t3.micro instance running continuously",
+      "sku": "VJNS2RY9CFHRVCMH",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instances[1].aws_instance.this[0]",
+      "description": "t3.micro instance running continuously",
+      "sku": "VJNS2RY9CFHRVCMH",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instances[0].aws_instance.this[0]",
+      "description": "8 GB gp2 root volume for ec2_instances[0]",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.ec2_instances[1].aws_instance.this[0]",
+      "description": "8 GB gp2 root volume for ec2_instances[1]",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    }
+  ],
+  "total_monthly_usd": 49.63,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (Data Processed)"
+  ],
+  "assumptions": [
+    "Region is us-west-2 as specified in provider block.",
+    "NAT Gateway enabled with default count (1 single NAT gateway created by the vpc module).",
+    "2 EC2 instances of type t3.micro created via ec2-instances module count = 2.",
+    "Each EC2 instance defaults to an 8 GB gp2 root volume (total 16 GB gp2 storage across 2 instances)."
+  ]
+}

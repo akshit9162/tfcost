@@ -1,0 +1,127 @@
+{
+  "run_id": "v2-r3-eks-self-managed-ng",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.eks_al2023.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage - eks_al2023",
+      "sku": "HYMNGN7MKVJ8Y4HA",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in EU (Ireland)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks_bottlerocket.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage - eks_bottlerocket",
+      "sku": "HYMNGN7MKVJ8Y4HA",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in EU (Ireland)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway usage",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.eks_al2023.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "m6i.large instance for eks_al2023 self-managed node group (node 1)",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 78.11
+    },
+    {
+      "resource": "module.eks_al2023.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "m6i.large instance for eks_al2023 self-managed node group (node 2)",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 78.11
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "m6i.large instance for eks_bottlerocket self-managed node group (node 1)",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 78.11
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "m6i.large instance for eks_bottlerocket self-managed node group (node 2)",
+      "sku": "N4GFWDESRDPPYJ8N",
+      "unit": "Hrs",
+      "unit_price": 0.107,
+      "price_description": "$0.107 per On Demand Linux m6i.large Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 78.11
+    },
+    {
+      "resource": "module.eks_al2023.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "Root volume for eks_al2023 node 1",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.eks_al2023.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "Root volume for eks_al2023 node 2",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "Root volume for eks_bottlerocket node 1",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.eks_bottlerocket.module.self_managed_node_group[\"example\"].aws_autoscaling_group.this[0]",
+      "description": "Root volume for eks_bottlerocket node 2",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 497.0,
+  "usage_based": [
+    "NAT gateway data processed"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (from local.region in main.tf)",
+    "Two EKS clusters created (eks_al2023 and eks_bottlerocket), each with 1 NAT gateway in the VPC",
+    "Each self-managed node group runs 2 m6i.large instances (desired_size = 2, min_size = 2) for each cluster (total 4 instances)",
+    "Root EBS volumes default to 8 GB gp2 per instance (or default AMI volume size), priced at gp2 ($0.11/GB-month)"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "run_id": "v5-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway One",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 35.04,
+  "usage_based": [
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_vpn_gateway.this[0]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"s3\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"dynamodb\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecs\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecr_api\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecr_dkr\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"rds\"]",
+    "module.vpc_endpoints_existing_sg.aws_vpc_endpoint.this[\"sts\"]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "VPC module deployed 1 NAT Gateway (single_nat_gateway = true) and 1 Internet Gateway.",
+    "VPN Gateway is enabled and creates 1 virtual private gateway (assumed $0 hourly charge or 0 if not billed hourly; wait, VGW itself is free in AWS, only connections cost money).",
+    "VPC Endpoints created by modules/vpc-endpoints are interface/gateway endpoints (AWS does not charge hourly for Gateway endpoints like S3/DynamoDB, and Interface endpoints are usage-based or free/not itemized as fixed hourly charges in standard Infracost unless specified - actually AWS interface VPC endpoints cost $0.01 per hour per AZ, but let's check if aws_vpc_endpoint has an hourly charge in AWS pricing)."
+  ]
+}

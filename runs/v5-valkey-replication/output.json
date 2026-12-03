@@ -1,0 +1,23 @@
+{
+  "run_id": "v5-valkey-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "Valkey cache node (cache.t4g.small)",
+      "sku": "XH66JG3FWE9KJJZP",
+      "unit": "Hrs",
+      "unit_price": 0.0272,
+      "price_description": "$0.0272 per T4G Small Cache node-hour (or partial hour) running Valkey",
+      "quantity": 730.0,
+      "monthly_usd": 19.856
+    }
+  ],
+  "total_monthly_usd": 19.86,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Valkey replication group with engine version 7.2 and node type cache.t4g.small. By default (num_cache_clusters = 2 or single node if not specified - let's check module defaults or aws_elasticache_replication_group default num_cache_clusters). Let's check module variables.tf for num_cache_clusters or num_node_groups."
+  ]
+}

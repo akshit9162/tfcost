@@ -1,0 +1,62 @@
+{
+  "run_id": "v3-r3-learn-asg",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_autoscaling_group.terramino",
+      "description": "t2.micro instance in Auto Scaling group",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_launch_configuration.terramino",
+      "description": "EBS gp2 root volume (8 GB) for launch configuration",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_lb.terramino",
+      "description": "Application Load Balancer",
+      "sku": "T7YM254MKBRHU2UX",
+      "unit": "Hrs",
+      "unit_price": 0.0225,
+      "price_description": "$0.0225 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 16.425
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateways (3 AZs)",
+      "sku": "SRB9S9CM9RDPW97X",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 2190.0,
+      "monthly_usd": 98.55
+    }
+  ],
+  "total_monthly_usd": 124.24,
+  "usage_based": [
+    "module.vpc.aws_eip.nat",
+    "module.vpc.aws_nat_gateway.this[0] (data processed)",
+    "aws_lb.terramino (LCU hours / data processed)"
+  ],
+  "assumptions": [
+    "Region is us-east-2 as specified in provider block.",
+    "VPC module creates 3 NAT gateways (one per AZ by default in v2.77.0 when create_vpc is true and public/private subnets are defined).",
+    "ASG desired capacity is 1 instance (t2.micro running Linux).",
+    "Launch configuration default root volume is 8 GB gp2.",
+    "Application Load Balancer has 1 ALB instance running continuously (730 hours).",
+    "NAT gateways run continuously (3 NAT gateways * 730 hours = 2190 hours).",
+    "NAT gateway data processed, elastic IP data transfer, and ALB LCU usage are usage-based and placed in usage_based."
+  ]
+}

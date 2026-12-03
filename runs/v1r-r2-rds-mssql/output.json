@@ -1,0 +1,38 @@
+{
+  "run_id": "v1r-r2-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS DB instance (db.t3.large, SQL Server Express, Single-AZ, license-included)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS DB instance storage (20 GB gp2)",
+      "sku": "35AV4MDBAEHEH2Y4",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-Month of provisioned Single-AZ GP2 storage",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo"
+  ],
+  "assumptions": [
+    "RDS instance class db.t3.large running SQL Server Express (license-included, Single-AZ) is priced at $0.173 per hour (730 hours/month).",
+    "Allocated storage of 20 GB using default gp2 storage is priced at $0.127 per GB-month.",
+    "AWS Directory Service Microsoft AD Standard Edition has no fixed direct hourly charge in the price table or is usage-based/free tier in this estimation model.",
+    "Unused/disabled db instance (module.db_disabled) and cross-region automated backups replication module (without source replication configured) have 0 deployed resources and incur no cost.",
+    "VPC, security group, IAM roles, cloudwatch log groups, and directory service setup are free of direct fixed hourly/monthly charges."
+  ]
+}

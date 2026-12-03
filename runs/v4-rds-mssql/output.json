@@ -1,0 +1,41 @@
+{
+  "run_id": "v4-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t3.large Single-AZ instance hour running SQL Server Express (License Included)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS Single-AZ gp2 storage running SQL Server (20 GB)",
+      "sku": "35AV4MDBAEHEH2Y4",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-Month of provisioned Single-AZ GP2 storage",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "module.db_automated_backups_replication",
+    "module.vpc"
+  ],
+  "assumptions": [
+    "Region for primary resources (module.db, module.vpc, module.security_group, aws_directory_service_directory.demo, etc.) is eu-west-1.",
+    "Region for module.db_automated_backups_replication is eu-central-1.",
+    "AWS Directory Service (MicrosoftAD Standard edition) has no direct on-demand pricing row available in the pricing database; AWS Directory Service usage-based or fixed components are treated as usage-based ($0) or not billed via standard compute/database SKUs.",
+    "Allocated storage for module.db is 20 GB of gp2 storage, running continuously for 730 hours.",
+    "module.db_disabled has create_db_instance = false, so it incurs no cost.",
+    "module.db_automated_backups_replication does not deploy a separate instance or compute unless configured; cross-region automated backup replication storage depends on usage and is excluded."
+  ]
+}

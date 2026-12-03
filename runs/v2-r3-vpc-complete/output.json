@@ -1,0 +1,34 @@
+{
+  "run_id": "v2-r3-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway Hour",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 35.04,
+  "usage_based": [
+    "module.vpc.aws_vpn_gateway.this[0]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"s3\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"dynamodb\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecs\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecr_api\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"ecr_dkr\"]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this[\"rds\"]",
+    "module.vpc_endpoints_existing_sg.aws_vpc_endpoint.this[\"sts\"]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 based on provider/locals.",
+    "1 NAT Gateway is created (single_nat_gateway = true).",
+    "NAT Gateway hours are billed continuously (730 hours/month).",
+    "VPN gateway, VPC endpoints (Interface/Gateway), and data processed are usage-based or free."
+  ]
+}

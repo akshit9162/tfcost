@@ -1,0 +1,71 @@
+{
+  "run_id": "v5-r2-alb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "aws_instance.this",
+      "description": "t3.nano instance (aws_instance.this)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "Root EBS gp2 storage for aws_instance.this (8 GB)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "t3.nano instance (aws_instance.other)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "Root EBS gp2 storage for aws_instance.other (8 GB)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.alb.aws_lb.this[0]",
+      "description": "Application Load Balancer hourly charge (module.alb.aws_lb.this[0])",
+      "sku": "T29JAP5UEZ7HXAM7",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    }
+  ],
+  "total_monthly_usd": 28.48,
+  "usage_based": [
+    "module.alb.aws_lb.this[0] LCU usage",
+    "S3 log bucket storage and requests",
+    "Data transfer and processing",
+    "Cognito active users",
+    "Lambda invocations"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region",
+    "EC2 instances (aws_instance.this and aws_instance.other) are t3.nano with 8GB gp2 root volume each",
+    "ALB is an Application LoadBalancer charged hourly ($0.0252/hr)",
+    "Cognito user pool, ACM certificates, S3 bucket, Route53 records, IAM/Lambda functions and VPC supporting resources (internet gateway) are assumed free or usage-based (no fixed hourly/monthly cost)"
+  ]
+}

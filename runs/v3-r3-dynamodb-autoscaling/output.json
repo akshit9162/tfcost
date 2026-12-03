@@ -1,0 +1,77 @@
+{
+  "run_id": "v3-r3-dynamodb-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB table read capacity units (5 RCU)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 3650.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB table write capacity units (5 WCU)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 3650.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB GSI TitleIndex read capacity units (10 RCU)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 7300.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled[0]",
+      "description": "DynamoDB GSI TitleIndex write capacity units (10 WCU)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 7300.0,
+      "monthly_usd": 0.0
+    }
+  ],
+  "total_monthly_usd": 0.0,
+  "usage_based": [
+    "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_read_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_write_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_read[\"TitleIndex\"]",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_read_policy[\"TitleIndex\"]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_write[\"TitleIndex\"]",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_write_policy[\"TitleIndex\"]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "DynamoDB provisioned capacity units (RCU/WCU) run continuously for 730 hours per month.",
+    "Base table has 5 RCU and 5 WCU.",
+    "TitleIndex GSI has 10 RCU and 10 WCU.",
+    "Free tier 25 RCU-hours and 25 WCU-hours are not applied (or considered negligible/standard practice to price full provisioned capacity)."
+  ]
+}

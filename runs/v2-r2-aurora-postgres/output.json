@@ -1,0 +1,72 @@
+{
+  "run_id": "v2-r2-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL instance 1 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora PostgreSQL instance 2 (db.r8g.2xlarge, IO-optimized)",
+      "sku": "CN62WPKDTGCNZYND",
+      "unit": "Hrs",
+      "unit_price": 1.58,
+      "price_description": "USD 1.58 per RDS db.r8g.2xlarge IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 1153.4
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora PostgreSQL instance 3 (db.r8g.large, IO-optimized)",
+      "sku": "TF4KKXGYJF3TDBVP",
+      "unit": "Hrs",
+      "unit_price": 0.395,
+      "price_description": "USD 0.395 per RDS db.r8g.large IO-optimized Single-AZ instance hour (or partial hour) running Aurora PostgreSQL.",
+      "quantity": 730.0,
+      "monthly_usd": 288.35
+    }
+  ],
+  "total_monthly_usd": 2595.15,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_subnet.database[0]",
+    "module.vpc.aws_subnet.database[1]",
+    "module.vpc.aws_subnet.database[2]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public[0]",
+    "module.vpc.aws_route_table.private[0]",
+    "module.vpc.aws_route_table.database[0]",
+    "module.vpc.aws_db_subnet_group.database[0]",
+    "module.kms.aws_kms_key.this[0]",
+    "module.kms.aws_kms_alias.this[0]",
+    "module.aurora.aws_security_group.this[0]",
+    "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az1\"]",
+    "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az2\"]",
+    "module.aurora.aws_vpc_security_group_ingress_rule.this[\"private-az3\"]",
+    "module.aurora.aws_rds_cluster_parameter_group.this[0]",
+    "module.aurora.aws_db_parameter_group.this[0]",
+    "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]",
+    "module.aurora.aws_rds_cluster_activity_stream.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region.",
+    "Aurora cluster instances run continuously for 730 hours per month.",
+    "Storage and I/O for Aurora IOPT1 are usage-based and priced at $0.",
+    "VPC NAT Gateway, VPC, KMS key, CloudWatch Log Group, and other supporting resources have no fixed hourly/monthly charges in AWS or are usage-based."
+  ]
+}

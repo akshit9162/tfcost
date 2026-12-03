@@ -53,10 +53,16 @@ Show the regression test passing: `uv run pytest -q -k poison`.
 > model guessed a value the column doesn't have, like volume_type 'gp2' when the table says 'General
 > Purpose'. Now an empty result names the filter that matched nothing and lists the real values."
 
-Show one v3 `query_prices` output with `empty_result`. Then the table from DESIGN.md §8:
-next query succeeds after an empty one 42% → 69%; longest streak of empty queries 17 → 6.
+Show the hint from `v3-eks-managed-ng`: the model asked for `product_family = 'Management'`, the tool
+said the only value is `Compute`, and the next query returned 40 rows.
 
-## 2:40–3:00 · Honest scorecard
-> "Pass rate: 15 of 29 before and after. Two runs that differ only by a fix the model never sees
-> scored 15 and 12, so three cases is noise; I judge each change on the metric it targets. What's left
-> is reasoning, like treating VPC endpoints as free. That's the next thing I'd fix."
+## 2:25–2:40 · Did it help? (3 rounds per version)
+> "Each version ran three times, because one round swings by up to five cases. The fix took broken
+> queries to zero in every round. With the feature, the next query after an empty one finds prices
+> 72% of the time instead of 46%, and the worst round with it beats the best round without it."
+
+## 2:40–3:00 · What still fails
+> "The pass rate stays around 14 of 29. These nine cases fail in all twelve rounds: reasoning errors,
+> like counting what a module creates or treating VPC endpoints as free. I tried prompt rules for two
+> of them; one was ignored, one helped only sometimes, so I didn't ship them. Next is moving those
+> counts into code, and a held-out set of repos before tuning anything else."

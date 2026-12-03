@@ -1,0 +1,37 @@
+{
+  "run_id": "v3-r3-cloudposse-ec2",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instance.aws_instance.default[0]",
+      "description": "t3.micro instance running Linux",
+      "sku": "J8F5Q9BVHKTDD4YC",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instance.aws_instance.default[0]",
+      "description": "10 GB gp2 root storage",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 10.0,
+      "monthly_usd": 1.0
+    }
+  ],
+  "total_monthly_usd": 8.59,
+  "usage_based": [],
+  "assumptions": [
+    "Region is us-east-2 (from fixtures.us-east-2.tfvars).",
+    "EC2 instance type is t3.micro with shared tenancy running Linux.",
+    "Root volume is 10 GB gp2 storage.",
+    "No EBS data volumes created (ebs_volume_count = 0).",
+    "Elastic IP is not assigned (assign_eip_address = false).",
+    "CloudWatch alarms and security groups do not incur fixed monthly costs."
+  ]
+}

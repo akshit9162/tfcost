@@ -43,6 +43,12 @@ every tool call with its input and output, the final output, and the time and to
 uv run python scripts/eval.py --label v1     # runs every case in cases/cases.jsonl
 ```
 
+Compare versions over repeated rounds (one round swings by several cases):
+
+```sh
+uv run python scripts/compare.py v1r=v1r,v1r-r2,v1r-r3 v3=v3,v3-r2,v3-r3
+```
+
 `cases/cases.jsonl` pins public repositories to commits, with Infracost's estimate as the
 reference (`scripts/make_cases.py` built it; it never runs the agent). Results go to
 `results/<label>.md`.

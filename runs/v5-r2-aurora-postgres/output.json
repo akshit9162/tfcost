@@ -1,0 +1,53 @@
+{
+  "run_id": "v5-r2-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL instance 1 (db.r8g.2xlarge)",
+      "sku": "8UFWFQDDDKSR8KYT",
+      "unit": "Hrs",
+      "unit_price": 1.216,
+      "price_description": "USD 1.216 per RDS db.r8g.2xlarge Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 887.68
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora PostgreSQL instance 2 (db.r8g.2xlarge, static-member-1)",
+      "sku": "8UFWFQDDDKSR8KYT",
+      "unit": "Hrs",
+      "unit_price": 1.216,
+      "price_description": "USD 1.216 per RDS db.r8g.2xlarge Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 887.68
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora PostgreSQL instance 3 (db.r8g.large, excluded-member-1)",
+      "sku": "W4RUJ4R2E5A3JEKT",
+      "unit": "Hrs",
+      "unit_price": 0.304,
+      "price_description": "USD 0.304 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 221.92
+    }
+  ],
+  "total_monthly_usd": 1997.28,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.aurora.aws_rds_cluster_endpoint.this[\"static\"]",
+    "module.aurora.aws_rds_cluster_endpoint.this[\"excluded\"]",
+    "module.aurora.aws_rds_cluster_activity_stream.this[0]",
+    "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.kms.aws_kms_key.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in the configuration.",
+    "Aurora PostgreSQL instances: two db.r8g.2xlarge instances and one db.r8g.large instance, running continuously (730 hours each).",
+    "Aurora storage is usage-based (consumed storage and backups), so storage is not included in fixed lines.",
+    "KMS keys, VPC, security groups, CloudWatch log groups, and RDS endpoints are usage-based or free components with no fixed hourly cost in Infracost conventions."
+  ]
+}

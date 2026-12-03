@@ -1,0 +1,70 @@
+{
+  "run_id": "v5-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "Amazon EKS cluster usage in US East (Ohio)",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"one\"]",
+      "description": "$0.0208 per On Demand Linux t3.small Instance Hour (Node Group one - instance 1)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"one\"]",
+      "description": "$0.0208 per On Demand Linux t3.small Instance Hour (Node Group one - instance 2)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.eks.aws_eks_managed_node_group.this[\"two\"]",
+      "description": "$0.0208 per On Demand Linux t3.small Instance Hour (Node Group two - instance 1)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "Hourly charge for Regional NAT Gateways",
+      "sku": "KPH3PGCFH22YZ8QT",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    }
+  ],
+  "total_monthly_usd": 151.4,
+  "usage_based": [
+    "NAT Gateway data processed",
+    "EBS storage volumes beyond base assumption or general usage"
+  ],
+  "assumptions": [
+    "Region is us-east-2 (Ohio), specified via variable 'region'.",
+    "VPC module creates 1 NAT Gateway since enable_nat_gateway = true and single_nat_gateway = true.",
+    "EKS managed node group 'one' has desired_size = 2 instances of t3.small.",
+    "EKS managed node group 'two' has desired_size = 1 instance of t3.small.",
+    "EKS cluster incurs the standard $0.10/hr charge for Amazon EKS cluster usage.",
+    "EBS root volumes (default 8GB gp2) for EC2 instances are priced separately."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "run_id": "v2-r2-learn-asg",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_autoscaling_group.terramino",
+      "description": "t2.micro instance (ASG desired capacity = 1)",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_launch_configuration.terramino",
+      "description": "8 GB gp2 root volume for t2.micro instance",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_lb.terramino",
+      "description": "Application Load Balancer (ALB) hourly charge",
+      "sku": "T7YM254MKBRHU2UX",
+      "unit": "Hrs",
+      "unit_price": 0.0225,
+      "price_description": "$0.0225 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 16.425
+    }
+  ],
+  "total_monthly_usd": 25.69,
+  "usage_based": [
+    "aws_lb_listener.terramino",
+    "aws_lb_target_group.terramino",
+    "aws_autoscaling_attachment.terramino",
+    "aws_security_group.terramino_instance",
+    "aws_security_group.terramino_lb",
+    "module.vpc"
+  ],
+  "assumptions": [
+    "Region is us-east-2 (Ohio), specified in the provider block.",
+    "Auto scaling group desired capacity is 1, so 1 t2.micro instance runs continuously (730 hours).",
+    "Root volume for t2.micro instance defaults to 8 GB gp2.",
+    "Application Load Balancer runs continuously (730 hours).",
+    "VPC module creates a VPC, internet gateway, and subnets, which have no fixed hourly charges (NAT gateway is not enabled by default in VPC module version 2.77.0 when enable_nat_gateway is not set)."
+  ]
+}

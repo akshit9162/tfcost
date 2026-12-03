@@ -1,0 +1,60 @@
+{
+  "run_id": "v3-r2-learn-variables",
+  "status": "ok",
+  "region": "us-west-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instances.aws_instance.app[0]",
+      "description": "2 x t2.micro EC2 instances",
+      "sku": "N4D3MGNKSH7Q9KT3",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 16.936
+    },
+    {
+      "resource": "module.ec2_instances.aws_instance.app[0]",
+      "description": "2 x 8 GB gp2 EBS root volumes",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 16.0,
+      "monthly_usd": 1.6
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "1 x NAT Gateway (hourly)",
+      "sku": "44T683R45QPT8RYQ",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.elb_http.aws_elb.this[0]",
+      "description": "1 x Classic Load Balancer (hourly)",
+      "sku": "S48XYQETHNMZB9HQ",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    }
+  ],
+  "total_monthly_usd": 69.64,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this[0] (data processed)",
+    "module.elb_http.aws_elb.this[0] (LCUs / data processed)"
+  ],
+  "assumptions": [
+    "Region is us-west-2 as specified in provider block.",
+    "EC2 instances: 2 x t2.micro running 730 hours each.",
+    "EBS root volumes: 2 x 8 GB gp2 volumes (default for Amazon Linux AMI amzn2-ami-hvm-*-x86_64-gp2).",
+    "NAT Gateway: 1 created by VPC module (enable_nat_gateway = true, single_nat_gateway defaults to true).",
+    "Classic ELB: 1 created by terraform-aws-modules/elb/aws module running 730 hours.",
+    "Data processed by NAT gateway, ELB LCUs, and data transfer are usage-based and excluded."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "run_id": "v5-rds-mysql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running MySQL for module.db.module.db_instance.aws_db_instance.this[0]",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp3 storage running MySQL for module.db.module.db_instance.aws_db_instance.this[0]",
+      "sku": "GJ49JRNN8XCT3XR7",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned GP3 storage running MySQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour running MySQL for module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "sku": "VPWMPTSW8P9N52MX",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp3 storage running MySQL for module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "sku": "GJ49JRNN8XCT3XR7",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned GP3 storage running MySQL",
+      "quantity": 200.0,
+      "monthly_usd": 25.4
+    }
+  ],
+  "total_monthly_usd": 330.89,
+  "usage_based": [],
+  "assumptions": [
+    "eu-west-1 region",
+    "Module db (multi-az = true) has 1 database instance (plus Multi-AZ standby replica included in instance hours), 20 GB gp3 storage.",
+    "Module db_default has 1 database instance (multi-az = false), 200 GB gp3 storage.",
+    "Module db_disabled has create_db_instance = false, so no instance or storage cost.",
+    "VPC, security group, CloudWatch log groups, and IAM roles are $0."
+  ]
+}

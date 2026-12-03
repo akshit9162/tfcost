@@ -1,0 +1,31 @@
+PASS infracost-example: agent 294.18 vs ref 294.18 (0.0%) ok 
+FAIL rds-mssql: agent 128.83 vs ref 220.81 (-41.7%) ok 
+FAIL rds-mysql: agent 333.41 vs ref 660.45 (-49.5%) ok 
+FAIL rds-replica-postgres: agent 308.03 vs ref 209.81 (46.8%) ok 
+PASS rds-postgres: agent 308.03 vs ref 311.55 (-1.1%) ok 
+PASS alb-complete: agent 28.48 vs ref 28.48 (0.0%) ok 
+FAIL vpc-complete: agent 35.04 vs ref 179.58 (-80.5%) ok 
+PASS eks-managed-ng: agent 497.0 vs ref 495.48 (0.3%) ok 
+FAIL nlb-complete: agent 338.8 vs ref 23.44 (1345.4%) ok 
+PASS memcached-cluster: agent 49.64 vs ref 49.64 (0.0%) ok 
+FAIL ec2-complete: agent 17718.43 vs ref 449.37 (3842.9%) ok 
+PASS redis-cluster: agent 24.82 vs ref 24.82 (0.0%) ok 
+PASS redis-replication: agent 24.82 vs ref 24.82 (0.0%) ok 
+FAIL dynamodb-autoscaling: agent 0.0 vs ref 3.22 (-100.0%) ok 
+PASS aurora-postgres: agent 2595.15 vs ref 2596.15 (-0.0%) ok 
+FAIL eks-self-managed-ng: agent 507.56 vs ref 183.04 (177.3%) ok 
+PASS learn-variables: agent 102.49 vs ref 102.49 (0.0%) ok 
+PASS asg-complete: agent 1727.32 vs ref 1684.86 (2.5%) ok 
+PASS learn-count: agent 102.49 vs ref 102.49 (0.0%) ok 
+PASS learn-for-each: agent 102.49 vs ref 102.49 (0.0%) ok 
+PASS learn-eks: agent 153.8 vs ref 158.7 (-3.1%) ok 
+PASS learn-rds: agent 13.71 vs ref 13.71 (0.0%) ok 
+FAIL learn-modules: agent 49.63 vs ref 82.48 (-39.8%) ok 
+FAIL cloudposse-ec2: agent 8.59 vs ref 10.79 (-20.4%) ok 
+FAIL rds-enhanced-monitoring: agent 207.27 vs ref 370.79 (-44.1%) ok 
+FAIL valkey-replication: agent 124.98 vs ref 19.86 (529.3%) ok 
+FAIL aurora-autoscaling: agent 195.64 vs ref 221.92 (-11.8%) ok 
+PASS learn-asg: agent 27.52 vs ref 27.79 (-1.0%) ok 
+PASS aurora-mysql: agent 1553.44 vs ref 1578.53 (-1.6%) ok 
+
+16/29 passed -> results/v4.md

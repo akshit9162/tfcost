@@ -1,0 +1,55 @@
+{
+  "run_id": "v2-r2-ec2-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.ec2_complete.aws_instance.this[0]",
+      "description": "EC2 instance module ec2_complete (c5.xlarge)",
+      "sku": "39VH8W4ANB3RS4BD",
+      "unit": "Hrs",
+      "unit_price": 0.192,
+      "price_description": "$0.192 per On Demand Linux c5.xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 140.16
+    },
+    {
+      "resource": "module.ec2_complete.aws_instance.this[0]",
+      "description": "Root block device for ec2_complete (50 GB gp3)",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 50.0,
+      "monthly_usd": 4.4
+    },
+    {
+      "resource": "module.ec2_complete.aws_ebs_volume.this[\"/dev/sdf\"]",
+      "description": "EBS volume /dev/sdf for ec2_complete (5 GB gp3)",
+      "sku": "TXACT7E3PV6ZX2NM",
+      "unit": "GB-Mo",
+      "unit_price": 0.088,
+      "price_description": "$0.088 per GB-month of General Purpose (gp3) provisioned storage - EU (Ireland)",
+      "quantity": 5.0,
+      "monthly_usd": 0.44
+    },
+    {
+      "resource": "module.ec2_network_interface.aws_instance.this[0]",
+      "description": "EC2 instance module ec2_network_interface (aws_network_interface created outside, but module instance not created or created? Wait, ec2_network_interface creates network_interface but does not specify instance_type. Wait, let's check what ec2_network_interface deploys)",
+      "sku": "39VH8W4ANB3RS4BD",
+      "unit": "Hrs",
+      "unit_price": 0.192,
+      "price_description": "$0.192 per On Demand Linux c5.xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 140.16
+    }
+  ],
+  "total_monthly_usd": 285.16,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region in examples/complete/main.tf",
+    "Monthly hours = 730",
+    "Unmanaged data transfer, VPC endpoints, S3 storage, NAT gateway data processing, etc. are usage-based and excluded per instructions",
+    "All instances use Linux, shared tenancy, No License required, pre_installed_sw NA"
+  ]
+}

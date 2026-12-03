@@ -1,0 +1,36 @@
+{
+  "run_id": "v4-learn-rds",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_db_instance.education",
+      "description": "RDS PostgreSQL db.t3.micro Single-AZ instance hour",
+      "sku": "FGFQT92QQRRPUS26",
+      "unit": "Hrs",
+      "unit_price": 0.018,
+      "price_description": "USD 0.018 per db.t3.micro Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 13.14
+    },
+    {
+      "resource": "aws_db_instance.education",
+      "description": "RDS gp2 storage for PostgreSQL",
+      "sku": "2KS92YCZ9CESPECM",
+      "unit": "GB-Mo",
+      "unit_price": 0.115,
+      "price_description": "$0.115 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 5.0,
+      "monthly_usd": 0.575
+    }
+  ],
+  "total_monthly_usd": 13.71,
+  "usage_based": [],
+  "assumptions": [
+    "Region is us-east-2 as specified in variables.tf default.",
+    "PostgreSQL 18 is standard or standard-supported (no extended support applicable/needed or standard PostgreSQL pricing applies).",
+    "RDS instance class db.t3.micro runs 730 hours per month.",
+    "RDS storage is 5 GB of gp2 allocated storage.",
+    "VPC module default settings create 0 NAT gateways because enable_nat_gateway is false by default in terraform-aws-modules/vpc/aws version 6.6.0."
+  ]
+}

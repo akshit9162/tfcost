@@ -1,0 +1,66 @@
+{
+  "run_id": "v2-r3-memcached-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "Memcached cache node cache.t4g.small (Node 1)",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    },
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "Memcached cache node cache.t4g.small (Node 2)",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway AZ 1",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "NAT Gateway AZ 2",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[2]",
+      "description": "NAT Gateway AZ 3",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 154.76,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway (data processed)"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in the configuration.",
+    "ElastiCache Memcached cluster has 2 nodes of type cache.t4g.small running continuously (730 hours each).",
+    "VPC module with default settings creates 3 NAT gateways (one per AZ) running continuously."
+  ]
+}

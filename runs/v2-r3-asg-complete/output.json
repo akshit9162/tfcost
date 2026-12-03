@@ -1,0 +1,198 @@
+{
+  "run_id": "v2-r3-asg-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.alb.aws_lb.this[0]",
+      "description": "ALB module ex_http listener / application load balancer",
+      "sku": "82M2EADKC2JW45JZ",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "module.complete.aws_autoscaling_group.idc[0]",
+      "description": "Complete ASG instance (t3.micro)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.complete.aws_launch_template.this[0]",
+      "description": "Complete ASG root volume 1 (/dev/xvda, 20 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 20.0,
+      "monthly_usd": 2.2
+    },
+    {
+      "resource": "module.complete.aws_launch_template.this[0]",
+      "description": "Complete ASG root volume 2 (/dev/sda1, 30 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 30.0,
+      "monthly_usd": 3.3
+    },
+    {
+      "resource": "module.mixed_instance.aws_autoscaling_group.this[0]",
+      "description": "Mixed instance ASG instances (4 x t3.micro weighted capacity)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 2920.0,
+      "monthly_usd": 33.288
+    },
+    {
+      "resource": "module.mixed_instance.aws_launch_template.this[0]",
+      "description": "Mixed instance ASG root volume (8 GB gp2 default)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 32.0,
+      "monthly_usd": 3.52
+    },
+    {
+      "resource": "module.warm_pool.aws_autoscaling_group.this[0]",
+      "description": "Warm pool ASG instance (t3.micro)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.warm_pool.aws_launch_template.this[0]",
+      "description": "Warm pool ASG root volume (8 GB gp2 default)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.efa.aws_autoscaling_group.this[0]",
+      "description": "EFA ASG instance (c5n.9xlarge)",
+      "sku": "B5YN5C6UFVHWGRD4",
+      "unit": "Hrs",
+      "unit_price": 2.196,
+      "price_description": "$2.196 per On Demand Linux c5n.9xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 1603.08
+    },
+    {
+      "resource": "module.efa.aws_launch_template.this[0]",
+      "description": "EFA ASG root volume (8 GB gp2 default)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.instance_requirements.aws_autoscaling_group.this[0]",
+      "description": "Instance requirements ASG instance (t3.micro)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.instance_requirements.aws_launch_template.this[0]",
+      "description": "Instance requirements ASG root volume (8 GB gp2 default)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.target_tracking_customized_metrics.aws_autoscaling_group.this[0]",
+      "description": "Target tracking customized metrics ASG instance (t3.micro)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.target_tracking_customized_metrics.aws_launch_template.this[0]",
+      "description": "Target tracking customized metrics ASG root volume (8 GB gp2 default)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.external.aws_autoscaling_group.this[0]",
+      "description": "External ASG instance (t3.micro)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.default.aws_autoscaling_group.this[0]",
+      "description": "Default ASG instance (t3.micro)",
+      "sku": "DXH6X4VVFUT4EUU5",
+      "unit": "Hrs",
+      "unit_price": 0.0114,
+      "price_description": "$0.0114 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.322
+    },
+    {
+      "resource": "module.default.aws_launch_template.this[0]",
+      "description": "Default ASG root volume (8 GB gp2 default)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "aws_launch_template.this[0]",
+      "description": "External launch template standalone resource",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 1719.0,
+  "usage_based": [
+    "aws_sqs_queue.this",
+    "module.alb (data processed)"
+  ],
+  "assumptions": [
+    "All modules and examples under repo/examples/complete are evaluated. Region is eu-west-1.",
+    "Continuous running resources (ALB, ASGs with desired_capacity >= 1) are priced for 730 hours/month.",
+    "EBS volumes are priced at $0.11 per GB-month (gp2).",
+    "Usage-based costs (data processed by ALB, S3 storage, etc.) are excluded or treated as $0."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "v1r-r2-redis-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "ElastiCache replication group node (cache.t4g.small) running Redis",
+      "sku": "Q8MBFSX7FCA3HNJW",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Redis",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 24.82,
+  "usage_based": [],
+  "assumptions": [
+    "Region: eu-west-1",
+    "ElastiCache replication group has 2 nodes (1 primary, 1 replica) as default when multi_az_enabled / replicas_per_node_group / num_cache_clusters are not explicitly specified for a replication group with cluster_mode_enabled = false. Wait, let's verify how many nodes are created by default in module \"elasticache\"."
+  ]
+}

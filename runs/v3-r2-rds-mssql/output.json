@@ -1,0 +1,38 @@
+{
+  "run_id": "v3-r2-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t3.large Single-AZ instance hour running SQL Server Express (LI)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp2 storage running SQL Server",
+      "sku": "AV4QG5PAH6U7SB8W",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-month of provisioned gp2 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "aws_cloudwatch_log_group.this",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]"
+  ],
+  "assumptions": [
+    "AWS Directory Service (MicrosoftAD Standard edition) and CloudWatch log groups are usage-based or fixed components not directly priced via fixed standard on-demand instance pricing tables in this database.",
+    "RDS instance runs db.t3.large with SQL Server Express (License Included) in eu-west-1.",
+    "Allocated storage is 20 GB gp2."
+  ]
+}

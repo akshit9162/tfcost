@@ -1,0 +1,26 @@
+{
+  "run_id": "v2-r3-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "RDS db.r8g.large Single-AZ instance hour running PostgreSQL",
+      "sku": "GJ78R8KNHCZ7Q4AF",
+      "unit": "Hrs",
+      "unit_price": 0.268,
+      "price_description": "USD 0.268 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 195.64
+    }
+  ],
+  "total_monthly_usd": 195.64,
+  "usage_based": [
+    "module.aurora.aws_appautoscaling_target.this",
+    "module.aurora.aws_appautoscaling_policy.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 based on local.region in examples/autoscaling/main.tf",
+    "Aurora cluster has 1 instance specified in instances = { 1 = {} }, plus autoscaling min_capacity = 1 (meaning 1 base instance, autoscaling instances are usage-based or scaling limits, so we price the 1 specified instance for 730 hours)."
+  ]
+}

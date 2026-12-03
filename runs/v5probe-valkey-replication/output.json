@@ -1,0 +1,24 @@
+{
+  "run_id": "v5probe-valkey-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "Valkey cache node cache.t4g.small",
+      "sku": "XH66JG3FWE9KJJZP",
+      "unit": "Hrs",
+      "unit_price": 0.0272,
+      "price_description": "$0.0272 per T4G Small Cache node-hour (or partial hour) running Valkey",
+      "quantity": 730.0,
+      "monthly_usd": 19.856
+    }
+  ],
+  "total_monthly_usd": 19.86,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "ElastiCache replication group creates 1 primary node (cache.t4g.small) running Valkey with engine version 7.2.",
+    "VPC and VPC module resources (such as VPC, subnets, route tables, internet gateway) have $0 fixed cost on AWS."
+  ]
+}

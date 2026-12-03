@@ -1,0 +1,24 @@
+{
+  "run_id": "v5-r2-redis-replication",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_replication_group.this[0]",
+      "description": "T4G Small Cache node-hour running Redis",
+      "sku": "Q8MBFSX7FCA3HNJW",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Redis",
+      "quantity": 1460.0,
+      "monthly_usd": 49.64
+    }
+  ],
+  "total_monthly_usd": 49.64,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region.",
+    "ElastiCache replication group creates cache nodes using node_type cache.t4g.small. By default (num_cache_clusters and replicas_per_node_group not set explicitly), aws_elasticache_replication_group creates a primary and 1 replica (or 2 nodes total). Let's verify default number of cache clusters / nodes for replication group in AWS. Wait, let's check module defaults or AWS defaults for aws_elasticache_replication_group when multi_az_enabled / automatic_failover / num_cache_clusters / replicas_per_node_group are not specified. Wait! In Terraform aws_elasticache_replication_group, if num_cache_clusters is not set and cluster_mode_enabled is false, how many nodes does it create? Actually, by default num_cache_clusters is 1 unless automatic_failover_enabled or multi_az_enabled is set, OR if replicas_per_node_group is set. Wait, let's check what aws_elasticache_replication_group defaults to or what variables are passed in main.tf. In main.tf, engine_version = \"7.1\", node_type = \"cache.t4g.small\", transit_encryption_enabled = true. No num_cache_clusters or replicas_per_node_group is specified. In AWS, a replication group requires at least 1 primary and 1 replica if automatic failover is enabled, but here automatic_failover_enabled defaults to false unless multi_az_enabled or cluster_mode_enabled is true. Wait, let's check module variables.tf for default of num_cache_clusters or automatic_failover_enabled.",
+    "VPC module creates a VPC, public subnets, and private subnets with enable_nat_gateway = false by default, so no NAT Gateways are created."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "run_id": "v1r-r3-aurora-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL instance 1 (db.r8g.2xlarge)",
+      "sku": "8UFWFQDDDKSR8KYT",
+      "unit": "Hrs",
+      "unit_price": 1.216,
+      "price_description": "USD 1.216 per RDS db.r8g.2xlarge Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 887.68
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"2\"]",
+      "description": "Aurora PostgreSQL instance 2 (db.r8g.2xlarge, static-member-1)",
+      "sku": "8UFWFQDDDKSR8KYT",
+      "unit": "Hrs",
+      "unit_price": 1.216,
+      "price_description": "USD 1.216 per RDS db.r8g.2xlarge Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 887.68
+    },
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"3\"]",
+      "description": "Aurora PostgreSQL instance 3 (db.r8g.large, excluded-member-1)",
+      "sku": "W4RUJ4R2E5A3JEKT",
+      "unit": "Hrs",
+      "unit_price": 0.304,
+      "price_description": "USD 0.304 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 221.92
+    }
+  ],
+  "total_monthly_usd": 1997.28,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0] (storage)",
+    "module.vpc.aws_vpc.this[0]",
+    "module.kms.aws_kms_key.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 (from local.region in examples/postgresql/main.tf).",
+    "Aurora cluster has 3 instances: two db.r8g.2xlarge and one db.r8g.large running Aurora PostgreSQL with Single-AZ deployment.",
+    "Storage type is aurora-iopt1 (I/O-Optimized), priced at $0.248 per GB-month for consumed storage (Aurora PostgreSQL). Note: allocated_storage is not explicitly set in the module call, defaulting to usage_based or 0 GB if none provisioned, but Aurora standard/iopt1 storage is usage-based (consumed storage), so storage GB-month is usage-based and priced at $0.",
+    "Cluster activity stream KMS key and cloudwatch log groups are created. Cloudwatch log groups and KMS keys have no fixed monthly cost in our estimation rules (or are usage-based)."
+  ]
+}

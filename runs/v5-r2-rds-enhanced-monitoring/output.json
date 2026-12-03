@@ -1,0 +1,42 @@
+{
+  "run_id": "v5-r2-rds-enhanced-monitoring",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running MySQL",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp2 storage for Multi-AZ MySQL deployment",
+      "sku": "9BUS74XYTW35ZE9Q",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running MySQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    }
+  ],
+  "total_monthly_usd": 207.27,
+  "usage_based": [
+    "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"audit\"]",
+    "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"general\"]",
+    "module.db.module.db_instance.aws_iam_role.enhanced_monitoring[0]",
+    "aws_iam_role.rds_enhanced_monitoring",
+    "module.vpc.aws_vpc.this[0]",
+    "module.security_group.aws_security_group.this[0]"
+  ],
+  "assumptions": [
+    "Region: eu-west-1",
+    "RDS instance class: db.t4g.large, Multi-AZ, MySQL engine",
+    "Allocated storage: 20 GB gp2 (default storage_type)",
+    "VPC, security group, and IAM roles/cloudwatch log groups have zero hourly cost"
+  ]
+}

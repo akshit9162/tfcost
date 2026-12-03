@@ -1,0 +1,79 @@
+{
+  "run_id": "v5-r3-alb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "aws_instance.this",
+      "description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.other",
+      "description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    },
+    {
+      "resource": "module.alb.aws_lb.this[0]",
+      "description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "sku": "82M2EADKC2JW45JZ",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Application LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    }
+  ],
+  "total_monthly_usd": 28.48,
+  "usage_based": [
+    "module.alb.aws_lb_listener.this",
+    "module.alb.aws_lb_listener_rule.this",
+    "module.alb.aws_lb_target_group.this",
+    "module.alb.aws_route53_record.this",
+    "module.acm.aws_acm_certificate.this",
+    "module.wildcard_cert.aws_acm_certificate.this",
+    "module.log_bucket.aws_s3_bucket.this",
+    "aws_cognito_user_pool.this",
+    "module.lambda_with_allowed_triggers.aws_lambda_function.this",
+    "module.lambda_without_allowed_triggers.aws_lambda_function.this",
+    "module.vpc.aws_vpc.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "t3.nano instances (aws_instance.this and aws_instance.other) run continuously (730 hours/month).",
+    "Default 8 GB gp2 root volume for each t3.nano instance.",
+    "Application Load Balancer (module.alb) runs continuously (730 hours/month).",
+    "Route53 hosted zone queries and Cognito monthly active users are usage-based / free tier / zero fixed cost.",
+    "ACM certificates, S3 log bucket storage, and Lambda requests are usage-based / zero fixed cost."
+  ]
+}

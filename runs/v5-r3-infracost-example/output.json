@@ -1,0 +1,37 @@
+{
+  "run_id": "v5-r3-infracost-example",
+  "status": "ok",
+  "region": "us-east-1",
+  "lines": [
+    {
+      "resource": "aws_instance.my_web_app",
+      "description": "m3.xlarge instance running Linux / Shared tenancy",
+      "sku": "A83EBS2T67UP72G2",
+      "unit": "Hrs",
+      "unit_price": 0.266,
+      "price_description": "$0.266 per On Demand Linux m3.xlarge Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 194.18
+    },
+    {
+      "resource": "aws_instance.my_web_app",
+      "description": "1000 GB gp2 root volume storage",
+      "sku": "HY3BZPP2B6K8MSJF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Northern Virginia)",
+      "quantity": 1000.0,
+      "monthly_usd": 100.0
+    }
+  ],
+  "total_monthly_usd": 294.18,
+  "usage_based": [
+    "aws_lambda_function.my_hello_world"
+  ],
+  "assumptions": [
+    "AWS region us-east-1",
+    "EC2 instance m3.xlarge runs continuously (730 hours)",
+    "Root block device defaults to gp2 storage (1000 GB) running continuously",
+    "Lambda function has no fixed hourly charge (usage-based invocations), so it is placed in usage_based"
+  ]
+}

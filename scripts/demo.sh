@@ -71,13 +71,15 @@ say "The most common data problem in the logs: 70 of 263 price queries returned 
 show empty v3-eks-managed-ng
 next
 
-title "Phase 2 · did it help?"
-sed -n '/^| | v1r/,/^| passed/p' docs/DESIGN.md
-say "After an empty result, the next query finds prices 69% of the time, up from 42. The longest streak of empty queries fell from 17 to 6."
+title "Phase 2 · did it help?   (3 rounds per version, same 29 cases, model and route)"
+uv run --quiet python scripts/compare.py v1r=v1r,v1r-r2,v1r-r3 v2=v2,v2-r2,v2-r3 v3=v3,v3-r2,v3-r3 \
+  | head -5 | grep -v -- '---' | cut -d'|' -f2,4,7,9,10 | column -t -s'|'
+say "Each version ran three times, because one round swings by up to five cases. The fix took broken queries to zero in every round. With the feature, the next query after an empty one finds prices 72% of the time instead of 46%, and the worst round with it beats the best round without it."
 next
 
-# ---------------------------------------------------------------- 2:40 scorecard
-title "Scorecard"
-for r in v1 v1r v2 v3; do head -1 "results/$r.md"; done
-say "Pass rate: 15 of 29 before and after. Two runs that differ only by a fix the model never sees scored 15 and 12, so three cases is noise; I judge each change on the metric it targets. What's left is reasoning, like treating VPC endpoints as free. That's next."
+title "Scorecard · what still fails"
+echo "cases that failed in all 12 rounds (3 per version):"; echo
+uv run --quiet python scripts/compare.py v1r=v1r,v1r-r2,v1r-r3 v2=v2,v2-r2,v2-r3 v3=v3,v3-r2,v3-r3 v5=v5,v5-r2,v5-r3 \
+  | sed -n '/per case/,$p' | grep -E '^case|0/3 +0/3 +0/3 +0/3'
+say "The pass rate stays around 14 of 29. These nine cases fail in all twelve rounds: reasoning errors, like counting what a module creates or treating VPC endpoints as free. I tried prompt rules for two of them; one was ignored, one helped only sometimes, so I didn't ship them. Next is moving those counts into code, and a held-out set of repos before tuning anything else."
 next

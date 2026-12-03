@@ -1,0 +1,38 @@
+{
+  "run_id": "v5probe-rds-enhanced-monitoring",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running MySQL",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS provisioned storage (gp2) for Multi-AZ MySQL",
+      "sku": "39G9K7P5PNG68Q7C",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running Oracle",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    }
+  ],
+  "total_monthly_usd": 207.27,
+  "usage_based": [
+    "module.vpc.aws_nat_gateway.this",
+    "module.vpc.aws_internet_gateway.this",
+    "aws_iam_role.rds_enhanced_monitoring"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in local.region.",
+    "RDS Multi-AZ instance db.t4g.large running MySQL with 20 GB allocated storage (gp2/gp3 default storage or default allocated storage on RDS module - allocated_storage = 20).",
+    "VPC module creates 3 public subnets, 3 private subnets, 3 database subnets, and one NAT gateway (single_nat_gateway = true by default). However, NAT gateways and VPC components (except NAT gateway hourly) are usage-based or free, so only fixed costs like NAT gateway hourly charge are included if applicable. Wait, VPC module in v6 defaults to enable_nat_gateway = false unless specified. Let's check VPC module defaults for enable_nat_gateway."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "v5-r3-rds-mysql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running MySQL for module.db.module.db_instance.aws_db_instance.this[0]",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage (Multi-AZ) for module.db.module.db_instance.aws_db_instance.this[0]",
+      "sku": "9BUS74XYTW35ZE9Q",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running MySQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.06
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour running MySQL for module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "sku": "VPWMPTSW8P9N52MX",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage (Single-AZ) for module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "sku": "VYTC4NSAASCDGC5K",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running MySQL",
+      "quantity": 200.0,
+      "monthly_usd": 25.4
+    }
+  ],
+  "total_monthly_usd": 333.41,
+  "usage_based": [
+    "module.db.module.db_instance.aws_cloudwatch_log_group.this[\"general\"]",
+    "module.db.aws_secretsmanager_secret_rotation.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Database instances use db.t4g.large running MySQL with default gp2 storage.",
+    "Module `db` creates a Multi-AZ DB instance with 20 GB allocated storage, module `db_default` creates a Single-AZ DB instance with 200 GB allocated storage, and module `db_disabled` creates no DB instance (`create_db_instance = false`).",
+    "VPC and Security Group modules deploy non-billable resources (security groups, VPC, subnets, route tables, internet gateways)."
+  ]
+}

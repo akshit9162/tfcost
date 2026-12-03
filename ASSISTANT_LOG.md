@@ -32,3 +32,9 @@ Each entry: what it did, what was wrong, how it was caught.
   before the first eval; v1 hit 500 requests/day after 22 of 29 cases.
 - 2026-12-02 · README.md · The run example used a full commit SHA the assistant made up from the
   first 12 characters it had seen. Caught by checking it against cases/cases.jsonl before release.
+- 2026-12-03 · agent.py (v4) · The assistant wrote the NAT-count rule without the module's
+  `enable_nat_gateway` condition. The v4 scorecard caught it: nlb-complete and valkey-replication
+  priced three NAT gateways that are never deployed (+1345% and +529%). Fixed in v5.
+- 2026-12-03 · agent.py (v4) · The assistant expected a prompt rule to make the model price RDS
+  Extended Support. The model overrode it in every run ("Extended support is not billed because
+  engine version is 8.0"). Dropped in v5; facts the model disputes need to live in code or data.

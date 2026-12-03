@@ -1,0 +1,51 @@
+{
+  "run_id": "v5-r3-nlb-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.nlb.aws_lb.this[0]",
+      "description": "Network Load Balancer (eu-west-1)",
+      "sku": "K4DYPUFCZD7G382S",
+      "unit": "Hrs",
+      "unit_price": 0.0252,
+      "price_description": "$0.0252 per Network LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.396
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "EC2 instance (t3.nano)",
+      "sku": "KG2342MUYQD6T4BK",
+      "unit": "Hrs",
+      "unit_price": 0.0057,
+      "price_description": "$0.0057 per On Demand Linux t3.nano Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 4.161
+    },
+    {
+      "resource": "aws_instance.this",
+      "description": "Root EBS volume (8 GB gp2)",
+      "sku": "GDX844Q9TQAG2YZ2",
+      "unit": "GB-Mo",
+      "unit_price": 0.11,
+      "price_description": "$0.11 per GB-month of General Purpose SSD (gp2) provisioned storage - EU (Ireland)",
+      "quantity": 8.0,
+      "monthly_usd": 0.88
+    }
+  ],
+  "total_monthly_usd": 23.44,
+  "usage_based": [
+    "module.nlb.aws_lb.this[0] (LCU / data transfer)",
+    "aws_eip.this",
+    "module.log_bucket.aws_s3_bucket.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Network Load Balancer runs continuously (730 hours).",
+    "EC2 instance (t3.nano) runs continuously (730 hours) with default 8 GB gp2 root volume.",
+    "VPC module does not create NAT Gateways by default (enable_nat_gateway = false), so 0 NAT Gateways are charged.",
+    "Elastic IPs (3) are free while attached to running instances/NLB.",
+    "S3 storage, data processing, and request costs are usage-based and excluded."
+  ]
+}

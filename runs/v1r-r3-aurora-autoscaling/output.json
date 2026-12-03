@@ -1,0 +1,56 @@
+{
+  "run_id": "v1r-r3-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL instance db.r8g.large Single-AZ",
+      "sku": "GJ78R8KNHCZ7Q4AF",
+      "unit": "Hrs",
+      "unit_price": 0.268,
+      "price_description": "USD 0.268 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 195.64
+    }
+  ],
+  "total_monthly_usd": 195.64,
+  "usage_based": [
+    "module.aurora.aws_appautoscaling_target.this[0]",
+    "module.aurora.aws_appautoscaling_policy.this[0]",
+    "module.aurora.aws_cloudwatch_log_group.this[\"postgresql\"]",
+    "module.aurora.aws_db_subnet_group.this[0]",
+    "module.aurora.aws_iam_role.rds_enhanced_monitoring[0]",
+    "module.aurora.aws_rds_cluster.this[0]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route.public_internet_gateway[0]",
+    "module.vpc.aws_route_table.private[0]",
+    "module.vpc.aws_route_table.private[1]",
+    "module.vpc.aws_route_table.private[2]",
+    "module.vpc.aws_route_table.public[0]",
+    "module.vpc.aws_route_table_association.database[0]",
+    "module.vpc.aws_route_table_association.database[1]",
+    "module.vpc.aws_route_table_association.database[2]",
+    "module.vpc.aws_route_table_association.private[0]",
+    "module.vpc.aws_route_table_association.private[1]",
+    "module.vpc.aws_route_table_association.private[2]",
+    "module.vpc.aws_route_table_association.public[0]",
+    "module.vpc.aws_route_table_association.public[1]",
+    "module.vpc.aws_route_table_association.public[2]",
+    "module.vpc.aws_subnet.database[0]",
+    "module.vpc.aws_subnet.database[1]",
+    "module.vpc.aws_subnet.database[2]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]",
+    "module.vpc.aws_vpc.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Aurora cluster instance class is db.r8g.large running PostgreSQL with 1 instance in instances configuration (autoscaling max/min applies to read replicas, but let's check if autoscaling adds instances or if only 1 instance is provisioned at apply time).",
+    "Wait, instances = { 1 = {} } means 1 instance is provisioned initially. Autoscaling is enabled with min_capacity = 1, max_capacity = 5. In Terraform, aws_rds_cluster_instance has count based on var.instances, so 1 instance is created."
+  ]
+}

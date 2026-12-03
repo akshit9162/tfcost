@@ -1,0 +1,35 @@
+{
+  "run_id": "v5-r3-learn-rds",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_db_instance.education",
+      "description": "db.t3.micro Single-AZ instance hour running PostgreSQL",
+      "sku": "FGFQT92QQRRPUS26",
+      "unit": "Hrs",
+      "unit_price": 0.018,
+      "price_description": "USD 0.018 per db.t3.micro Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 13.14
+    },
+    {
+      "resource": "aws_db_instance.education",
+      "description": "5 GB provisioned gp2 storage running PostgreSQL",
+      "sku": "2KS92YCZ9CESPECM",
+      "unit": "GB-Mo",
+      "unit_price": 0.115,
+      "price_description": "$0.115 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 5.0,
+      "monthly_usd": 0.575
+    }
+  ],
+  "total_monthly_usd": 13.71,
+  "usage_based": [],
+  "assumptions": [
+    "Region is us-east-2 (configured via variable default).",
+    "RDS instance aws_db_instance.education uses Single-AZ deployment (default for db_instance unless multi_az = true).",
+    "RDS storage aws_db_instance.education uses 5 GB of gp2 storage (default storage type when not specified is gp2).",
+    "VPC module does not create NAT gateways or VPN gateways by default (enable_nat_gateway = false), so no hourly NAT gateway costs."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "v1r-r2-learn-eks",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.eks.aws_eks_cluster.this[0]",
+      "description": "EKS cluster usage",
+      "sku": "SQ9N99HNC768KCKN",
+      "unit": "Hours",
+      "unit_price": 0.1,
+      "price_description": "Amazon EKS cluster usage in US East (Ohio)",
+      "quantity": 730.0,
+      "monthly_usd": 73.0
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway",
+      "sku": "KPH3PGCFH22YZ8QT",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"one\"]",
+      "description": "EKS managed node group one (t3.small)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 30.368
+    },
+    {
+      "resource": "module.eks.aws_eks_node_group.this[\"two\"]",
+      "description": "EKS managed node group two (t3.small)",
+      "sku": "BQPEB7HYTVEZPKJW",
+      "unit": "Hrs",
+      "unit_price": 0.0208,
+      "price_description": "$0.0208 per On Demand Linux t3.small Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 15.184
+    }
+  ],
+  "total_monthly_usd": 151.4,
+  "usage_based": [
+    "module.vpc.aws_eip.nat[0]"
+  ],
+  "assumptions": [
+    "Region is us-east-2 as defined by default variable.",
+    "EKS managed node group 'one' has desired_size = 2 instances of t3.small running continuously (730 hours).",
+    "EKS managed node group 'two' has desired_size = 1 instance of t3.small running continuously (730 hours).",
+    "EKS cluster management fee applies continuously (730 hours).",
+    "Single NAT Gateway enabled in VPC (single_nat_gateway = true), running continuously (730 hours)."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "run_id": "v2-r2-rds-mssql",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS DB Instance (Single-AZ, db.t3.large, SQL Server Express)",
+      "sku": "GUVU4JMCS6VDWT87",
+      "unit": "Hrs",
+      "unit_price": 0.173,
+      "price_description": "USD 0.173 per db.t3.large Single-AZ instance hour (or partial hour) running SQL Server Exp (LI)",
+      "quantity": 730.0,
+      "monthly_usd": 126.29
+    },
+    {
+      "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS storage (gp2)",
+      "sku": "AV4QG5PAH6U7SB8W",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "USD 0.127 per GB-month of provisioned gp2 storage running SQL Server",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 128.83,
+  "usage_based": [
+    "aws_directory_service_directory.demo",
+    "aws_iam_role.rds_ad_auth",
+    "aws_iam_role_policy_attachment.rds_directory_services",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public",
+    "module.vpc.aws_subnet.private",
+    "module.vpc.aws_subnet.database",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route_table.public[0]",
+    "module.vpc.aws_route_table.private",
+    "module.vpc.aws_route_table.database[0]",
+    "module.vpc.aws_route.public_internet_gateway[0]",
+    "module.vpc.aws_route_table_association.public",
+    "module.vpc.aws_route_table_association.private",
+    "module.vpc.aws_route_table_association.database",
+    "module.vpc.aws_db_subnet_group.database[0]",
+    "module.security_group.aws_security_group.this[0]",
+    "module.security_group.aws_security_group_rule.ingress_with_cidr_blocks",
+    "module.security_group.aws_security_group_rule.egress_with_source_security_group_id",
+    "module.db.aws_cloudwatch_log_group.this",
+    "module.db.aws_iam_role.enhanced_monitoring[0]",
+    "module.db.aws_iam_role_policy_attachment.enhanced_monitoring[0]",
+    "module.db_disabled.aws_db_instance.this",
+    "module.db_automated_backups_replication.aws_rds_automated_backups_replication.this[0]"
+  ],
+  "assumptions": [
+    "RDS SQL Server Express db.t3.large instance runs continuously (730 hours/month) in Single-AZ mode with license-included model in eu-west-1.",
+    "RDS allocated storage is 20 GB of gp2 storage.",
+    "AWS Directory Service (MicrosoftAD Standard edition) is priced as usage-based/unsupported by pricing table or $0 fixed component.",
+    "VPC, Security Groups, IAM roles, and CloudWatch Log groups (if not usage-based) have $0 fixed cost or are usage-based."
+  ]
+}

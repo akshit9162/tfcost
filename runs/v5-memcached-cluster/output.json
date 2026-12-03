@@ -1,0 +1,34 @@
+{
+  "run_id": "v5-memcached-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache Memcached node 1",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    },
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache Memcached node 2",
+      "sku": "YBB9585747WU6BFV",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Memcached",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 49.64,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 as defined in local.region.",
+    "ElastiCache cluster uses 2 nodes of type cache.t4g.small running Memcached, each running 730 hours per month.",
+    "VPC module resources (subnets, internet gateway, route tables, etc.) are free of fixed hourly charges (NAT gateways are not enabled by default in terraform-aws-modules/vpc)."
+  ]
+}

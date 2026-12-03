@@ -1,0 +1,36 @@
+{
+  "run_id": "v1r-r3-rds-enhanced-monitoring",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance running MySQL",
+      "sku": "EV2VEZENYFD25REX",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MySQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS gp2 storage for Multi-AZ deployment",
+      "sku": "9BUS74XYTW35ZE9Q",
+      "unit": "GB-Mo",
+      "unit_price": 0.253,
+      "price_description": "$0.253 per GB-month of provisioned gp2 storage for Multi-AZ deployments running MySQL",
+      "quantity": 40.0,
+      "monthly_usd": 10.12
+    }
+  ],
+  "total_monthly_usd": 212.33,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 as defined in locals.region.",
+    "RDS instance class is db.t4g.large, MySQL engine, Multi-AZ deployment (2 nodes), running 730 hours per month.",
+    "RDS storage is 20 GB gp2 storage (default storage type when not specified), Multi-AZ (which doubles storage for Multi-AZ deployments, so 40 GB-months total).",
+    "VPC module, Security Group module, IAM roles/policies, and CloudWatch log groups have no fixed hourly infrastructure cost.",
+    "Performance Insights and Enhanced Monitoring do not add extra hourly resource charges beyond the base RDS instance and storage."
+  ]
+}

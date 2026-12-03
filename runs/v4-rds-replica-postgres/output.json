@@ -1,0 +1,56 @@
+{
+  "run_id": "v4-rds-replica-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.master.aws_db_instance.this[0]",
+      "description": "Master RDS instance (Multi-AZ, db.t4g.large)",
+      "sku": "9W28YHNSSG3CFYS3",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running MariaDB",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.master.aws_db_instance.this[0]",
+      "description": "Master RDS storage (20 GB gp2)",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    },
+    {
+      "resource": "module.replica.aws_db_instance.this[0]",
+      "description": "Replica RDS instance (Single-AZ, db.t4g.large)",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.replica.aws_db_instance.this[0]",
+      "description": "Replica RDS storage (20 GB gp2)",
+      "sku": "H35JZY6XTTK5S9ZT",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 308.03,
+  "usage_based": [],
+  "assumptions": [
+    "Region is eu-west-1 as defined in locals.",
+    "Master DB is multi_az = true, running db.t4g.large PostgreSQL instance (730 hours).",
+    "Master DB storage is 20 GB gp2 (default storage type when not specified in module call).",
+    "Replica DB is multi_az = false, running db.t4g.large PostgreSQL instance (730 hours).",
+    "Replica DB storage is 20 GB gp2."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "run_id": "v5-learn-variables",
+  "status": "ok",
+  "region": "us-west-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instances.aws_instance.app[0]",
+      "description": "2 x t2.micro EC2 instances running continuously",
+      "sku": "N4D3MGNKSH7Q9KT3",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 1460.0,
+      "monthly_usd": 16.936
+    },
+    {
+      "resource": "module.ec2_instances.aws_instance.app[0]",
+      "description": "Root storage (8 GB gp2) for instance 0",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.ec2_instances.aws_instance.app[1]",
+      "description": "Root storage (8 GB gp2) for instance 1",
+      "sku": "AUJG8J97AVK3PF8K",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US West (Oregon)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway 1 (AZ 1) running continuously",
+      "sku": "44T683R45QPT8RYQ",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "NAT Gateway 2 (AZ 2) running continuously",
+      "sku": "44T683R45QPT8RYQ",
+      "unit": "Hrs",
+      "unit_price": 0.045,
+      "price_description": "$0.045 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 32.85
+    },
+    {
+      "resource": "module.elb_http.aws_elb.this[0]",
+      "description": "Classic Load Balancer running continuously",
+      "sku": "S48XYQETHNMZB9HQ",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    }
+  ],
+  "total_monthly_usd": 102.49,
+  "usage_based": [
+    "module.vpc.aws_eip.nat[*]', 'Data processed by NAT gateways', 'Data processed by Classic Load Balancer"
+  ],
+  "assumptions": [
+    "AWS region is us-west-2 as specified in the provider block.",
+    "VPC module (terraform-aws-modules/vpc/aws v5.7.0) with enable_nat_gateway = true and single_nat_gateway = false (default) creates 2 NAT gateways (one per private subnet / AZ).",
+    "Each NAT gateway runs 730 hours/month.",
+    "Classic Load Balancer module (terraform-aws-modules/elb/aws v4.0.1) creates 1 Classic Load Balancer running 730 hours/month.",
+    "EC2 instances module creates 2 t2.micro instances running 730 hours/month.",
+    "Each EC2 instance defaults to an 8 GB gp2 root volume running 730 hours/month.",
+    "Data processed by NAT gateway, Classic LoadBalancer data processed, and EC2 user data / requests are usage-based and excluded."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "v4-redis-cluster",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.elasticache.aws_elasticache_cluster.this[0]",
+      "description": "ElastiCache cluster node (cache.t4g.small) running Redis",
+      "sku": "Q8MBFSX7FCA3HNJW",
+      "unit": "Hrs",
+      "unit_price": 0.034,
+      "price_description": "$0.034 per T4G Small Cache node-hour (or partial hour) running Redis",
+      "quantity": 730.0,
+      "monthly_usd": 24.82
+    }
+  ],
+  "total_monthly_usd": 24.82,
+  "usage_based": [
+    "module.vpc.aws_vpc.this[0]",
+    "module.elasticache.aws_security_group.this[0]",
+    "module.elasticache.aws_vpc_security_group_ingress_rule.ingress-self-redis",
+    "module.elasticache.aws_elasticache_subnet_group.this[0]",
+    "module.elasticache.aws_parameter_group.this[0]",
+    "module.elasticache.random_id.this[0]",
+    "module.vpc.aws_internet_gateway.this[0]",
+    "module.vpc.aws_route.public_internet_gateway[0]",
+    "module.vpc.aws_route_table.public[0]",
+    "module.vpc.aws_route_table.private[0]",
+    "module.vpc.aws_route_table_association.public[0]",
+    "module.vpc.aws_route_table_association.private[0]",
+    "module.vpc.aws_subnet.private[0]",
+    "module.vpc.aws_subnet.private[1]",
+    "module.vpc.aws_subnet.private[2]",
+    "module.vpc.aws_subnet.public[0]",
+    "module.vpc.aws_subnet.public[1]",
+    "module.vpc.aws_subnet.public[2]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 based on local.region in main.tf.",
+    "ElastiCache cluster module creates 1 cache node (cache.t4g.small) since create_cluster = true and num_cache_nodes defaults to 1.",
+    "VPC module creates 3 private subnets, 3 public subnets, but no NAT gateways because enable_nat_gateway is false by default in terraform-aws-modules/vpc/aws."
+  ]
+}

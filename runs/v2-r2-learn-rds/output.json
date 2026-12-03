@@ -1,0 +1,33 @@
+{
+  "run_id": "v2-r2-learn-rds",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_db_instance.education",
+      "description": "RDS db.t3.micro Single-AZ PostgreSQL instance hour",
+      "sku": "FGFQT92QQRRPUS26",
+      "unit": "Hrs",
+      "unit_price": 0.018,
+      "price_description": "USD 0.018 per db.t3.micro Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 13.14
+    },
+    {
+      "resource": "aws_db_instance.education",
+      "description": "RDS 5 GB gp2 storage running PostgreSQL",
+      "sku": "2KS92YCZ9CESPECM",
+      "unit": "GB-Mo",
+      "unit_price": 0.115,
+      "price_description": "$0.115 per GB-month of provisioned gp2 storage running PostgreSQL",
+      "quantity": 5.0,
+      "monthly_usd": 0.575
+    }
+  ],
+  "total_monthly_usd": 13.71,
+  "usage_based": [],
+  "assumptions": [
+    "Region is us-east-2 as specified by var.region default",
+    "RDS database instance class is db.t3.micro, engine is PostgreSQL, deployment is Single-AZ (default), storage is 5 GB gp2 (default for aws_db_instance if not specified or specified as 5)"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "run_id": "v1r-r3-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT gateway hour",
+      "sku": "EQKFCWWHPDRFVY6T",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "Hourly charge for Regional NAT Gateways",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 35.04,
+  "usage_based": [
+    "module.vpc_endpoints.aws_vpc_endpoint.this",
+    "module.vpc_endpoints_existing_sg.aws_vpc_endpoint.this",
+    "module.vpc.aws_vpn_gateway.this[0]",
+    "module.vpc.aws_internet_gateway.this[0]"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as defined in local.region.",
+    "1 NAT Gateway is running continuously (730 hours) for the month.",
+    "VPC interface endpoints, gateway endpoints, internet gateways, route tables, subnets, VPN gateways, customer gateways, security groups, and DHCP options have no fixed hourly charges or are usage-based."
+  ]
+}

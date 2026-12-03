@@ -1,0 +1,42 @@
+{
+  "run_id": "v4-cloudposse-ec2",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "module.ec2_instance.aws_instance.default[0]",
+      "description": "EC2 instance t3.micro",
+      "sku": "J8F5Q9BVHKTDD4YC",
+      "unit": "Hrs",
+      "unit_price": 0.0104,
+      "price_description": "$0.0104 per On Demand Linux t3.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 7.592
+    },
+    {
+      "resource": "module.ec2_instance.aws_instance.default[0]",
+      "description": "Root EBS volume (10 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 10.0,
+      "monthly_usd": 1.0
+    }
+  ],
+  "total_monthly_usd": 8.59,
+  "usage_based": [
+    "module.vpc (NAT gateways, load balancers, data transfer)",
+    "module.subnets",
+    "module.aws_key_pair",
+    "module.ec2_instance.aws_iam_role.default",
+    "module.ec2_instance.aws_iam_instance_profile.default"
+  ],
+  "assumptions": [
+    "Region is us-east-2 (from fixtures.us-east-2.tfvars)",
+    "Instance type is t3.micro running Linux with Shared tenancy (no license required, pre_installed_sw NA)",
+    "Root volume size is default 10 GB gp2",
+    "Additional EBS volume count is 0 (ebs_volume_count default 0)",
+    "Elastic IP address allocation is not created (assign_eip_address = false in fixtures.us-east-2.tfvars)"
+  ]
+}

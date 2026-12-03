@@ -1,0 +1,36 @@
+{
+  "run_id": "v5-r3-vpc-complete",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "NAT Gateway hour",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 35.04,
+  "usage_based": [
+    "module.vpc.aws_eip.nat[0]",
+    "module.vpc_endpoints.aws_vpc_endpoint.this",
+    "module.vpc_endpoints_existing_sg.aws_vpc_endpoint.this",
+    "module.vpc.aws_vpc.this[0]",
+    "module.vpc.aws_subnet.public",
+    "module.vpc.aws_subnet.private",
+    "module.vpc.aws_subnet.database",
+    "module.vpc.aws_subnet.elasticache",
+    "module.vpc.aws_subnet.redshift",
+    "module.vpc.aws_subnet.intra"
+  ],
+  "assumptions": [
+    "Region is eu-west-1 as specified in repo/examples/complete/main.tf",
+    "Single NAT gateway is deployed (single_nat_gateway = true), running continuously (730 hours)",
+    "VPC endpoints and security groups have zero fixed hourly cost in AWS (usage-based or free)",
+    "Supporting RDS security group and other IAM/route/subnet/VPC resources have no fixed hourly cost"
+  ]
+}

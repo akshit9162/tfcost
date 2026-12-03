@@ -1,0 +1,57 @@
+{
+  "run_id": "v5-r2-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "RDS Aurora cluster instance db.r8g.large running PostgreSQL Single-AZ",
+      "sku": "GJ78R8KNHCZ7Q4AF",
+      "unit": "Hrs",
+      "unit_price": 0.268,
+      "price_description": "USD 0.268 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 195.64
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[0]",
+      "description": "Regional NAT Gateway in AZ 1",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[1]",
+      "description": "Regional NAT Gateway in AZ 2",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    },
+    {
+      "resource": "module.vpc.aws_nat_gateway.this[2]",
+      "description": "Regional NAT Gateway in AZ 3",
+      "sku": "KFNSSCHWD43WZK2R",
+      "unit": "Hrs",
+      "unit_price": 0.048,
+      "price_description": "$0.048 per NAT Gateway Hour",
+      "quantity": 730.0,
+      "monthly_usd": 35.04
+    }
+  ],
+  "total_monthly_usd": 300.76,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0] (Aurora consumed storage)",
+    "NAT Gateway data processed"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Aurora cluster instance class is db.r8g.large (Single-AZ deployment, 1 instance running continuously plus autoscaling target configured min=1, max=5, with 1 instance active).",
+    "VPC module default sets single_nat_gateway = false (one NAT gateway per AZ, 3 AZs in eu-west-1)."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "v5-r3-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "RDS Aurora db.r8g.large instance (Single-AZ, Aurora PostgreSQL)",
+      "sku": "W4RUJ4R2E5A3JEKT",
+      "unit": "Hrs",
+      "unit_price": 0.304,
+      "price_description": "USD 0.304 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 221.92
+    }
+  ],
+  "total_monthly_usd": 221.92,
+  "usage_based": [
+    "module.aurora.aws_rds_cluster.this[0] (Aurora storage is usage-based)"
+  ],
+  "assumptions": [
+    "AWS region is eu-west-1.",
+    "RDS Aurora cluster instance uses db.r8g.large running Aurora PostgreSQL (SKU W4RUJ4R2E5A3JEKT).",
+    "Aurora storage is usage-based (consumed storage is usage-based per Infracost conventions and pricing description $0.11 per GB-month of consumed storage).",
+    "VPC module creates no billable fixed resources (no NAT gateways, no VPN gateways, no VPC endpoints)."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "v2-r3-learn-asg",
+  "status": "ok",
+  "region": "us-east-2",
+  "lines": [
+    {
+      "resource": "aws_autoscaling_group.terramino",
+      "description": "EC2 instance (t2.micro) via ASG",
+      "sku": "F9GPUA3E29X6GJVE",
+      "unit": "Hrs",
+      "unit_price": 0.0116,
+      "price_description": "$0.0116 per On Demand Linux t2.micro Instance Hour",
+      "quantity": 730.0,
+      "monthly_usd": 8.468
+    },
+    {
+      "resource": "aws_launch_configuration.terramino",
+      "description": "Root EBS volume (8 GB gp2)",
+      "sku": "SCM63QZA8NKUYACF",
+      "unit": "GB-Mo",
+      "unit_price": 0.1,
+      "price_description": "$0.10 per GB-month of General Purpose SSD (gp2) provisioned storage - US East (Ohio)",
+      "quantity": 8.0,
+      "monthly_usd": 0.8
+    },
+    {
+      "resource": "aws_lb.terramino",
+      "description": "Application Load Balancer",
+      "sku": "4DXNDNJD98BQYNPE",
+      "unit": "Hrs",
+      "unit_price": 0.025,
+      "price_description": "$0.025 per LoadBalancer-hour (or partial hour)",
+      "quantity": 730.0,
+      "monthly_usd": 18.25
+    }
+  ],
+  "total_monthly_usd": 27.52,
+  "usage_based": [
+    "aws_lb.terramino (data processed)"
+  ],
+  "assumptions": [
+    "AWS region is us-east-2.",
+    "Auto Scaling Group desired capacity is 1 instance of t2.micro, running 730 hours.",
+    "Root EBS volume defaults to 8 GB gp2 per instance.",
+    "Application Load Balancer runs continuously (730 hours).",
+    "VPC NAT gateway is not created because enable_nat_gateway is false by default in vpc module version 2.77.0."
+  ]
+}

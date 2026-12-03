@@ -1,0 +1,66 @@
+{
+  "run_id": "v2-r2-rds-postgres",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running PostgreSQL (eu-west-1)",
+      "sku": "D3GJ9ASCGFFZ3RFZ",
+      "unit": "Hrs",
+      "unit_price": 0.277,
+      "price_description": "$ 0.277 per RDS db.t4g.large Multi-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 202.21
+    },
+    {
+      "resource": "module.db.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp3 storage Multi-AZ for PostgreSQL (eu-west-1)",
+      "sku": "EAU4ZF82RTWHAEHF",
+      "unit": "GB-Mo",
+      "unit_price": 0.254,
+      "price_description": "$0.254 per GB-month of provisioned GP3 storage for Multi-AZ deployments running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 5.08
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Single-AZ instance hour running PostgreSQL (eu-west-1)",
+      "sku": "YNYJ5G4PSAWGP8FU",
+      "unit": "Hrs",
+      "unit_price": 0.138,
+      "price_description": "$ 0.138 per RDS db.t4g.large Single-AZ instance hour (or partial hour) running PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 100.74
+    },
+    {
+      "resource": "module.db_default.module.db_instance.aws_db_instance.this[0]",
+      "description": "RDS 20 GB gp3 storage Single-AZ for PostgreSQL (eu-west-1)",
+      "sku": "S32D6FQC3879C222",
+      "unit": "GB-Mo",
+      "unit_price": 0.127,
+      "price_description": "$0.127 per GB-month of provisioned GP3 storage running PostgreSQL",
+      "quantity": 20.0,
+      "monthly_usd": 2.54
+    }
+  ],
+  "total_monthly_usd": 310.57,
+  "usage_based": [
+    "module.kms.aws_kms_key.this[0]",
+    "module.db_automated_backups_replication.aws_db_instance_automated_backups_replication.this[0]",
+    "module.vpc.aws_vpc.this[0]",
+    "module.security_group.aws_security_group.this[0]"
+  ],
+  "assumptions": [
+    "Region for modules db, db_default, db_disabled, vpc, security_group is eu-west-1 (region set in locals).",
+    "Region for module kms and module db_automated_backups_replication is eu-central-1 (region2 set in locals).",
+    "Module db: Database instance class db.t4g.large Multi-AZ running PostgreSQL in eu-west-1 (730 hours).",
+    "Module db: Allocated storage 20 GB gp3 storage and provisioned IOPS/throughput included in defaults or default gp3 rates.",
+    "Module db_default: Database instance class db.t4g.large Single-AZ running PostgreSQL in eu-west-1 (730 hours).",
+    "Module db_default: Allocated storage 20 GB gp3 storage in eu-west-1.",
+    "Module db_disabled: create_db_instance is false, so no cost.",
+    "Module kms: KMS key is usage-based or free from database encryption pricing context ($0).",
+    "Module db_automated_backups_replication: Automated backups replication usage-based ($0).",
+    "VPC and Security Group have no fixed hourly charges ($0)."
+  ]
+}

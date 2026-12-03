@@ -1,0 +1,28 @@
+{
+  "run_id": "v1r-r2-aurora-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.aurora.aws_rds_cluster_instance.this[\"1\"]",
+      "description": "Aurora PostgreSQL db.r8g.large instance hour",
+      "sku": "W4RUJ4R2E5A3JEKT",
+      "unit": "Hrs",
+      "unit_price": 0.304,
+      "price_description": "USD 0.304 per RDS db.r8g.large Single-AZ instance hour (or partial hour) running Aurora PostgreSQL",
+      "quantity": 730.0,
+      "monthly_usd": 221.92
+    }
+  ],
+  "total_monthly_usd": 221.92,
+  "usage_based": [
+    "module.aurora.aws_appautoscaling_target.this",
+    "module.aurora.aws_appautoscaling_policy.this",
+    "module.aurora.aws_rds_cluster.this"
+  ],
+  "assumptions": [
+    "Region is eu-west-1.",
+    "Aurora PostgreSQL cluster instances (db.r8g.large) with 1 instance initially defined in instances = { 1 = {} }. Autoscaling min capacity is 1, max is 5 (autoscaling target tracking manages read replicas, but static/base instance count deployed by module is 1).",
+    "No EBS storage or other fixed cost resources are explicitly provisioned by the Aurora module or VPC module (VPC nat gateways etc. are not created by default in this configuration)."
+  ]
+}

@@ -138,9 +138,10 @@ retries run out. (b) Catch `AttributeError` and reconnect: treats the symptom, a
 missed the "already closed" variant. (c) Download every region up front: the region is unknown
 until the Terraform is read, and it costs ~300 MB per region.
 
-**After.** v2 and v3 together saw 3 download failures; each run recovered on the next call
-(`v2-rds-mssql` step 40 reset → step 42 `rows=40`). Zero poisoned queries, against 63 in v1 and 12
-in v1r. `scripts/demo_fault.py` injects the failure on demand for the video.
+**After.** Over three rounds per version, queries broken by this bug went from 33 (v1r) to 0
+(v2, v3), and runs ending with no estimate from 2 to 0 (v3). Real download failures still happen and
+now recover on the next call (`v2-rds-mssql` step 40 reset → step 42 `rows=40`).
+`scripts/demo_fault.py` injects the failure on demand, for a repeatable before and after.
 
 ## 8. Phase 2: the feature the logs argued for
 
@@ -154,20 +155,33 @@ consecutive empty queries in one run was 17 (v1r).
 filter that matches no row in the region and lists the values that column does have. Before running
 it, I replayed the 75 empty queries from the v1 logs through it: 65 got a named filter.
 
-**Effect** (same model and route; v1r and v2 are the before):
+**Effect.** One round is not enough: the same code can score 12 one round and 17 the next. So each
+version ran three times on the same 29 cases, model and route (`scripts/compare.py` builds this):
 
-| | v1r | v2 | v3 |
+| per round, mean of 3 | v1r (before) | v2 (+ fix) | v3 (+ feature) |
 |---|---|---|---|
-| empty price queries | 60 | 80 | 45 |
-| next query returns rows after an empty one | 42% | 44% | 69% |
-| mean / max run of consecutive empty queries | 2.31 / 17 | 2.05 / 27 | 1.45 / 6 |
-| passed (within 5% of Infracost) | 15/29 | 12/29 | 15/29 |
+| queries broken by the bug | 11 | 0 | 0 |
+| empty price queries | 65 | 77 | 55 |
+| next query returns rows after an empty one | 46% | 46% | 72% |
+| mean / max run of consecutive empty queries | 2.11 / 17 | 1.98 / 27 | 1.36 / 6 |
+| passed (within 5% of Infracost), each round | 15, 17, 12 | 12, 14, 14 | 15, 14, 14 |
 
-The pass rate did not move. v1r and v2 differ only by a fix the model never sees and still scored 15
-and 12, so ±3 cases is run-to-run noise at n=29; I judge each change on the log metric it targets,
-not on the headline. What still fails is reasoning, not retrieval: treating VPC interface endpoints
-as usage-only (−$145 on `vpc-complete`), pricing capacity reservations Infracost leaves out, and
-reading nested module addresses. Those are the next improvements.
+Both changes do what they target: no v2 or v3 round has a broken query, and the worst v3 round
+(67%) recovers from an empty query more often than the best earlier round (52%). Neither moves the
+pass rate: it stays near 14/29
+and swings by up to 5 between identical rounds. The per-case table explains why: 9 cases fail in all
+12 rounds of all four versions, 8 of them by nearly the same amount every time. Those are reasoning errors, not
+retrieval: counting what a module creates, VPC interface endpoints treated as usage-only (−$145 on
+`vpc-complete`), RDS Extended Support never priced (−$163.52 per MySQL 8.0 instance).
+
+**Trying to move the outcome (v4, v5).** I added two rules aimed at those errors and measured them the
+same way. The NAT-gateway rule first left out `enable_nat_gateway`, and v4 priced three gateways that
+`nlb-complete` and `valkey-replication` never deploy (+1345%, +529%); the corrected v5 still scored
+14.3/29, because the model applied the count rule only some of the time. The Extended Support rule
+did nothing: the model overrode it in every run ("Extended support is not billed because engine
+version is 8.0"). A rule with no measured benefit does not ship, so the agent keeps v3's prompt. The
+lesson for the next step: counts and dated facts the model disputes belong in code, not in the prompt,
+and a held-out set of repositories is needed before tuning anything else on these 29.
 
 ## 9. Where a coding assistant was used, and what it got wrong
 

@@ -1,0 +1,47 @@
+{
+  "run_id": "v1r-r3-dynamodb-autoscaling",
+  "status": "ok",
+  "region": "eu-west-1",
+  "lines": [
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "description": "DynamoDB provisioned read capacity units (table + GSI)",
+      "sku": "J7FH9ZNSN6J2RR9Q",
+      "unit": "ReadCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000147
+      ],
+      "price_description": "$0.00 per hour for 25 units of read capacity for a month (free tier)",
+      "quantity": 730.0,
+      "monthly_usd": 0.0
+    },
+    {
+      "resource": "module.dynamodb_table.aws_dynamodb_table.autoscaled_gsi_ignore[0]",
+      "description": "DynamoDB provisioned write capacity units (table + GSI)",
+      "sku": "36CGV8QUHJZG65HD",
+      "unit": "WriteCapacityUnit-Hrs",
+      "unit_price": [
+        0.0,
+        0.000735
+      ],
+      "price_description": "$0.00 per hour for 25 units of write capacity for a month (free tier)",
+      "quantity": 730.0,
+      "monthly_usd": 0.0
+    }
+  ],
+  "total_monthly_usd": 0.0,
+  "usage_based": [
+    "module.dynamodb_table.aws_appautoscaling_target.table_read[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_read_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.table_write[0]",
+    "module.dynamodb_table.aws_appautoscaling_policy.table_write_policy[0]",
+    "module.dynamodb_table.aws_appautoscaling_target.index_read",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_read_policy",
+    "module.dynamodb_table.aws_appautoscaling_target.index_write",
+    "module.dynamodb_table.aws_appautoscaling_policy.index_write_policy"
+  ],
+  "assumptions": [
+    "DynamoDB provisioned capacity (RCU/WCU) is usage-based or optional depending on pricing conventions, or we include provisioned capacity charges if applicable. Here we submit the DynamoDB provisioned RCU/WCU hours if required, or usage-based. Let's include read and write capacity units if they are fixed provisioned throughput."
+  ]
+}
