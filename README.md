@@ -12,6 +12,49 @@ monthly on-demand AWS cost of what it deploys, line by line with the price-list 
 price for each line and every assumption it made, with a total within 5% of Infracost's
 estimate for the same commit.
 
+```text
+$ uv run tfcost terraform-aws-modules/terraform-aws-rds@175da04...:examples/complete-postgres
+# final output from runs/v3-rds-postgres/log.md, trimmed
+  "region": "eu-west-1",
+  "lines": [
+    { "resource": "module.db.aws_db_instance.this[0]",
+      "description": "RDS db.t4g.large Multi-AZ instance hour running PostgreSQL",
+      "sku": "D3GJ9ASCGFFZ3RFZ", "unit_price": 0.277, "quantity": 730.0, "monthly_usd": 202.21 },
+    ...
+  ],
+  "total_monthly_usd": 310.55,          # Infracost at the same commit: 311.55
+  "assumptions": [ "Region is eu-west-1 for module.db, module.db_default, module.db_disabled, ...", ... ]
+```
+
+## Results
+
+29 public repositories pinned to commits, Infracost's estimate as the reference, Gemini 3.5 Flash-Lite through
+OpenRouter. Each version ran three rounds on the same cases ([full write-up](docs/DESIGN.md)):
+
+| Within 5% of Infracost, per round | v1r | v2 (+ bug fix) | v3 (+ feature, shipped) |
+|---|---|---|---|
+| Passed of 29 | 15, 17, 12 | 12, 14, 14 | 15, 14, 14 |
+| Queries broken by the bug | 11 | 0 | 0 |
+| Next price query returns rows after an empty one | 46% | 46% | 72% |
+
+Where this is thin:
+- **About half the cases pass.** The pass rate stays near 14/29 and swings by up to 5 between identical rounds.
+- **9 cases fail in every round of every version,** 8 by nearly the same amount: reasoning errors, not
+  retrieval. VPC interface endpoints treated as usage-only (−$145 on `vpc-complete`); RDS Extended Support
+  never priced (−$163.52 per MySQL 8.0 instance).
+- **Prompt rules didn't fix them.** v4's NAT-gateway rule broke two cases; v5 still scored 14.3/29, and the model
+  overrode the Extended Support rule in every run. v3's prompt ships.
+- **All 29 cases were used to tune.** A held-out set of repositories is needed before tuning further.
+- **On-demand prices only;** usage-based items are priced at $0, as Infracost does.
+
+### Tested on
+
+| | |
+|---|---|
+| Model | Gemini 3.5 Flash-Lite via OpenRouter (final runs); about $0.60 per round of 29 cases |
+| Prices | AWS Price List snapshot committed in `data/prices/` |
+| Dates | runs from 1 to 3 December 2026 |
+
 ## Run it
 
 Needs [uv](https://docs.astral.sh/uv/) and a model key: a Gemini API key from
